@@ -17,7 +17,7 @@ BUSINESS_WORDS = ["assessment", "x-ray", "check-up", "scalp", "dental", "physio"
 PIPELINE_DIRS = ["ingest", "rules", "segment", "audit", "llm", "aggregate", "review", "pipeline", "common"]
 
 
-@pytest.mark.parametrize("biz", ["skin_hair", "dental", "physio"])
+@pytest.mark.parametrize("biz", ["skin_hair", "dental", "physio", "radiology"])
 def test_rubric_complete(biz):
     r = Rubric.model_validate(config.rubric(biz))
     for s in r.standards:

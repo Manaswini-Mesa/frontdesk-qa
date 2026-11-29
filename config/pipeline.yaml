@@ -4,11 +4,14 @@ clinics:
   BLR1: {city: Bengaluru, business_type: skin_hair, brand: Lumen Clinics, rubric: config/rubric.skin_hair.yaml}
   PUN1: {city: Pune, business_type: dental, brand: Lumen Clinics, rubric: config/rubric.dental.yaml}
   HYD1: {city: Hyderabad, business_type: physio, brand: Lumen Clinics, rubric: config/rubric.physio.yaml}
+  BLR2: {city: Bengaluru, business_type: radiology, brand: Lumen Imaging, rubric: config/rubric.radiology.yaml}
 
 splits:
   dev:        [[BLR1, "2026-10-13"], [BLR1, "2026-10-14"], [PUN1, "2026-10-13"], [PUN1, "2026-10-14"]]
   validation: [[BLR1, "2026-10-15"], [PUN1, "2026-10-15"]]
   holdout:    [[HYD1, "2026-10-13"], [HYD1, "2026-10-14"], [HYD1, "2026-10-15"]]
+  # radiology desk: added after eval-freeze for the RIS demo; not used for tuning or headline numbers
+  radiology:  [[BLR2, "2026-10-13"], [BLR2, "2026-10-14"], [BLR2, "2026-10-15"]]
 
 ingest:
   raw_dir: data/raw

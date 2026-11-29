@@ -2,20 +2,20 @@
  "variant": "A",
  "run_status": {
   "A": {
-   "ran": 9,
+   "ran": 12,
    "skipped": 0
   },
   "B": {
    "ran": 0,
-   "skipped": 9
+   "skipped": 12
   },
   "C": {
    "ran": 0,
-   "skipped": 9
+   "skipped": 12
   },
   "D": {
    "ran": 0,
-   "skipped": 9
+   "skipped": 12
   }
  },
  "clinics": {
@@ -246,6 +246,82 @@
      "end": "20:00"
     }
    ]
+  },
+  "BLR2": {
+   "city": "Bengaluru",
+   "business_type": "radiology",
+   "display_name": "Radiology front desk",
+   "anchor_new": "safety screening checklist",
+   "anchor_returning": "prior-study comparison check",
+   "rubric_version": "1.0.0",
+   "standards": {
+    "S1": {
+     "name": "Acknowledge promptly",
+     "severity": "high",
+     "definition": "A receptionist responds in person within the threshold after the visitor's first words, or greets the visitor before they speak. Talking on the phone does not count as a response.\n",
+     "applies_to": [
+      "new",
+      "returning"
+     ]
+    },
+    "S2": {
+     "name": "New-visitor intake",
+     "severity": "high",
+     "definition": "For a first-time visitor the receptionist greets them, asks what brings them in, and captures name and phone number. Explaining the next step is scored as a sub-check but is not required to pass.\n",
+     "applies_to": [
+      "new"
+     ]
+    },
+    "S3": {
+     "name": "Safety screening / prior-study check",
+     "severity": "critical",
+     "definition": "Reception proactively runs the anchor action: the safety screening checklist (metal, implants, pregnancy, contrast allergy, kidney function) for new patients, and the prior-study comparison check (bring previous scans and reports) for returning patients. Offered and declined still passes. If only the patient raises it and reception merely agrees, it fails. Running a fresh first-visit screening on a returning patient instead of asking for prior studies fails.",
+     "applies_to": [
+      "new",
+      "returning"
+     ]
+    },
+    "S4": {
+     "name": "Returning-patient recognition",
+     "severity": "medium",
+     "definition": "For a returning patient the receptionist looks up the record and acknowledges where they are in their care (follow-up scan number, interval since last study, pending report).",
+     "applies_to": [
+      "returning"
+     ]
+    },
+    "S5": {
+     "name": "Query handling",
+     "severity": "medium",
+     "definition": "Every question the visitor asks is answered or routed to the right person. \"I don't know\" without routing fails.\n",
+     "applies_to": [
+      "new",
+      "returning"
+     ]
+    },
+    "S6": {
+     "name": "Tone",
+     "severity": "high",
+     "definition": "No curt, dismissive or sarcastic replies. After a wait over the threshold, the receptionist apologises or acknowledges the wait.\n",
+     "applies_to": [
+      "new",
+      "returning"
+     ]
+    }
+   },
+   "roster": [
+    {
+     "id": "BLR2-R1",
+     "name": "Divya",
+     "start": "10:00",
+     "end": "15:00"
+    },
+    {
+     "id": "BLR2-R2",
+     "name": "Shalini",
+     "start": "15:00",
+     "end": "20:00"
+    }
+   ]
   }
  },
  "days": [
@@ -293,6 +369,21 @@
    "HYD1",
    "2026-10-15",
    "holdout"
+  ],
+  [
+   "BLR2",
+   "2026-10-13",
+   "radiology"
+  ],
+  [
+   "BLR2",
+   "2026-10-14",
+   "radiology"
+  ],
+  [
+   "BLR2",
+   "2026-10-15",
+   "radiology"
   ]
  ],
  "scorecards": {
@@ -4074,6 +4165,1305 @@
     "S3 Anchor action pushed: Offer the anchor every time: 'free mobility assessment' for new, 'progress re-assessment' for returning visitors.",
     "S4 Returning-visitor recognition: Open the visitor's record and say where they are in the plan before anything else."
    ]
+  },
+  "BLR2_2026-10-13": {
+   "clinic": "BLR2",
+   "date": "2026-10-13",
+   "visitors": 54,
+   "rates": {
+    "S1": {
+     "name": "Acknowledge promptly",
+     "applicable": 54,
+     "passed": 46,
+     "rate": 0.8518518518518519,
+     "cannot_tell": 0,
+     "fail_segments": [
+      "BLR2-2026-10-13-v008",
+      "BLR2-2026-10-13-v018",
+      "BLR2-2026-10-13-v024",
+      "BLR2-2026-10-13-v038",
+      "BLR2-2026-10-13-v042",
+      "BLR2-2026-10-13-v047",
+      "BLR2-2026-10-13-v048",
+      "BLR2-2026-10-13-v054"
+     ]
+    },
+    "S2": {
+     "name": "New-visitor intake",
+     "applicable": 29,
+     "passed": 18,
+     "rate": 0.6206896551724138,
+     "cannot_tell": 8,
+     "fail_segments": [
+      "BLR2-2026-10-13-v012",
+      "BLR2-2026-10-13-v014",
+      "BLR2-2026-10-13-v020",
+      "BLR2-2026-10-13-v021",
+      "BLR2-2026-10-13-v029",
+      "BLR2-2026-10-13-v030",
+      "BLR2-2026-10-13-v034",
+      "BLR2-2026-10-13-v037",
+      "BLR2-2026-10-13-v038",
+      "BLR2-2026-10-13-v044",
+      "BLR2-2026-10-13-v054"
+     ]
+    },
+    "S3": {
+     "name": "Safety screening / prior-study check",
+     "applicable": 45,
+     "passed": 20,
+     "rate": 0.4444444444444444,
+     "cannot_tell": 9,
+     "fail_segments": [
+      "BLR2-2026-10-13-v002",
+      "BLR2-2026-10-13-v004",
+      "BLR2-2026-10-13-v006",
+      "BLR2-2026-10-13-v007",
+      "BLR2-2026-10-13-v013",
+      "BLR2-2026-10-13-v017",
+      "BLR2-2026-10-13-v019",
+      "BLR2-2026-10-13-v021",
+      "BLR2-2026-10-13-v022",
+      "BLR2-2026-10-13-v023",
+      "BLR2-2026-10-13-v024",
+      "BLR2-2026-10-13-v027",
+      "BLR2-2026-10-13-v028",
+      "BLR2-2026-10-13-v030",
+      "BLR2-2026-10-13-v031",
+      "BLR2-2026-10-13-v032",
+      "BLR2-2026-10-13-v034",
+      "BLR2-2026-10-13-v035",
+      "BLR2-2026-10-13-v036",
+      "BLR2-2026-10-13-v038",
+      "BLR2-2026-10-13-v039",
+      "BLR2-2026-10-13-v041",
+      "BLR2-2026-10-13-v048",
+      "BLR2-2026-10-13-v051",
+      "BLR2-2026-10-13-v052"
+     ]
+    },
+    "S4": {
+     "name": "Returning-patient recognition",
+     "applicable": 16,
+     "passed": 0,
+     "rate": 0.0,
+     "cannot_tell": 9,
+     "fail_segments": [
+      "BLR2-2026-10-13-v002",
+      "BLR2-2026-10-13-v006",
+      "BLR2-2026-10-13-v007",
+      "BLR2-2026-10-13-v013",
+      "BLR2-2026-10-13-v017",
+      "BLR2-2026-10-13-v019",
+      "BLR2-2026-10-13-v022",
+      "BLR2-2026-10-13-v024",
+      "BLR2-2026-10-13-v027",
+      "BLR2-2026-10-13-v032",
+      "BLR2-2026-10-13-v035",
+      "BLR2-2026-10-13-v036",
+      "BLR2-2026-10-13-v039",
+      "BLR2-2026-10-13-v048",
+      "BLR2-2026-10-13-v051",
+      "BLR2-2026-10-13-v052"
+     ]
+    },
+    "S5": {
+     "name": "Query handling",
+     "applicable": 31,
+     "passed": 30,
+     "rate": 0.967741935483871,
+     "cannot_tell": 2,
+     "fail_segments": [
+      "BLR2-2026-10-13-v039"
+     ]
+    },
+    "S6": {
+     "name": "Tone",
+     "applicable": 51,
+     "passed": 48,
+     "rate": 0.9411764705882353,
+     "cannot_tell": 0,
+     "fail_segments": [
+      "BLR2-2026-10-13-v024",
+      "BLR2-2026-10-13-v038",
+      "BLR2-2026-10-13-v054"
+     ]
+    }
+   },
+   "problems": [
+    {
+     "standard": "S3",
+     "name": "Safety screening / prior-study check",
+     "severity": "critical",
+     "miss_rate": 0.5555555555555556,
+     "score": 1.6666666666666667,
+     "misses": 25,
+     "applicable": 45,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261013-0022",
+       "segment_id": "BLR2-2026-10-13-v002",
+       "ts": "10:11:40",
+       "text": "Let me pull up your record.",
+       "rationale": "No proactive offer found."
+      },
+      {
+       "line_id": "BLR2-20261013-0042",
+       "segment_id": "BLR2-2026-10-13-v004",
+       "ts": "10:56:00",
+       "text": "How long will the MRI take?",
+       "rationale": "No anchor keyword found."
+      },
+      {
+       "line_id": "BLR2-20261013-0067",
+       "segment_id": "BLR2-2026-10-13-v006",
+       "ts": "11:11:42",
+       "text": "Haan, CT abdomen ke liye chaar ghante khaali pet.",
+       "rationale": "No proactive offer found."
+      }
+     ]
+    },
+    {
+     "standard": "S4",
+     "name": "Returning-patient recognition",
+     "severity": "medium",
+     "miss_rate": 1.0,
+     "score": 1.0,
+     "misses": 16,
+     "applicable": 16,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261013-0022",
+       "segment_id": "BLR2-2026-10-13-v002",
+       "ts": "10:11:40",
+       "text": "Let me pull up your record.",
+       "rationale": "Plan stage or record lookup missing."
+      },
+      {
+       "line_id": "BLR2-20261013-0067",
+       "segment_id": "BLR2-2026-10-13-v006",
+       "ts": "11:11:42",
+       "text": "Haan, CT abdomen ke liye chaar ghante khaali pet.",
+       "rationale": "Plan stage or record lookup missing."
+      },
+      {
+       "line_id": "BLR2-20261013-0078",
+       "segment_id": "BLR2-2026-10-13-v007",
+       "ts": "11:34:54",
+       "text": "Koi baat nahi, next time kar lenge.",
+       "rationale": "Plan stage or record lookup missing."
+      }
+     ]
+    },
+    {
+     "standard": "S2",
+     "name": "New-visitor intake",
+     "severity": "high",
+     "miss_rate": 0.3793103448275862,
+     "score": 0.7586206896551724,
+     "misses": 11,
+     "applicable": 29,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261013-0131",
+       "segment_id": "BLR2-2026-10-13-v012",
+       "ts": "12:06:13",
+       "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+       "rationale": "Missing: concern_asked."
+      },
+      {
+       "line_id": "BLR2-20261013-0163",
+       "segment_id": "BLR2-2026-10-13-v014",
+       "ts": "12:17:31",
+       "text": "Hello ji, aaiye, bataiye kya help karun?",
+       "rationale": "Missing: concern_asked, phone_captured."
+      },
+      {
+       "line_id": "BLR2-20261013-0226",
+       "segment_id": "BLR2-2026-10-13-v020",
+       "ts": "13:17:29",
+       "text": "What brings you in today?",
+       "rationale": "Missing: greeted, name_captured, phone_captured."
+      }
+     ]
+    }
+   ],
+   "all_problems": [
+    {
+     "standard": "S3",
+     "name": "Safety screening / prior-study check",
+     "severity": "critical",
+     "miss_rate": 0.5555555555555556,
+     "score": 1.6666666666666667,
+     "misses": 25,
+     "applicable": 45,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261013-0022",
+       "segment_id": "BLR2-2026-10-13-v002",
+       "ts": "10:11:40",
+       "text": "Let me pull up your record.",
+       "rationale": "No proactive offer found."
+      },
+      {
+       "line_id": "BLR2-20261013-0042",
+       "segment_id": "BLR2-2026-10-13-v004",
+       "ts": "10:56:00",
+       "text": "How long will the MRI take?",
+       "rationale": "No anchor keyword found."
+      },
+      {
+       "line_id": "BLR2-20261013-0067",
+       "segment_id": "BLR2-2026-10-13-v006",
+       "ts": "11:11:42",
+       "text": "Haan, CT abdomen ke liye chaar ghante khaali pet.",
+       "rationale": "No proactive offer found."
+      }
+     ]
+    },
+    {
+     "standard": "S4",
+     "name": "Returning-patient recognition",
+     "severity": "medium",
+     "miss_rate": 1.0,
+     "score": 1.0,
+     "misses": 16,
+     "applicable": 16,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261013-0022",
+       "segment_id": "BLR2-2026-10-13-v002",
+       "ts": "10:11:40",
+       "text": "Let me pull up your record.",
+       "rationale": "Plan stage or record lookup missing."
+      },
+      {
+       "line_id": "BLR2-20261013-0067",
+       "segment_id": "BLR2-2026-10-13-v006",
+       "ts": "11:11:42",
+       "text": "Haan, CT abdomen ke liye chaar ghante khaali pet.",
+       "rationale": "Plan stage or record lookup missing."
+      },
+      {
+       "line_id": "BLR2-20261013-0078",
+       "segment_id": "BLR2-2026-10-13-v007",
+       "ts": "11:34:54",
+       "text": "Koi baat nahi, next time kar lenge.",
+       "rationale": "Plan stage or record lookup missing."
+      }
+     ]
+    },
+    {
+     "standard": "S2",
+     "name": "New-visitor intake",
+     "severity": "high",
+     "miss_rate": 0.3793103448275862,
+     "score": 0.7586206896551724,
+     "misses": 11,
+     "applicable": 29,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261013-0131",
+       "segment_id": "BLR2-2026-10-13-v012",
+       "ts": "12:06:13",
+       "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+       "rationale": "Missing: concern_asked."
+      },
+      {
+       "line_id": "BLR2-20261013-0163",
+       "segment_id": "BLR2-2026-10-13-v014",
+       "ts": "12:17:31",
+       "text": "Hello ji, aaiye, bataiye kya help karun?",
+       "rationale": "Missing: concern_asked, phone_captured."
+      },
+      {
+       "line_id": "BLR2-20261013-0226",
+       "segment_id": "BLR2-2026-10-13-v020",
+       "ts": "13:17:29",
+       "text": "What brings you in today?",
+       "rationale": "Missing: greeted, name_captured, phone_captured."
+      }
+     ]
+    },
+    {
+     "standard": "S1",
+     "name": "Acknowledge promptly",
+     "severity": "high",
+     "miss_rate": 0.14814814814814814,
+     "score": 0.2962962962962963,
+     "misses": 8,
+     "applicable": 54,
+     "verbatims": []
+    },
+    {
+     "standard": "S6",
+     "name": "Tone",
+     "severity": "high",
+     "miss_rate": 0.058823529411764705,
+     "score": 0.11764705882352941,
+     "misses": 3,
+     "applicable": 51,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261013-0269",
+       "segment_id": "BLR2-2026-10-13-v024",
+       "ts": "13:56:57",
+       "text": "Good morning, welcome. How can I help you?",
+       "rationale": "Long wait with no apology."
+      },
+      {
+       "line_id": "BLR2-20261013-0449",
+       "segment_id": "BLR2-2026-10-13-v038",
+       "ts": "17:52:26",
+       "text": "Ji, kya hai?",
+       "rationale": "Curt line."
+      },
+      {
+       "line_id": "BLR2-20261013-0634",
+       "segment_id": "BLR2-2026-10-13-v054",
+       "ts": "19:37:13",
+       "text": "Haan, bolo.",
+       "rationale": "Long wait with no apology."
+      }
+     ]
+    },
+    {
+     "standard": "S5",
+     "name": "Query handling",
+     "severity": "medium",
+     "miss_rate": 0.03225806451612903,
+     "score": 0.03225806451612903,
+     "misses": 1,
+     "applicable": 31,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261013-0464",
+       "segment_id": "BLR2-2026-10-13-v039",
+       "ts": "17:54:24",
+       "text": "Naam kya hai aapka?",
+       "rationale": "A question was not answered or routed."
+      }
+     ]
+    }
+   ],
+   "hours": {
+    "10": {
+     "rate": 0.8125,
+     "n": 16
+    },
+    "11": {
+     "rate": 0.782608695652174,
+     "n": 23
+    },
+    "12": {
+     "rate": 0.7567567567567568,
+     "n": 37
+    },
+    "13": {
+     "rate": 0.6153846153846154,
+     "n": 26
+    },
+    "14": {
+     "rate": 0.7777777777777778,
+     "n": 18
+    },
+    "15": {
+     "rate": 0.6666666666666666,
+     "n": 15
+    },
+    "16": {
+     "rate": 0.6923076923076923,
+     "n": 13
+    },
+    "17": {
+     "rate": 0.6071428571428571,
+     "n": 28
+    },
+    "18": {
+     "rate": 0.8,
+     "n": 30
+    },
+    "19": {
+     "rate": 0.65,
+     "n": 20
+    }
+   },
+   "worst_hours": [
+    17,
+    13
+   ],
+   "wait_median": 12.0,
+   "wait_p90": 42,
+   "phone_calls": 10,
+   "fix_first": [
+    "S3 Safety screening / prior-study check: Offer the anchor every time: 'safety screening checklist' for new, 'prior-study comparison check' for returning visitors.",
+    "S4 Returning-patient recognition: Open the visitor's record and say where they are in the plan before anything else.",
+    "S2 New-visitor intake: Use a four-step intake for every new visitor: greet, ask the concern, take name, take phone."
+   ]
+  },
+  "BLR2_2026-10-14": {
+   "clinic": "BLR2",
+   "date": "2026-10-14",
+   "visitors": 49,
+   "rates": {
+    "S1": {
+     "name": "Acknowledge promptly",
+     "applicable": 49,
+     "passed": 44,
+     "rate": 0.8979591836734694,
+     "cannot_tell": 0,
+     "fail_segments": [
+      "BLR2-2026-10-14-v025",
+      "BLR2-2026-10-14-v029",
+      "BLR2-2026-10-14-v033",
+      "BLR2-2026-10-14-v043",
+      "BLR2-2026-10-14-v049"
+     ]
+    },
+    "S2": {
+     "name": "New-visitor intake",
+     "applicable": 24,
+     "passed": 12,
+     "rate": 0.5,
+     "cannot_tell": 3,
+     "fail_segments": [
+      "BLR2-2026-10-14-v010",
+      "BLR2-2026-10-14-v011",
+      "BLR2-2026-10-14-v015",
+      "BLR2-2026-10-14-v026",
+      "BLR2-2026-10-14-v027",
+      "BLR2-2026-10-14-v030",
+      "BLR2-2026-10-14-v031",
+      "BLR2-2026-10-14-v033",
+      "BLR2-2026-10-14-v034",
+      "BLR2-2026-10-14-v038",
+      "BLR2-2026-10-14-v041",
+      "BLR2-2026-10-14-v045"
+     ]
+    },
+    "S3": {
+     "name": "Safety screening / prior-study check",
+     "applicable": 46,
+     "passed": 16,
+     "rate": 0.34782608695652173,
+     "cannot_tell": 3,
+     "fail_segments": [
+      "BLR2-2026-10-14-v001",
+      "BLR2-2026-10-14-v002",
+      "BLR2-2026-10-14-v003",
+      "BLR2-2026-10-14-v004",
+      "BLR2-2026-10-14-v005",
+      "BLR2-2026-10-14-v007",
+      "BLR2-2026-10-14-v011",
+      "BLR2-2026-10-14-v012",
+      "BLR2-2026-10-14-v013",
+      "BLR2-2026-10-14-v016",
+      "BLR2-2026-10-14-v017",
+      "BLR2-2026-10-14-v018",
+      "BLR2-2026-10-14-v019",
+      "BLR2-2026-10-14-v020",
+      "BLR2-2026-10-14-v022",
+      "BLR2-2026-10-14-v023",
+      "BLR2-2026-10-14-v024",
+      "BLR2-2026-10-14-v028",
+      "BLR2-2026-10-14-v029",
+      "BLR2-2026-10-14-v031",
+      "BLR2-2026-10-14-v035",
+      "BLR2-2026-10-14-v036",
+      "BLR2-2026-10-14-v037",
+      "BLR2-2026-10-14-v039",
+      "BLR2-2026-10-14-v040",
+      "BLR2-2026-10-14-v042",
+      "BLR2-2026-10-14-v045",
+      "BLR2-2026-10-14-v047",
+      "BLR2-2026-10-14-v048",
+      "BLR2-2026-10-14-v049"
+     ]
+    },
+    "S4": {
+     "name": "Returning-patient recognition",
+     "applicable": 22,
+     "passed": 0,
+     "rate": 0.0,
+     "cannot_tell": 2,
+     "fail_segments": [
+      "BLR2-2026-10-14-v001",
+      "BLR2-2026-10-14-v003",
+      "BLR2-2026-10-14-v004",
+      "BLR2-2026-10-14-v005",
+      "BLR2-2026-10-14-v007",
+      "BLR2-2026-10-14-v012",
+      "BLR2-2026-10-14-v016",
+      "BLR2-2026-10-14-v017",
+      "BLR2-2026-10-14-v018",
+      "BLR2-2026-10-14-v019",
+      "BLR2-2026-10-14-v020",
+      "BLR2-2026-10-14-v022",
+      "BLR2-2026-10-14-v024",
+      "BLR2-2026-10-14-v028",
+      "BLR2-2026-10-14-v029",
+      "BLR2-2026-10-14-v036",
+      "BLR2-2026-10-14-v037",
+      "BLR2-2026-10-14-v039",
+      "BLR2-2026-10-14-v042",
+      "BLR2-2026-10-14-v047",
+      "BLR2-2026-10-14-v048",
+      "BLR2-2026-10-14-v049"
+     ]
+    },
+    "S5": {
+     "name": "Query handling",
+     "applicable": 27,
+     "passed": 27,
+     "rate": 1.0,
+     "cannot_tell": 1,
+     "fail_segments": []
+    },
+    "S6": {
+     "name": "Tone",
+     "applicable": 48,
+     "passed": 44,
+     "rate": 0.9166666666666666,
+     "cannot_tell": 0,
+     "fail_segments": [
+      "BLR2-2026-10-14-v028",
+      "BLR2-2026-10-14-v029",
+      "BLR2-2026-10-14-v033",
+      "BLR2-2026-10-14-v049"
+     ]
+    }
+   },
+   "problems": [
+    {
+     "standard": "S3",
+     "name": "Safety screening / prior-study check",
+     "severity": "critical",
+     "miss_rate": 0.6521739130434783,
+     "score": 1.9565217391304348,
+     "misses": 30,
+     "applicable": 46,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261014-0011",
+       "segment_id": "BLR2-2026-10-14-v001",
+       "ts": "10:03:19",
+       "text": "Pichla scan ya report laaye hain? Radiologist compare karenge.",
+       "rationale": "No proactive offer found."
+      },
+      {
+       "line_id": "BLR2-20261014-0024",
+       "segment_id": "BLR2-2026-10-14-v002",
+       "ts": "10:09:54",
+       "text": "Your phone number please?",
+       "rationale": "No anchor keyword found."
+      },
+      {
+       "line_id": "BLR2-20261014-0034",
+       "segment_id": "BLR2-2026-10-14-v003",
+       "ts": "10:20:29",
+       "text": "Did you bring your previous scan CD and report? We'll compare with the prior study.",
+       "rationale": "No proactive offer found."
+      }
+     ]
+    },
+    {
+     "standard": "S2",
+     "name": "New-visitor intake",
+     "severity": "high",
+     "miss_rate": 0.5,
+     "score": 1.0,
+     "misses": 12,
+     "applicable": 24,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261014-0123",
+       "segment_id": "BLR2-2026-10-14-v010",
+       "ts": "11:40:44",
+       "text": "Namaste, welcome to Lumen! Bataiye.",
+       "rationale": "Missing: concern_asked, phone_captured."
+      },
+      {
+       "line_id": "BLR2-20261014-0138",
+       "segment_id": "BLR2-2026-10-14-v011",
+       "ts": "11:44:27",
+       "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+       "rationale": "Missing: concern_asked."
+      },
+      {
+       "line_id": "BLR2-20261014-0195",
+       "segment_id": "BLR2-2026-10-14-v015",
+       "ts": "13:07:39",
+       "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+       "rationale": "Missing: concern_asked, name_captured."
+      }
+     ]
+    },
+    {
+     "standard": "S4",
+     "name": "Returning-patient recognition",
+     "severity": "medium",
+     "miss_rate": 1.0,
+     "score": 1.0,
+     "misses": 22,
+     "applicable": 22,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261014-0011",
+       "segment_id": "BLR2-2026-10-14-v001",
+       "ts": "10:03:19",
+       "text": "Pichla scan ya report laaye hain? Radiologist compare karenge.",
+       "rationale": "Plan stage or record lookup missing."
+      },
+      {
+       "line_id": "BLR2-20261014-0034",
+       "segment_id": "BLR2-2026-10-14-v003",
+       "ts": "10:20:29",
+       "text": "Did you bring your previous scan CD and report? We'll compare with the prior study.",
+       "rationale": "Plan stage or record lookup missing."
+      },
+      {
+       "line_id": "BLR2-20261014-0044",
+       "segment_id": "BLR2-2026-10-14-v004",
+       "ts": "10:44:34",
+       "text": "Did you bring your previous scan CD and report? We'll compare with the prior study.",
+       "rationale": "Plan stage or record lookup missing."
+      }
+     ]
+    }
+   ],
+   "all_problems": [
+    {
+     "standard": "S3",
+     "name": "Safety screening / prior-study check",
+     "severity": "critical",
+     "miss_rate": 0.6521739130434783,
+     "score": 1.9565217391304348,
+     "misses": 30,
+     "applicable": 46,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261014-0011",
+       "segment_id": "BLR2-2026-10-14-v001",
+       "ts": "10:03:19",
+       "text": "Pichla scan ya report laaye hain? Radiologist compare karenge.",
+       "rationale": "No proactive offer found."
+      },
+      {
+       "line_id": "BLR2-20261014-0024",
+       "segment_id": "BLR2-2026-10-14-v002",
+       "ts": "10:09:54",
+       "text": "Your phone number please?",
+       "rationale": "No anchor keyword found."
+      },
+      {
+       "line_id": "BLR2-20261014-0034",
+       "segment_id": "BLR2-2026-10-14-v003",
+       "ts": "10:20:29",
+       "text": "Did you bring your previous scan CD and report? We'll compare with the prior study.",
+       "rationale": "No proactive offer found."
+      }
+     ]
+    },
+    {
+     "standard": "S2",
+     "name": "New-visitor intake",
+     "severity": "high",
+     "miss_rate": 0.5,
+     "score": 1.0,
+     "misses": 12,
+     "applicable": 24,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261014-0123",
+       "segment_id": "BLR2-2026-10-14-v010",
+       "ts": "11:40:44",
+       "text": "Namaste, welcome to Lumen! Bataiye.",
+       "rationale": "Missing: concern_asked, phone_captured."
+      },
+      {
+       "line_id": "BLR2-20261014-0138",
+       "segment_id": "BLR2-2026-10-14-v011",
+       "ts": "11:44:27",
+       "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+       "rationale": "Missing: concern_asked."
+      },
+      {
+       "line_id": "BLR2-20261014-0195",
+       "segment_id": "BLR2-2026-10-14-v015",
+       "ts": "13:07:39",
+       "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+       "rationale": "Missing: concern_asked, name_captured."
+      }
+     ]
+    },
+    {
+     "standard": "S4",
+     "name": "Returning-patient recognition",
+     "severity": "medium",
+     "miss_rate": 1.0,
+     "score": 1.0,
+     "misses": 22,
+     "applicable": 22,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261014-0011",
+       "segment_id": "BLR2-2026-10-14-v001",
+       "ts": "10:03:19",
+       "text": "Pichla scan ya report laaye hain? Radiologist compare karenge.",
+       "rationale": "Plan stage or record lookup missing."
+      },
+      {
+       "line_id": "BLR2-20261014-0034",
+       "segment_id": "BLR2-2026-10-14-v003",
+       "ts": "10:20:29",
+       "text": "Did you bring your previous scan CD and report? We'll compare with the prior study.",
+       "rationale": "Plan stage or record lookup missing."
+      },
+      {
+       "line_id": "BLR2-20261014-0044",
+       "segment_id": "BLR2-2026-10-14-v004",
+       "ts": "10:44:34",
+       "text": "Did you bring your previous scan CD and report? We'll compare with the prior study.",
+       "rationale": "Plan stage or record lookup missing."
+      }
+     ]
+    },
+    {
+     "standard": "S1",
+     "name": "Acknowledge promptly",
+     "severity": "high",
+     "miss_rate": 0.10204081632653061,
+     "score": 0.20408163265306123,
+     "misses": 5,
+     "applicable": 49,
+     "verbatims": []
+    },
+    {
+     "standard": "S6",
+     "name": "Tone",
+     "severity": "high",
+     "miss_rate": 0.08333333333333333,
+     "score": 0.16666666666666666,
+     "misses": 4,
+     "applicable": 48,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261014-0361",
+       "segment_id": "BLR2-2026-10-14-v028",
+       "ts": "15:45:32",
+       "text": "Ji, kya hai?",
+       "rationale": "Curt line."
+      },
+      {
+       "line_id": "BLR2-20261014-0380",
+       "segment_id": "BLR2-2026-10-14-v029",
+       "ts": "16:02:29",
+       "text": "Hello ji, aaiye, bataiye kya help karun?",
+       "rationale": "Long wait with no apology."
+      },
+      {
+       "line_id": "BLR2-20261014-0442",
+       "segment_id": "BLR2-2026-10-14-v033",
+       "ts": "16:38:00",
+       "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+       "rationale": "Long wait with no apology."
+      }
+     ]
+    },
+    {
+     "standard": "S5",
+     "name": "Query handling",
+     "severity": "medium",
+     "miss_rate": 0.0,
+     "score": 0.0,
+     "misses": 0,
+     "applicable": 27,
+     "verbatims": []
+    }
+   ],
+   "hours": {
+    "10": {
+     "rate": 0.6111111111111112,
+     "n": 18
+    },
+    "11": {
+     "rate": 0.7878787878787878,
+     "n": 33
+    },
+    "12": {
+     "rate": 0.7857142857142857,
+     "n": 14
+    },
+    "13": {
+     "rate": 0.6285714285714286,
+     "n": 35
+    },
+    "14": {
+     "rate": 0.6153846153846154,
+     "n": 13
+    },
+    "15": {
+     "rate": 0.6,
+     "n": 10
+    },
+    "16": {
+     "rate": 0.625,
+     "n": 32
+    },
+    "17": {
+     "rate": 0.6363636363636364,
+     "n": 22
+    },
+    "18": {
+     "rate": 0.7894736842105263,
+     "n": 19
+    },
+    "19": {
+     "rate": 0.5,
+     "n": 20
+    }
+   },
+   "worst_hours": [
+    19,
+    15
+   ],
+   "wait_median": 17,
+   "wait_p90": 41,
+   "phone_calls": 9,
+   "fix_first": [
+    "S3 Safety screening / prior-study check: Offer the anchor every time: 'safety screening checklist' for new, 'prior-study comparison check' for returning visitors.",
+    "S2 New-visitor intake: Use a four-step intake for every new visitor: greet, ask the concern, take name, take phone.",
+    "S4 Returning-patient recognition: Open the visitor's record and say where they are in the plan before anything else."
+   ]
+  },
+  "BLR2_2026-10-15": {
+   "clinic": "BLR2",
+   "date": "2026-10-15",
+   "visitors": 47,
+   "rates": {
+    "S1": {
+     "name": "Acknowledge promptly",
+     "applicable": 47,
+     "passed": 42,
+     "rate": 0.8936170212765957,
+     "cannot_tell": 0,
+     "fail_segments": [
+      "BLR2-2026-10-15-v007",
+      "BLR2-2026-10-15-v009",
+      "BLR2-2026-10-15-v019",
+      "BLR2-2026-10-15-v028",
+      "BLR2-2026-10-15-v032"
+     ]
+    },
+    "S2": {
+     "name": "New-visitor intake",
+     "applicable": 23,
+     "passed": 15,
+     "rate": 0.6521739130434783,
+     "cannot_tell": 5,
+     "fail_segments": [
+      "BLR2-2026-10-15-v006",
+      "BLR2-2026-10-15-v009",
+      "BLR2-2026-10-15-v013",
+      "BLR2-2026-10-15-v016",
+      "BLR2-2026-10-15-v020",
+      "BLR2-2026-10-15-v025",
+      "BLR2-2026-10-15-v029",
+      "BLR2-2026-10-15-v039"
+     ]
+    },
+    "S3": {
+     "name": "Safety screening / prior-study check",
+     "applicable": 42,
+     "passed": 10,
+     "rate": 0.23809523809523808,
+     "cannot_tell": 5,
+     "fail_segments": [
+      "BLR2-2026-10-15-v001",
+      "BLR2-2026-10-15-v002",
+      "BLR2-2026-10-15-v003",
+      "BLR2-2026-10-15-v004",
+      "BLR2-2026-10-15-v005",
+      "BLR2-2026-10-15-v008",
+      "BLR2-2026-10-15-v009",
+      "BLR2-2026-10-15-v010",
+      "BLR2-2026-10-15-v011",
+      "BLR2-2026-10-15-v012",
+      "BLR2-2026-10-15-v014",
+      "BLR2-2026-10-15-v015",
+      "BLR2-2026-10-15-v017",
+      "BLR2-2026-10-15-v019",
+      "BLR2-2026-10-15-v022",
+      "BLR2-2026-10-15-v024",
+      "BLR2-2026-10-15-v026",
+      "BLR2-2026-10-15-v027",
+      "BLR2-2026-10-15-v029",
+      "BLR2-2026-10-15-v030",
+      "BLR2-2026-10-15-v031",
+      "BLR2-2026-10-15-v033",
+      "BLR2-2026-10-15-v034",
+      "BLR2-2026-10-15-v035",
+      "BLR2-2026-10-15-v036",
+      "BLR2-2026-10-15-v037",
+      "BLR2-2026-10-15-v038",
+      "BLR2-2026-10-15-v040",
+      "BLR2-2026-10-15-v042",
+      "BLR2-2026-10-15-v043",
+      "BLR2-2026-10-15-v046",
+      "BLR2-2026-10-15-v047"
+     ]
+    },
+    "S4": {
+     "name": "Returning-patient recognition",
+     "applicable": 19,
+     "passed": 0,
+     "rate": 0.0,
+     "cannot_tell": 3,
+     "fail_segments": [
+      "BLR2-2026-10-15-v001",
+      "BLR2-2026-10-15-v002",
+      "BLR2-2026-10-15-v003",
+      "BLR2-2026-10-15-v005",
+      "BLR2-2026-10-15-v010",
+      "BLR2-2026-10-15-v011",
+      "BLR2-2026-10-15-v015",
+      "BLR2-2026-10-15-v019",
+      "BLR2-2026-10-15-v022",
+      "BLR2-2026-10-15-v024",
+      "BLR2-2026-10-15-v030",
+      "BLR2-2026-10-15-v031",
+      "BLR2-2026-10-15-v033",
+      "BLR2-2026-10-15-v035",
+      "BLR2-2026-10-15-v036",
+      "BLR2-2026-10-15-v038",
+      "BLR2-2026-10-15-v043",
+      "BLR2-2026-10-15-v046",
+      "BLR2-2026-10-15-v047"
+     ]
+    },
+    "S5": {
+     "name": "Query handling",
+     "applicable": 17,
+     "passed": 17,
+     "rate": 1.0,
+     "cannot_tell": 2,
+     "fail_segments": []
+    },
+    "S6": {
+     "name": "Tone",
+     "applicable": 44,
+     "passed": 41,
+     "rate": 0.9318181818181818,
+     "cannot_tell": 0,
+     "fail_segments": [
+      "BLR2-2026-10-15-v001",
+      "BLR2-2026-10-15-v009",
+      "BLR2-2026-10-15-v046"
+     ]
+    }
+   },
+   "problems": [
+    {
+     "standard": "S3",
+     "name": "Safety screening / prior-study check",
+     "severity": "critical",
+     "miss_rate": 0.7619047619047619,
+     "score": 2.2857142857142856,
+     "misses": 32,
+     "applicable": 42,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261015-0008",
+       "segment_id": "BLR2-2026-10-15-v001",
+       "ts": "10:48:53",
+       "text": "How long will the MRI take? About thirty minutes on the table.",
+       "rationale": "No proactive offer found."
+      },
+      {
+       "line_id": "BLR2-20261015-0022",
+       "segment_id": "BLR2-2026-10-15-v002",
+       "ts": "10:55:59",
+       "text": "Haan, CT abdomen ke liye chaar ghante khaali pet.",
+       "rationale": "No proactive offer found."
+      },
+      {
+       "line_id": "BLR2-20261015-0039",
+       "segment_id": "BLR2-2026-10-15-v003",
+       "ts": "11:21:51",
+       "text": "How long will the MRI take?",
+       "rationale": "No proactive offer found."
+      }
+     ]
+    },
+    {
+     "standard": "S4",
+     "name": "Returning-patient recognition",
+     "severity": "medium",
+     "miss_rate": 1.0,
+     "score": 1.0,
+     "misses": 19,
+     "applicable": 19,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261015-0008",
+       "segment_id": "BLR2-2026-10-15-v001",
+       "ts": "10:48:53",
+       "text": "How long will the MRI take? About thirty minutes on the table.",
+       "rationale": "Plan stage or record lookup missing."
+      },
+      {
+       "line_id": "BLR2-20261015-0022",
+       "segment_id": "BLR2-2026-10-15-v002",
+       "ts": "10:55:59",
+       "text": "Haan, CT abdomen ke liye chaar ghante khaali pet.",
+       "rationale": "Plan stage or record lookup missing."
+      },
+      {
+       "line_id": "BLR2-20261015-0039",
+       "segment_id": "BLR2-2026-10-15-v003",
+       "ts": "11:21:51",
+       "text": "How long will the MRI take?",
+       "rationale": "Plan stage or record lookup missing."
+      }
+     ]
+    },
+    {
+     "standard": "S2",
+     "name": "New-visitor intake",
+     "severity": "high",
+     "miss_rate": 0.34782608695652173,
+     "score": 0.6956521739130435,
+     "misses": 8,
+     "applicable": 23,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261015-0076",
+       "segment_id": "BLR2-2026-10-15-v006",
+       "ts": "11:54:33",
+       "text": "Hello ji, aaiye, bataiye kya help karun?",
+       "rationale": "Missing: concern_asked."
+      },
+      {
+       "line_id": "BLR2-20261015-0098",
+       "segment_id": "BLR2-2026-10-15-v009",
+       "ts": "12:13:47",
+       "text": "Namaste, welcome to Lumen! Bataiye.",
+       "rationale": "Missing: concern_asked, name_captured, phone_captured."
+      },
+      {
+       "line_id": "BLR2-20261015-0143",
+       "segment_id": "BLR2-2026-10-15-v013",
+       "ts": "12:22:11",
+       "text": "What brings you in today?",
+       "rationale": "Missing: greeted."
+      }
+     ]
+    }
+   ],
+   "all_problems": [
+    {
+     "standard": "S3",
+     "name": "Safety screening / prior-study check",
+     "severity": "critical",
+     "miss_rate": 0.7619047619047619,
+     "score": 2.2857142857142856,
+     "misses": 32,
+     "applicable": 42,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261015-0008",
+       "segment_id": "BLR2-2026-10-15-v001",
+       "ts": "10:48:53",
+       "text": "How long will the MRI take? About thirty minutes on the table.",
+       "rationale": "No proactive offer found."
+      },
+      {
+       "line_id": "BLR2-20261015-0022",
+       "segment_id": "BLR2-2026-10-15-v002",
+       "ts": "10:55:59",
+       "text": "Haan, CT abdomen ke liye chaar ghante khaali pet.",
+       "rationale": "No proactive offer found."
+      },
+      {
+       "line_id": "BLR2-20261015-0039",
+       "segment_id": "BLR2-2026-10-15-v003",
+       "ts": "11:21:51",
+       "text": "How long will the MRI take?",
+       "rationale": "No proactive offer found."
+      }
+     ]
+    },
+    {
+     "standard": "S4",
+     "name": "Returning-patient recognition",
+     "severity": "medium",
+     "miss_rate": 1.0,
+     "score": 1.0,
+     "misses": 19,
+     "applicable": 19,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261015-0008",
+       "segment_id": "BLR2-2026-10-15-v001",
+       "ts": "10:48:53",
+       "text": "How long will the MRI take? About thirty minutes on the table.",
+       "rationale": "Plan stage or record lookup missing."
+      },
+      {
+       "line_id": "BLR2-20261015-0022",
+       "segment_id": "BLR2-2026-10-15-v002",
+       "ts": "10:55:59",
+       "text": "Haan, CT abdomen ke liye chaar ghante khaali pet.",
+       "rationale": "Plan stage or record lookup missing."
+      },
+      {
+       "line_id": "BLR2-20261015-0039",
+       "segment_id": "BLR2-2026-10-15-v003",
+       "ts": "11:21:51",
+       "text": "How long will the MRI take?",
+       "rationale": "Plan stage or record lookup missing."
+      }
+     ]
+    },
+    {
+     "standard": "S2",
+     "name": "New-visitor intake",
+     "severity": "high",
+     "miss_rate": 0.34782608695652173,
+     "score": 0.6956521739130435,
+     "misses": 8,
+     "applicable": 23,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261015-0076",
+       "segment_id": "BLR2-2026-10-15-v006",
+       "ts": "11:54:33",
+       "text": "Hello ji, aaiye, bataiye kya help karun?",
+       "rationale": "Missing: concern_asked."
+      },
+      {
+       "line_id": "BLR2-20261015-0098",
+       "segment_id": "BLR2-2026-10-15-v009",
+       "ts": "12:13:47",
+       "text": "Namaste, welcome to Lumen! Bataiye.",
+       "rationale": "Missing: concern_asked, name_captured, phone_captured."
+      },
+      {
+       "line_id": "BLR2-20261015-0143",
+       "segment_id": "BLR2-2026-10-15-v013",
+       "ts": "12:22:11",
+       "text": "What brings you in today?",
+       "rationale": "Missing: greeted."
+      }
+     ]
+    },
+    {
+     "standard": "S1",
+     "name": "Acknowledge promptly",
+     "severity": "high",
+     "miss_rate": 0.10638297872340426,
+     "score": 0.2127659574468085,
+     "misses": 5,
+     "applicable": 47,
+     "verbatims": []
+    },
+    {
+     "standard": "S6",
+     "name": "Tone",
+     "severity": "high",
+     "miss_rate": 0.06818181818181818,
+     "score": 0.13636363636363635,
+     "misses": 3,
+     "applicable": 44,
+     "verbatims": [
+      {
+       "line_id": "BLR2-20261015-0002",
+       "segment_id": "BLR2-2026-10-15-v001",
+       "ts": "10:48:23",
+       "text": "Ji, kya hai?",
+       "rationale": "Curt line."
+      },
+      {
+       "line_id": "BLR2-20261015-0098",
+       "segment_id": "BLR2-2026-10-15-v009",
+       "ts": "12:13:47",
+       "text": "Namaste, welcome to Lumen! Bataiye.",
+       "rationale": "Long wait with no apology."
+      },
+      {
+       "line_id": "BLR2-20261015-0544",
+       "segment_id": "BLR2-2026-10-15-v046",
+       "ts": "19:35:29",
+       "text": "Ji, kya hai?",
+       "rationale": "Curt line."
+      }
+     ]
+    },
+    {
+     "standard": "S5",
+     "name": "Query handling",
+     "severity": "medium",
+     "miss_rate": 0.0,
+     "score": 0.0,
+     "misses": 0,
+     "applicable": 17,
+     "verbatims": []
+    }
+   ],
+   "hours": {
+    "10": {
+     "rate": 0.4444444444444444,
+     "n": 9
+    },
+    "11": {
+     "rate": 0.6842105263157895,
+     "n": 19
+    },
+    "12": {
+     "rate": 0.5789473684210527,
+     "n": 38
+    },
+    "13": {
+     "rate": 0.7619047619047619,
+     "n": 21
+    },
+    "14": {
+     "rate": 0.7222222222222222,
+     "n": 18
+    },
+    "15": {
+     "rate": 0.75,
+     "n": 4
+    },
+    "16": {
+     "rate": 0.6,
+     "n": 15
+    },
+    "17": {
+     "rate": 0.5925925925925926,
+     "n": 27
+    },
+    "18": {
+     "rate": 0.7619047619047619,
+     "n": 21
+    },
+    "19": {
+     "rate": 0.65,
+     "n": 20
+    }
+   },
+   "worst_hours": [
+    10,
+    12
+   ],
+   "wait_median": 13,
+   "wait_p90": 35,
+   "phone_calls": 9,
+   "fix_first": [
+    "S3 Safety screening / prior-study check: Offer the anchor every time: 'safety screening checklist' for new, 'prior-study comparison check' for returning visitors.",
+    "S4 Returning-patient recognition: Open the visitor's record and say where they are in the plan before anything else.",
+    "S2 New-visitor intake: Use a four-step intake for every new visitor: greet, ask the concern, take name, take phone."
+   ]
   }
  },
  "coaching": [
@@ -4290,6 +5680,222 @@
      "segment_id": "BLR1-2026-10-13-v035",
      "text": "Haan, kar lijiye.",
      "ts": "15:55:30"
+    }
+   }
+  },
+  {
+   "receptionist_id": "BLR2-R1",
+   "name": "Divya",
+   "clinic": "BLR2",
+   "interactions": 80,
+   "eligible": true,
+   "min_required": 15,
+   "per_standard": {
+    "S1": {
+     "n": 80,
+     "rate": 0.9125,
+     "ci": [
+      0.8461451749219656,
+      0.9518651579095226
+     ]
+    },
+    "S2": {
+     "n": 39,
+     "rate": 0.6153846153846154,
+     "ci": [
+      0.4837567287343179,
+      0.7320411324940865
+     ]
+    },
+    "S3": {
+     "n": 71,
+     "rate": 0.352112676056338,
+     "ci": [
+      0.2658683342502033,
+      0.4492147443065635
+     ]
+    },
+    "S4": {
+     "n": 32,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.0779611510808021
+     ]
+    },
+    "S5": {
+     "n": 40,
+     "rate": 1.0,
+     "ci": [
+      0.936643205408327,
+      1.0
+     ]
+    },
+    "S6": {
+     "n": 76,
+     "rate": 0.9605263157894737,
+     "ci": [
+      0.9052728218635603,
+      0.9841164288344589
+     ]
+    }
+   },
+   "strengths": [
+    {
+     "standard": "S5",
+     "name": "Query handling",
+     "n": 40,
+     "rate": 1.0,
+     "ci": [
+      0.936643205408327,
+      1.0
+     ],
+     "quote": {
+      "line_id": "BLR2-20261013-0002",
+      "segment_id": "BLR2-2026-10-13-v001",
+      "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+      "ts": "10:02:15"
+     }
+    },
+    {
+     "standard": "S6",
+     "name": "Tone",
+     "n": 76,
+     "rate": 0.9605263157894737,
+     "ci": [
+      0.9052728218635603,
+      0.9841164288344589
+     ],
+     "quote": {
+      "line_id": "BLR2-20261013-0002",
+      "segment_id": "BLR2-2026-10-13-v001",
+      "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+      "ts": "10:02:15"
+     }
+    }
+   ],
+   "habit": {
+    "standard": "S3",
+    "name": "Safety screening / prior-study check",
+    "n": 71,
+    "rate": 0.352112676056338,
+    "ci": [
+     0.2658683342502033,
+     0.4492147443065635
+    ],
+    "quote": {
+     "line_id": "BLR2-20261013-0022",
+     "segment_id": "BLR2-2026-10-13-v002",
+     "text": "Let me pull up your record.",
+     "ts": "10:11:40"
+    }
+   }
+  },
+  {
+   "receptionist_id": "BLR2-R2",
+   "name": "Shalini",
+   "clinic": "BLR2",
+   "interactions": 70,
+   "eligible": true,
+   "min_required": 15,
+   "per_standard": {
+    "S1": {
+     "n": 70,
+     "rate": 0.8428571428571429,
+     "ci": [
+      0.7587410728308828,
+      0.9014547939881081
+     ]
+    },
+    "S2": {
+     "n": 37,
+     "rate": 0.5675675675675675,
+     "ci": [
+      0.43355676165849266,
+      0.6923697552508377
+     ]
+    },
+    "S3": {
+     "n": 62,
+     "rate": 0.3387096774193548,
+     "ci": [
+      0.24844104619311735,
+      0.4424671545793605
+     ]
+    },
+    "S4": {
+     "n": 25,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.097658474597549
+     ]
+    },
+    "S5": {
+     "n": 35,
+     "rate": 0.9714285714285714,
+     "ci": [
+      0.881599190831263,
+      0.993600142215076
+     ]
+    },
+    "S6": {
+     "n": 67,
+     "rate": 0.8955223880597015,
+     "ci": [
+      0.8179813213372044,
+      0.9423582640016552
+     ]
+    }
+   },
+   "strengths": [
+    {
+     "standard": "S5",
+     "name": "Query handling",
+     "n": 35,
+     "rate": 0.9714285714285714,
+     "ci": [
+      0.881599190831263,
+      0.993600142215076
+     ],
+     "quote": {
+      "line_id": "BLR2-20261013-0357",
+      "segment_id": "BLR2-2026-10-13-v030",
+      "text": "About thirty minutes on the table.",
+      "ts": "15:15:08"
+     }
+    },
+    {
+     "standard": "S6",
+     "name": "Tone",
+     "n": 67,
+     "rate": 0.8955223880597015,
+     "ci": [
+      0.8179813213372044,
+      0.9423582640016552
+     ],
+     "quote": {
+      "line_id": "BLR2-20261013-0350",
+      "segment_id": "BLR2-2026-10-13-v030",
+      "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+      "ts": "15:14:27"
+     }
+    }
+   ],
+   "habit": {
+    "standard": "S3",
+    "name": "Safety screening / prior-study check",
+    "n": 62,
+    "rate": 0.3387096774193548,
+    "ci": [
+     0.24844104619311735,
+     0.4424671545793605
+    ],
+    "quote": {
+     "line_id": "BLR2-20261013-0357",
+     "segment_id": "BLR2-2026-10-13-v030",
+     "text": "About thirty minutes on the table.",
+     "ts": "15:15:08"
     }
    }
   },
@@ -4757,6 +6363,38 @@
     "rate": 0.8776978417266187,
     "n": 139,
     "delta": -0.0723866790009251
+   }
+  },
+  "BLR2": {
+   "S1": {
+    "rate": 0.88,
+    "n": 150,
+    "delta": 0.019830613509605466
+   },
+   "S2": {
+    "rate": 0.5921052631578947,
+    "n": 76,
+    "delta": 0.08613617719442168
+   },
+   "S3": {
+    "rate": 0.3458646616541353,
+    "n": 133,
+    "delta": -0.1575091575091575
+   },
+   "S4": {
+    "rate": 0.0,
+    "n": 57,
+    "delta": 0.0
+   },
+   "S5": {
+    "rate": 0.9866666666666667,
+    "n": 75,
+    "delta": 0.017241379310344862
+   },
+   "S6": {
+    "rate": 0.9300699300699301,
+    "n": 143,
+    "delta": 0.002525252525252486
    }
   },
   "HYD1": {
@@ -7319,6 +8957,919 @@
    ],
    "clinic": "HYD1",
    "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v003",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v003",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence",
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v003",
+   "standard": "S4",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v008",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v008",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v008",
+   "standard": "S4",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v009",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v009",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v009",
+   "standard": "S4",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v016",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v016",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence",
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v016",
+   "standard": "S4",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v018",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v018",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v018",
+   "standard": "S4",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v018",
+   "standard": "S5",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.6,
+   "reasons": [
+    "cannot_tell",
+    "invalid_evidence",
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v023",
+   "standard": "S2",
+   "proposed": "PASS",
+   "confidence": 0.7,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v023",
+   "standard": "S6",
+   "proposed": "PASS",
+   "confidence": 0.6,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v024",
+   "standard": "S1",
+   "proposed": "FAIL",
+   "confidence": 0.95,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v031",
+   "standard": "S1",
+   "proposed": "PASS",
+   "confidence": 0.95,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v036",
+   "standard": "S6",
+   "proposed": "PASS",
+   "confidence": 0.6,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v040",
+   "standard": "S1",
+   "proposed": "PASS",
+   "confidence": 0.95,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v043",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v043",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v043",
+   "standard": "S4",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v047",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.65,
+   "reasons": [
+    "cannot_tell",
+    "invalid_evidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v047",
+   "standard": "S4",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.6,
+   "reasons": [
+    "cannot_tell",
+    "invalid_evidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v047",
+   "standard": "S5",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.6,
+   "reasons": [
+    "cannot_tell",
+    "invalid_evidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v050",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v050",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v050",
+   "standard": "S4",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v052",
+   "standard": "S6",
+   "proposed": "PASS",
+   "confidence": 0.6,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v053",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v053",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-13-v053",
+   "standard": "S4",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-13"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v009",
+   "standard": "S3",
+   "proposed": "PASS",
+   "confidence": 0.65,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v012",
+   "standard": "S1",
+   "proposed": "PASS",
+   "confidence": 0.95,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v012",
+   "standard": "S5",
+   "proposed": "PASS",
+   "confidence": 0.6,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v015",
+   "standard": "S2",
+   "proposed": "FAIL",
+   "confidence": 0.7,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v015",
+   "standard": "S6",
+   "proposed": "PASS",
+   "confidence": 0.6,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v020",
+   "standard": "S3",
+   "proposed": "FAIL",
+   "confidence": 0.65,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v021",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v021",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v021",
+   "standard": "S4",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v025",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.7,
+   "reasons": [
+    "cannot_tell",
+    "invalid_evidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v025",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.65,
+   "reasons": [
+    "cannot_tell",
+    "invalid_evidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v025",
+   "standard": "S5",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.6,
+   "reasons": [
+    "cannot_tell",
+    "invalid_evidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v029",
+   "standard": "S6",
+   "proposed": "FAIL",
+   "confidence": 0.6,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v044",
+   "standard": "S3",
+   "proposed": "PASS",
+   "confidence": 0.65,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v046",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v046",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-14-v046",
+   "standard": "S4",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-14"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v003",
+   "standard": "S6",
+   "proposed": "PASS",
+   "confidence": 0.6,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v004",
+   "standard": "S1",
+   "proposed": "PASS",
+   "confidence": 0.95,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v007",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.7,
+   "reasons": [
+    "cannot_tell",
+    "invalid_evidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v007",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.65,
+   "reasons": [
+    "cannot_tell",
+    "invalid_evidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v011",
+   "standard": "S1",
+   "proposed": "PASS",
+   "confidence": 0.95,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v016",
+   "standard": "S2",
+   "proposed": "FAIL",
+   "confidence": 0.7,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v016",
+   "standard": "S6",
+   "proposed": "PASS",
+   "confidence": 0.6,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v018",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v018",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v018",
+   "standard": "S4",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v023",
+   "standard": "S3",
+   "proposed": "PASS",
+   "confidence": 0.65,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v024",
+   "standard": "S4",
+   "proposed": "FAIL",
+   "confidence": 0.6,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v028",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.7,
+   "reasons": [
+    "cannot_tell",
+    "invalid_evidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v028",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.65,
+   "reasons": [
+    "cannot_tell",
+    "invalid_evidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v028",
+   "standard": "S5",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.6,
+   "reasons": [
+    "cannot_tell",
+    "invalid_evidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v031",
+   "standard": "S4",
+   "proposed": "FAIL",
+   "confidence": 0.6,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v032",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v032",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v032",
+   "standard": "S4",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v032",
+   "standard": "S5",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.6,
+   "reasons": [
+    "cannot_tell",
+    "invalid_evidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v036",
+   "standard": "S3",
+   "proposed": "FAIL",
+   "confidence": 0.65,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v038",
+   "standard": "S1",
+   "proposed": "PASS",
+   "confidence": 0.95,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v044",
+   "standard": "S2",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v044",
+   "standard": "S3",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v044",
+   "standard": "S4",
+   "proposed": "CANNOT_TELL",
+   "confidence": 0.3,
+   "reasons": [
+    "cannot_tell",
+    "low_confidence"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
+  },
+  {
+   "segment_id": "BLR2-2026-10-15-v047",
+   "standard": "S3",
+   "proposed": "FAIL",
+   "confidence": 0.65,
+   "reasons": [
+    "random_qc"
+   ],
+   "clinic": "BLR2",
+   "date": "2026-10-15"
   }
  ],
  "eval": {
@@ -7630,7 +10181,7 @@
       }
      },
      "cost_inr_per_clinic_day": 0.0,
-     "runtime_seconds_per_clinic_day": 0.105
+     "runtime_seconds_per_clinic_day": 0.08
     },
     "validation": {
      "variant": "A",
@@ -7923,7 +10474,7 @@
       }
      },
      "cost_inr_per_clinic_day": 0.0,
-     "runtime_seconds_per_clinic_day": 0.065
+     "runtime_seconds_per_clinic_day": 0.05
     },
     "holdout": {
      "variant": "A",
@@ -8217,7 +10768,7 @@
       }
      },
      "cost_inr_per_clinic_day": 0.0,
-     "runtime_seconds_per_clinic_day": 0.11666666666666665
+     "runtime_seconds_per_clinic_day": 0.056666666666666664
     }
    },
    "B": {
@@ -8242,29 +10793,29 @@
   }
  },
  "generator": {
-  "clinic_days": 9,
-  "lines": 5561,
-  "visitor_segments": 415,
-  "phone_segments": 90,
-  "staff_segments": 45,
-  "background_segments": 159,
+  "clinic_days": 12,
+  "lines": 7426,
+  "visitor_segments": 554,
+  "phone_segments": 120,
+  "staff_segments": 60,
+  "background_segments": 212,
   "render_validation_rate": 1.0,
   "hard_case_counts": {
-   "asr_keyword": 10,
-   "back_to_back": 9,
-   "companion": 13,
-   "inaudible": 9,
-   "merged_line": 10,
-   "nested_phone": 10,
-   "no_apology": 41,
-   "offered_declined": 56,
-   "paraphrase_anchor": 9,
-   "regional": 12,
-   "sarcasm": 10,
-   "self_request": 9,
-   "staff_interrupt": 9,
-   "walk_out": 10,
-   "wrong_anchor": 10
+   "asr_keyword": 13,
+   "back_to_back": 12,
+   "companion": 16,
+   "inaudible": 13,
+   "merged_line": 13,
+   "nested_phone": 13,
+   "no_apology": 48,
+   "offered_declined": 74,
+   "paraphrase_anchor": 12,
+   "regional": 18,
+   "sarcasm": 13,
+   "self_request": 12,
+   "staff_interrupt": 12,
+   "walk_out": 13,
+   "wrong_anchor": 13
   }
  },
  "planted_stories": [
@@ -9074,6 +11625,285 @@
       "fail": [
        "Haan baithiye, doctor bulayenge.",
        "Record mil gaya. Baithiye. (plan stage never mentioned)"
+      ]
+     }
+    },
+    {
+     "id": "S5",
+     "name": "Query handling",
+     "applies_to": [
+      "new",
+      "returning"
+     ],
+     "applies_when": "visitor_asked_question",
+     "definition": "Every question the visitor asks is answered or routed to the right person. \"I don't know\" without routing fails.\n",
+     "sub_checks": [
+      "all_questions_answered_or_routed"
+     ],
+     "pass_if": [
+      "each visitor question gets an answer or a clear routing"
+     ],
+     "fail_if": [
+      "a question is ignored",
+      "an \"I don't know\" or \"pata nahi\" answer with no routing"
+     ],
+     "evidence_required": "the receptionist line answering or failing to answer each question",
+     "evidence_roles": [
+      "RECEPTIONIST"
+     ],
+     "severity": "medium",
+     "examples": {
+      "pass": [
+       "V: Kitna charge hoga? R: Consultation 500 hai, analysis free hai.",
+       "V: Insurance chalega? R: Uske liye billing desk pe Ramesh ji batayenge."
+      ],
+      "fail": [
+       "V: Doctor kab tak aayenge? R: Pata nahi.",
+       "V: Kitna lagega? R: Baithiye."
+      ]
+     }
+    },
+    {
+     "id": "S6",
+     "name": "Tone",
+     "applies_to": [
+      "new",
+      "returning"
+     ],
+     "definition": "No curt, dismissive or sarcastic replies. After a wait over the threshold, the receptionist apologises or acknowledges the wait.\n",
+     "sub_checks": [
+      "no_curt_or_dismissive_line",
+      "no_sarcasm",
+      "apology_after_long_wait"
+     ],
+     "pass_if": [
+      "every receptionist line is courteous, and any long wait is acknowledged"
+     ],
+     "fail_if": [
+      "a curt, dismissive or sarcastic line",
+      "wait over the threshold with no apology or acknowledgement"
+     ],
+     "evidence_required": "the offending receptionist line, or the first receptionist line after a long wait",
+     "evidence_roles": [
+      "RECEPTIONIST"
+     ],
+     "severity": "high",
+     "examples": {
+      "pass": [
+       "Sorry aapko wait karna pada, bataiye.",
+       "Ji bilkul, main abhi check karti hoon."
+      ],
+      "fail": [
+       "Dikh nahi raha busy hoon? Wait karo.",
+       "Wah, bilkul time pe aaye hain aap, sirf ek ghanta late."
+      ]
+     }
+    }
+   ]
+  },
+  "radiology": {
+   "rubric_id": "radiology",
+   "version": "1.0.0",
+   "business_type": "radiology",
+   "display_name": "Radiology front desk",
+   "verdicts": [
+    "PASS",
+    "FAIL",
+    "NA",
+    "CANNOT_TELL"
+   ],
+   "severity_weights": {
+    "critical": 3,
+    "high": 2,
+    "medium": 1
+   },
+   "thresholds": {
+    "s1_pass_seconds": 60,
+    "s1_high_severity_seconds": 180,
+    "s6_apology_after_wait_seconds": 60,
+    "min_interactions_per_person": 15
+   },
+   "anchor_action": {
+    "new": "safety screening checklist",
+    "returning": "prior-study comparison check",
+    "synonyms_hint": [
+     "screening form",
+     "safety form",
+     "checklist",
+     "metal",
+     "implant",
+     "pacemaker",
+     "pregnan",
+     "allergy",
+     "creatinine"
+    ],
+    "progress_hint": [
+     "previous scan",
+     "old report",
+     "purana scan",
+     "prior",
+     "compare",
+     "pichla scan",
+     "old films",
+     "cd"
+    ]
+   },
+   "standards": [
+    {
+     "id": "S1",
+     "name": "Acknowledge promptly",
+     "applies_to": [
+      "new",
+      "returning"
+     ],
+     "decided_in_code": true,
+     "definition": "A receptionist responds in person within the threshold after the visitor's first words, or greets the visitor before they speak. Talking on the phone does not count as a response.\n",
+     "sub_checks": [
+      "greeted_before_visitor_spoke",
+      "responded_within_threshold"
+     ],
+     "pass_if": [
+      "first in-person receptionist line comes within s1_pass_seconds of the visitor's first line",
+      "the receptionist greets the visitor before the visitor speaks"
+     ],
+     "fail_if": [
+      "first in-person response later than s1_pass_seconds",
+      "visitor leaves without any in-person response"
+     ],
+     "evidence_required": "the visitor's first line and the receptionist's first in-person line",
+     "evidence_roles": [
+      "VISITOR",
+      "RECEPTIONIST",
+      "COMPANION"
+     ],
+     "severity": "high",
+     "examples": {
+      "pass": [
+       "[10:02:01] V: Hi, appointment tha. [10:02:09] R: Haan ji, ek minute, bataiye.",
+       "[11:15:00] R: Good morning ma'am, welcome! [11:15:04] V: Morning."
+      ],
+      "fail": [
+       "[13:20:00] V: Excuse me... [13:22:40] R: Haan bataiye. (160 s, receptionist was on the phone)",
+       "[14:05:00] V: Hello? ... [14:06:30] V: Chalo, baad me aati hoon. (no response)"
+      ]
+     }
+    },
+    {
+     "id": "S2",
+     "name": "New-visitor intake",
+     "applies_to": [
+      "new"
+     ],
+     "definition": "For a first-time visitor the receptionist greets them, asks what brings them in, and captures name and phone number. Explaining the next step is scored as a sub-check but is not required to pass.\n",
+     "sub_checks": [
+      "greeted",
+      "concern_asked",
+      "name_captured",
+      "phone_captured",
+      "next_step_explained"
+     ],
+     "required_sub_checks": [
+      "greeted",
+      "concern_asked",
+      "name_captured",
+      "phone_captured"
+     ],
+     "pass_if": [
+      "greeting, concern question, name and phone capture all present"
+     ],
+     "fail_if": [
+      "any of greeting, concern question, name capture or phone capture missing"
+     ],
+     "evidence_required": "receptionist lines for each present sub-check; the last two receptionist lines when failing",
+     "evidence_roles": [
+      "RECEPTIONIST"
+     ],
+     "severity": "high",
+     "examples": {
+      "pass": [
+       "R: Namaste! Bataiye kya concern hai? ... R: Aapka naam? ... R: Aur phone number?",
+       "R: Hi, welcome to Lumen. What brings you in today? ... R: Can I have your name and number?"
+      ],
+      "fail": [
+       "R: Haan bolo. ... R: Baithiye, doctor bulayenge. (no name or phone taken)",
+       "R: Naam bataiye. ... R: Theek hai baithiye. (no greeting, concern never asked)"
+      ]
+     }
+    },
+    {
+     "id": "S3",
+     "name": "Safety screening / prior-study check",
+     "applies_to": [
+      "new",
+      "returning"
+     ],
+     "definition": "Reception proactively runs the anchor action: the safety screening checklist (metal, implants, pregnancy, contrast allergy, kidney function) for new patients, and the prior-study comparison check (bring previous scans and reports) for returning patients. Offered and declined still passes. If only the patient raises it and reception merely agrees, it fails. Running a fresh first-visit screening on a returning patient instead of asking for prior studies fails.",
+     "sub_checks": [
+      "offered",
+      "offered_proactively",
+      "correct_type_for_visitor",
+      "declined"
+     ],
+     "pass_if": [
+      "receptionist offers it, in any wording, before the visitor leaves the desk",
+      "offered and the visitor declines (record decline reason)"
+     ],
+     "fail_if": [
+      "never offered",
+      "only the visitor mentions it and reception merely agrees",
+      "offered to a returning visitor as a new baseline instead of a progress check"
+     ],
+     "evidence_required": "one receptionist quote that contains the offer, or the last two receptionist lines when failing",
+     "evidence_roles": [
+      "RECEPTIONIST"
+     ],
+     "severity": "critical",
+     "examples": {
+      "pass": [
+       "MRI se pehle yeh safety form bhar dijiye: koi metal, implant ya pacemaker toh nahi hai na?",
+       "Pichla scan ya report laaye hain? Radiologist compare karenge."
+      ],
+      "fail": [
+       "V: Form bharna hai kya? R: Haan, baithiye.",
+       "(returning follow-up scan) R: Pehli baar ka full screening form phir se bhar dijiye."
+      ]
+     }
+    },
+    {
+     "id": "S4",
+     "name": "Returning-patient recognition",
+     "applies_to": [
+      "returning"
+     ],
+     "definition": "For a returning patient the receptionist looks up the record and acknowledges where they are in their care (follow-up scan number, interval since last study, pending report).",
+     "sub_checks": [
+      "record_looked_up",
+      "plan_stage_acknowledged"
+     ],
+     "required_sub_checks": [
+      "record_looked_up",
+      "plan_stage_acknowledged"
+     ],
+     "pass_if": [
+      "record looked up and plan stage acknowledged"
+     ],
+     "fail_if": [
+      "record never looked up",
+      "plan stage never acknowledged"
+     ],
+     "evidence_required": "the receptionist line acknowledging plan stage",
+     "evidence_roles": [
+      "RECEPTIONIST"
+     ],
+     "severity": "medium",
+     "examples": {
+      "pass": [
+       "System me dekh liya, yeh aapka teen mahine wala follow-up MRI hai na.",
+       "Your last CT was in July, this is the follow-up, right?"
+      ],
+      "fail": [
+       "Haan baithiye, naam pukarenge.",
+       "Record mil gaya. Baithiye. (follow-up never mentioned)"
       ]
      }
     },

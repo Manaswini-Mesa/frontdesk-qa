@@ -115,3 +115,41 @@ From pipeline variant A over 3 synthetic days per clinic. Quotes are redacted. S
 - Swathi (70 interactions): habit to change — S3 Anchor action pushed at 75% (CI 66–83%).
 
 ---
+
+## Bengaluru — Radiology front desk
+
+150 visitor interactions · median wait 13.0 s · p90 41 s · worst hours 19:00, 17:00
+
+| Standard | Pass rate | n |
+|---|---|---|
+| S1 Acknowledge promptly | 88% | 150 |
+| S2 New-visitor intake | 59% | 76 |
+| S3 Safety screening / prior-study check | 35% | 133 |
+| S4 Returning-patient recognition | 0% | 57 |
+| S5 Query handling | 99% | 75 |
+| S6 Tone | 93% | 143 |
+
+**Top problems**
+
+1. **S3 Safety screening / prior-study check** (critical) — missed 87 of 133 (65%).
+   - “Let me pull up your record.” (`BLR2-20261013-0022`)
+   - “How long will the MRI take?” (`BLR2-20261013-0042`)
+2. **S4 Returning-patient recognition** (medium) — missed 57 of 57 (100%).
+   - “Let me pull up your record.” (`BLR2-20261013-0022`)
+   - “Haan, CT abdomen ke liye chaar ghante khaali pet.” (`BLR2-20261013-0067`)
+3. **S2 New-visitor intake** (high) — missed 31 of 76 (41%).
+   - “Hi, welcome to Lumen Clinics. Bataiye.” (`BLR2-20261013-0131`)
+   - “Hello ji, aaiye, bataiye kya help karun?” (`BLR2-20261013-0163`)
+
+**Three actions**
+
+1. S3 Safety screening / prior-study check: Offer the anchor every time: 'safety screening checklist' for new, 'prior-study comparison check' for returning visitors.
+2. S4 Returning-patient recognition: Open the visitor's record and say where they are in the plan before anything else.
+3. S2 New-visitor intake: Use a four-step intake for every new visitor: greet, ask the concern, take name, take phone.
+
+**By receptionist** (roster-based, 90% CI)
+
+- Divya (80 interactions): habit to change — S3 Safety screening / prior-study check at 35% (CI 27–45%).
+- Shalini (70 interactions): habit to change — S3 Safety screening / prior-study check at 34% (CI 25–44%).
+
+---

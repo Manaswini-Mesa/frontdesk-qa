@@ -1,0 +1,568 @@
+[10:47:53] Hi, I'm here for my follow-up.
+[10:48:23] Ji, kya hai?
+[10:48:33] Aapka naam bataiye?
+[10:48:34] Meera.
+[10:48:34] TV: breaking news, traffic update.
+[10:48:40] Pichla scan ya report laaye hain? Radiologist compare karenge.
+[10:48:44] Okay, sure.
+[10:48:53] How long will the MRI take? About thirty minutes on the table.
+[10:49:06] Thank you, wahan baith jaiye.
+[10:49:09] Theek hai, thank you.
+[10:54:57] Hello ji, aaiye, bataiye kya help karun?
+[10:54:58] Hello, mera session hai aaj.
+[10:55:03] Can I have your name please?
+[10:55:10] Aakash.
+[10:55:21] Haan, aapka record khol rahi hoon.
+[10:55:23] Did you bring your previous scan CD and report? We'll compare with the prior study.
+[10:55:24] Rehne do, next time.
+[10:55:32] Koi baat nahi, next time kar lenge.
+[10:55:40] How long will the MRI take?
+[10:55:46] About thirty minutes on the table.
+[10:55:54] Khaali pet aana tha kya?
+[10:55:59] Haan, CT abdomen ke liye chaar ghante khaali pet.
+[10:56:02] Thank you, wahan baith jaiye.
+[10:56:06] Theek hai, thank you.
+[10:56:29] Hello, Lumen Clinics, good morning, Divya speaking.
+[10:56:34] Ji, kal ka slot dekhti hoon.
+[10:56:45] Consultation ka charge front desk pe batayenge.
+[10:56:52] Ji, rakhti hoon, bye.
+[11:20:29] Doctor ne aaj aane bola tha, last time aayi thi.
+[11:20:49] Hi, welcome to Lumen Clinics. Bataiye.
+[11:20:53] Naam kya hai aapka?
+[11:20:58] Pooja Iyer.
+[11:21:09] Haan, aapka record khol rahi hoon.
+[11:21:14] Achha, six-month review CT hai aapka, good progress.
+[11:21:17] Did you bring your previous scan CD and report? We'll compare with the prior study.
+[11:21:28] Okay, sure.
+[11:21:32] Insurance cashless hai?
+[11:21:43] TPA desk pe Suresh sir batayenge.
+[11:21:51] How long will the MRI take?
+[11:21:56] Mujhe nahi pata.
+[11:22:01] Thank you, wahan baith jaiye.
+[11:22:03] Theek hai, thank you.
+[11:22:42] Hello, Lumen Clinics, Divya bol rahi hoon.
+[11:22:48] Haan ji, address message kar deti hoon.
+[11:22:57] Okay, booking kar di hai.
+[11:23:05] Naam bata dijiye please.
+[11:23:16] Thank you for calling, bye.
+[11:23:16] Token number 17, room 2 please.
+[11:39:41] Good morning, welcome. How can I help you?
+[11:39:42] Excuse me, knee MRI ka problem hai, pehli baar aaya hoon.
+[11:39:52] What brings you in today?
+[11:39:55] knee MRI ho raha hai, kaafi time se.
+[11:39:58] Can I have your name please?
+[11:40:04] Aditi.
+[11:40:08] Aur aapka phone number?
+[11:40:10] Number hai 98669 33887.
+[11:40:18] Mujhe woh safety form bharna hai kya?
+[11:40:23] Okay, have a seat.
+[11:40:27] Uske baad phir doctor consultation, phir plan batayenge.
+[11:40:37] Thank you, wahan baith jaiye.
+[11:40:42] Theek hai, thank you.
+[11:48:37] Hello?
+[11:49:05] Hi, welcome to Lumen Clinics. Bataiye.
+[11:49:09] Follow-up hai, last time aayi thi.
+[11:49:14] Can I have your name please?
+[11:49:18] Rahul Sharma.
+[11:49:29] Ek second, system me aapki file dekhti hoon.
+[11:49:35] I see, this is your three-month follow-up MRI.
+[11:49:45] Pichla scan ya report laaye hain? Radiologist compare karenge.
+[11:49:48] Okay, sure.
+[11:49:56] How long will the MRI take?
+[11:50:00] About thirty minutes on the table.
+[11:50:06] Please have a seat, we'll call you.
+[11:50:13] Okay, thanks.
+[11:54:29] Hello?
+[11:54:33] Hello ji, aaiye, bataiye kya help karun?
+[11:54:35] Pehli baar aayi hoon, lumbar spine MRI ke liye.
+[11:54:39] Naam kya hai aapka?
+[11:54:42] Vikram Joshi.
+[11:54:50] Your phone number please?
+[11:54:53] 98172 54097.
+[11:55:05] MRI se pehle yeh safety form bhar dijiye, koi metal, implant ya pacemaker toh nahi hai na?
+[11:55:08] Okay, sure.
+[11:55:17] After that the doctor will see you and explain the plan.
+[11:55:26] Please have a seat, we'll call you.
+[11:55:33] Thank you.
+[12:06:37] Hello, it's my first time here, I have lumbar spine MRI.
+[12:09:52] Hello ji, aaiye, bataiye kya help karun?
+[12:09:55] Kis cheez ke liye aaye hain aap?
+[12:10:00] I have lumbar spine MRI for a few months.
+[12:10:03] TV: breaking news, traffic update.
+[12:10:06] Naam kya hai aapka?
+[12:10:13] Divya Kulkarni Your phone number please?
+[12:10:18] Number hai 98543 90567.
+[12:10:23] Please have a seat, we'll call you.
+[12:10:26] Theek hai, thank you.
+[12:11:33] Hello, it's my first time here, I have lumbar spine MRI.
+[12:13:47] Namaste, welcome to Lumen! Bataiye.
+[12:13:56] Before the scan please fill this safety checklist: any implants, pregnancy or contrast allergy?
+[12:14:01] Okay, sure.
+[12:14:10] After that the doctor will see you and explain the plan.
+[12:14:15] Please have a seat, we'll call you.
+[12:14:19] Thank you.
+[12:15:16] Excuse me.
+[12:15:29] Hi, welcome to Lumen Clinics. Bataiye.
+[12:15:35] Follow-up hai, last time aayi thi.
+[12:15:42] Aapka naam bataiye?
+[12:15:48] Karthik Joshi.
+[12:15:48] TV: aaj ka match barish ki wajah se late shuru hoga.
+[12:15:58] Ek second, system me aapki file dekhti hoon.
+[12:16:10] Achha, three-month follow-up MRI hai aapka, good progress.
+[12:16:17] Pichla scan ya report laaye hain? Radiologist compare karenge.
+[12:16:27] No, not today, I'm in a hurry.
+[12:16:28] No problem, maybe next visit.
+[12:16:38] Thank you, wahan baith jaiye.
+[12:16:45] Thank you.
+[12:17:11] Hi, I'm here for my follow-up.
+[12:17:37] Haan?
+[12:17:46] Naam kya hai aapka?
+[12:17:48] Mera naam Varun hai.
+[12:17:53] Let me pull up your record.
+[12:18:02] Haan, aapka three-month follow-up MRI chal raha hai na.
+[12:18:13] Pichla scan ya report laaye hain? Radiologist compare karenge.
+[12:18:18] Okay, sure.
+[12:18:25] Khaali pet aana tha kya?
+[12:18:36] I don't know.
+[12:18:40] Aap baithiye, aapko bulayenge.
+[12:18:42] Token number 49, Dr. Rao ke paas jaiye.
+[12:18:49] Okay, thanks.
+[12:19:47] Namaskara, nanage lumbar spine MRI ide.
+[12:20:18] Namaskara, banni, heli.
+[12:20:20] Kis cheez ke liye aaye hain aap?
+[12:20:23] Mujhe lumbar spine MRI hai.
+[12:20:35] Aapka naam bataiye?
+[12:20:36] Vikram.
+[12:20:38] Your phone number please?
+[12:20:39] 98248 74972.
+[12:20:50] After that the doctor will see you and explain the plan.
+[12:20:50] Aap baithiye, aapko bulayenge.
+[12:20:59] Sari, kootkoltini.
+[12:21:33] Hi, pehli baar aayi hoon, ultrasound abdomen ke liye.
+[12:22:06] Haan, bolo.
+[12:22:11] What brings you in today?
+[12:22:13] I have ultrasound abdomen for a few months.
+[12:22:22] Naam kya hai aapka?
+[12:22:27] Vikram Iyer.
+[12:22:33] Mobile number bata dijiye.
+[12:22:37] 98841 10331.
+[12:22:44] Contrast lagega, toh pehle allergy aur creatinine wala screening form bhar dijiye.
+[12:22:50] Haan, kar lijiye.
+[12:22:58] Please have a seat, we'll call you.
+[12:23:07] Okay, thanks.
+[12:23:23] Hello, Lumen Clinics, Divya bol rahi hoon.
+[12:23:31] Naam bata dijiye please.
+[12:23:41] Ji, kal ka slot dekhti hoon.
+[12:23:48] Haan, gyarah baje available hai.
+[12:23:52] Ji, doctor shaam ko available hain.
+[12:23:59] Ji, rakhti hoon, bye.
+[12:29:45] Hello, it's my first time here, I have knee MRI.
+[12:30:12] Hi, welcome to Lumen Clinics. Bataiye.
+[12:30:15] Bataiye, kya concern hai?
+[12:30:20] Mujhe knee
+[12:30:23] Can I have your name please?
+[12:30:29] Mera naam Manoj hai.
+[12:30:29] Your phone number please?
+[12:30:34] 98994 27108.
+[12:30:43] Uske baad phir doctor consultation, phir plan batayenge.
+[12:30:48] Thank you, wahan baith jaiye.
+[12:30:52] Thank you.
+[12:31:22] Hello, Lumen Clinics, Divya bol rahi hoon.
+[12:31:29] Haan, gyarah baje available hai.
+[12:31:32] Naam bata dijiye please.
+[12:31:47] Okay, booking kar di hai.
+[12:31:53] Ji, rakhti hoon, bye.
+[12:40:52] Hi, I'm here for my follow-up.
+[12:41:01] Namaste, welcome to Lumen! Bataiye.
+[12:41:06] Aapka naam bataiye? Mera naam Tanvi hai.
+[12:41:10] Let me pull up your record.
+[12:41:21] I see, this is your six-month review CT.
+[12:41:27] Insurance cashless hai?
+[12:41:35] Haan, TPA desk pe form bharna hoga.
+[12:41:36] Please have a seat, we'll call you.
+[12:41:46] Thank you.
+[12:41:50] Hi, pehli baar aayi hoon, lumbar spine MRI ke liye.
+[12:42:09] Haan?
+[12:42:14] Naam kya hai aapka?
+[12:42:21] Rohan Patil.
+[12:42:24] Mobile number bata dijiye.
+[12:42:29] Number hai 98170 58770.
+[12:42:30] Token number 20, room 4 please.
+[12:42:38] MRI se pehle yeh safety form bhar dijiye, koi metal, implant ya pacemaker toh nahi hai na?
+[12:42:47] Haan theek hai.
+[12:42:56] After that the doctor will see you and explain the plan.
+[12:43:03] Aap baithiye, aapko bulayenge.
+[12:43:07] Theek hai, thank you.
+[12:43:38] Divya, aaj ka collection report bhej dena.
+[12:43:46] Ji sir, shaam tak bhejti hoon.
+[12:43:54] Theek hai.
+[13:28:57] Excuse me, CT abdomen ka problem hai, pehli baar aaya hoon.
+[13:29:02] Hi, welcome to Lumen Clinics. Bataiye.
+[13:29:09] Kis cheez ke liye aaye hain aap?
+[13:29:16] CT abdomen ho raha hai, kaafi time se.
+[13:29:20] Naam kya hai aapka?
+[13:29:24] Mera naam Aditi hai.
+[13:29:30] Mobile number bata dijiye.
+[13:29:30] Number hai 98330 95281.
+[13:29:32] [inaudible]
+[13:29:42] Okay, sure.
+[13:29:45] Uske baad phir doctor consultation, phir plan batayenge.
+[13:29:50] Please have a seat, we'll call you.
+[13:29:56] Thank you.
+[13:30:24] Doctor, ek walk-in hai, bees minute me dekh lenge?
+[13:30:33] Haan, bula lena.
+[13:49:00] Hi, I'm here for my follow-up.
+[13:49:02] Token number 30, Dr. Rao ke paas jaiye.
+[13:49:09] Hello, Lumen Clinics, Divya bol rahi hoon.
+[13:49:19] Naam bata dijiye please.
+[13:49:29] Ji, doctor shaam ko available hain.
+[13:49:36] Consultation ka charge front desk pe batayenge.
+[13:49:41] Haan ji, address message kar deti hoon.
+[13:49:48] Ji, rakhti hoon, bye.
+[13:50:21] Maaf kijiye, phone pe thi, bataiye. Good morning, welcome. How can I help you?
+[13:50:26] Can I have your name please?
+[13:50:26] Mera naam Manoj hai.
+[13:50:33] Haan, aapka record khol rahi hoon.
+[13:50:45] I see, this is your three-month follow-up MRI.
+[13:50:46] Pichla scan ya report laaye hain? Radiologist compare karenge.
+[13:50:54] Haan theek hai.
+[13:51:01] Please have a seat, we'll call you.
+[13:51:11] Okay, thanks.
+[13:51:37] Hello, Lumen Clinics, Divya bol rahi hoon.
+[13:51:43] Aapka number 98265 34873 hai na?
+[13:51:50] Ji, kal ka slot dekhti hoon.
+[13:51:58] Ji, rakhti hoon, bye.
+[13:54:55] Hello ji, aaiye, bataiye kya help karun?
+[13:55:01] Hello, it's my first time here, I have knee MRI.
+[13:55:02] What brings you in today?
+[13:55:08] Mujhe knee MRI
+[13:55:16] Naam kya hai aapka?
+[13:55:18] Karthik Patil.
+[13:55:20] MRI se pehle yeh safety form bhar dijiye, koi metal, implant ya pacemaker toh nahi hai na?
+[13:55:27] Okay, sure.
+[13:55:35] Thank you, wahan baith jaiye.
+[13:55:39] Thank you.
+[13:59:43] Hello ji, aaiye, bataiye kya help karun?
+[13:59:50] Hello, it's my first time here, I have CT abdomen.
+[13:59:50] What brings you in today?
+[13:59:55] Mujhe CT abdomen hai.
+[14:00:03] Aapka naam bataiye?
+[14:00:07] Rahul Reddy.
+[14:00:09] Aur aapka phone number?
+[14:00:13] 98866 91692.
+[14:00:19] Before the scan please fill this safety checklist: any implants, pregnancy or contrast allergy?
+[14:00:24] Haan theek hai.
+[14:00:30] Uske baad phir doctor consultation, phir plan batayenge.
+[14:00:37] Khaali pet aana tha kya?
+[14:00:43] Haan, CT abdomen ke liye chaar ghante khaali pet.
+[14:00:47] Please have a seat, we'll call you.
+[14:00:50] TV: aaj ka match barish ki wajah se late shuru hoga.
+[14:00:52] Thank you.
+[14:01:26] Sir, next patient ready hai.
+[14:01:29] [inaudible]
+[14:16:37] Good morning, welcome. How can I help you?
+[14:16:41] Excuse me.
+[14:16:46] Follow-up hai, last time aayi thi.
+[14:16:51] Aapka naam bataiye?
+[14:16:56] Rahul.
+[14:17:03] Pichla scan ya report laaye hain? Radiologist compare karenge.
+[14:17:13] Haan, kar lijiye.
+[14:17:15] TV: breaking news, traffic update.
+[14:17:15] Report kab tak milega?
+[14:17:21] Shaam chhe baje tak, WhatsApp pe bhi aa jayega.
+[14:17:31] Bahut badhiya, form phir se bhool gaye, great.
+[14:17:38] Please have a seat, we'll call you.
+[14:17:38] Token number 50, room 4 please.
+[14:17:43] Thank you.
+[14:21:17] Excuse me.
+[14:21:41] Namaste, welcome to Lumen! Bataiye.
+[14:21:49] Bataiye, kya concern hai?
+[14:21:57] Pehli baar aayi hoon. Mujhe CT abdomen hai.
+[14:22:03] Can I have your name please?
+[14:22:08] Aakash.
+[14:22:14] Your phone number please?
+[14:22:18] Number hai 98913 13869.
+[14:22:29] Contrast lagega, toh pehle allergy aur creatinine wala screening form bhar dijiye.
+[14:22:38] Haan theek hai.
+[14:22:39] Uske baad phir doctor consultation, phir plan batayenge.
+[14:22:46] How long will the MRI take?
+[14:22:51] The technician will explain before you go in.
+[14:22:57] Khaali pet aana tha kya?
+[14:23:01] Haan, CT abdomen ke liye chaar ghante khaali pet.
+[14:23:07] Thank you, wahan baith jaiye.
+[14:23:11] Theek hai, thank you.
+[14:48:47] Hi, I'm here for my follow-up.
+[14:49:16] Hi, welcome to Lumen Clinics. Bataiye.
+[14:49:23] Aapka naam bataiye?
+[14:49:28] Karthik Menon.
+[14:49:37] Haan, aapka record khol rahi hoon.
+[14:49:43] Haan, aapka second scan of the series chal raha hai na.
+[14:49:49] Aap baithiye, aapko bulayenge.
+[14:49:58] Thank you.
+[14:51:04] Hello ji, aaiye, bataiye kya help karun?
+[14:51:12] Hi, pehli baar aayi hoon, ultrasound abdomen ke liye.
+[14:51:21] Kis cheez ke liye aaye hain aap?
+[14:51:24] I have ultrasound abdomen for a few months.
+[14:51:29] Aapka naam bataiye?
+[14:51:34] Meera.
+[14:51:45] MRI se pehle yeh safety form bhar dijiye, koi metal, implant ya pacemaker toh nahi hai na?
+[14:51:48] Haan theek hai.
+[14:51:52] How long will the MRI take?
+[14:52:00] About thirty minutes on the table.
+[14:52:01] Aap baithiye, aapko bulayenge.
+[14:52:07] Theek hai, thank you.
+[14:52:28] Hello, Lumen Clinics,
+[14:52:33] Okay, booking kar di hai.
+[14:52:41] Haan ji, address message kar deti hoon.
+[14:52:47] Thank you for calling, bye.
+[15:25:03] Hi, pehli baar aayi hoon, MRI brain ke liye.
+[15:25:03] TV: breaking news, traffic update.
+[15:25:38] Hi, welcome to Lumen Clinics. Bataiye.
+[15:25:45] Bataiye, kya concern hai?
+[15:25:53] Mujhe MRI brain hai.
+[15:25:56] Aapka naam bataiye?
+[15:25:56] Mera naam Rahul hai.
+[15:25:59] Your phone number please?
+[15:26:04] 98992 66622.
+[15:26:12] Uske baad phir doctor consultation, phir plan batayenge.
+[15:26:17] Please have a seat,
+[15:26:23] Thank you.
+[16:10:36] Hi, welcome to Lumen Clinics. Bataiye.
+[16:10:44] Hi, pehli baar aayi hoon, knee MRI ke liye.
+[16:10:46] What brings you in today?
+[16:10:52] I have knee MRI for a few months.
+[16:10:59] Can I have your name please?
+[16:11:00] Mera naam Nikhil hai.
+[16:11:06] Mobile number bata dijiye 98180 85671.
+[16:11:17] Uske baad phir doctor consultation, phir plan batayenge.
+[16:11:23] Please have a seat, we'll call you.
+[16:11:32] Okay, thanks.
+[16:12:04] Sir, next patient ready hai.
+[16:12:07] Haan bhejo, two minute.
+[16:14:49] Hello, it's my first time here, I have knee MRI.
+[16:15:54] Excuse me, sun rahe ho?
+[16:16:57] Forget it, I'll come later.
+[16:20:27] Namaste, welcome to Lumen! Bataiye.
+[16:20:28] Excuse me, chest X-ray ka problem hai, pehli baar aaya hoon.
+[16:20:37] Bataiye, kya concern hai?
+[16:20:39] Mujhe chest X-ray hai.
+[16:20:42] After that the doctor will see you and explain the plan.
+[16:20:50] Report kab tak milega?
+[16:20:52] Shaam chhe baje tak, WhatsApp pe bhi aa jayega.
+[16:20:55] Please have a seat, we'll call you.
+[16:21:01] Okay, thanks.
+[16:52:29] Namaskara, nanage knee MRI ide.
+[16:52:56] Good morning, welcome. How can I help you?
+[16:53:02] Ek baar me samajh nahi aata kya?
+[16:53:09] Naam kya hai aapka?
+[16:53:12] Aakash.
+[16:53:19] Ek second, system me aapki file dekhti hoon.
+[16:53:31] Haan, aapka three-month follow-up MRI chal raha hai na.
+[16:53:33] Pichla scan ya report laaye hain? Radiologist compare karenge.
+[16:53:39] Rehne do, next time.
+[16:53:49] Koi baat nahi, next time kar lenge.
+[16:53:52] Insurance cashless hai?
+[16:54:00] Haan, TPA desk pe form bharna hoga.
+[16:54:04] How long will the MRI take?
+[16:54:10] The technician will explain before you go in.
+[16:54:18] Aap baithiye, aapko bulayenge.
+[16:54:23] Sari, kootkoltini.
+[17:06:16] Hi, I'm here for my follow-up.
+[17:06:29] Good morning, welcome. How can I help you?
+[17:06:35] Naam kya hai aapka?
+[17:06:37] Vikram Nair.
+[17:06:40] Let me pull up your record.
+[17:06:47] Insurance cashless hai?
+[17:06:51] TPA desk pe Suresh sir batayenge.
+[17:06:57] Thank you, wahan baith jaiye.
+[17:07:00] Thank you.
+[17:07:28] Hello, Lumen Clinics, Shalini
+[17:07:38] Ji, kal ka slot dekhti hoon.
+[17:07:49] Aapka number 98550 97618 hai na?
+[17:07:53] Thank you for calling, bye.
+[17:10:33] Hello?
+[17:13:43] Sorry, aapko wait karna pada. Namaste, welcome to Lumen! Bataiye.
+[17:13:48] Follow-up hai, last time aayi thi.
+[17:13:49] Token number 48, Dr. Rao ke paas jaiye.
+[17:13:57] Can I have your name please?
+[17:13:58] Mera naam Varun hai.
+[17:14:07] Ek second, system me aapki file dekhti hoon.
+[17:14:19] I see, this is your six-month review CT.
+[17:14:24] Please fill the new-patient form from the beginning again.
+[17:14:32] Haan, kar lijiye.
+[17:14:40] Insurance cashless hai?
+[17:14:45] Haan, TPA desk pe form bharna hoga.
+[17:14:52] Please have a seat, we'll call you.
+[17:14:57] Thank you.
+[17:25:26] Hi, pehli baar aayi hoon, MRI brain ke liye.
+[17:25:44] Good morning, welcome. How can I help you?
+[17:25:45] TV: aaj ka match barish ki wajah se late shuru hoga.
+[17:25:46] What brings you in today?
+[17:25:54] Mujhe MRI brain hai.
+[17:25:57] Can I have your name please?
+[17:26:01] Meera Gupta.
+[17:26:05] Mobile number bata dijiye.
+[17:26:15] Number hai 98151 30757.
+[17:26:21] Andar jaane se pehle ek baat puchni hai, body me koi steel ki plate ya clip lagi hai kya, aur koi dawai se reaction hua hai kabhi?
+[17:26:26] Okay, sure.
+[17:26:34] Aap baithiye, aapko bulayenge.
+[17:26:43] Okay, thanks.
+[17:46:33] Namaste, welcome to Lumen! Bataiye.
+[17:46:35] Mera beta hai, isko MRI brain ho raha hai.
+[17:46:45] Can I have your name please?
+[17:46:49] Shreya.
+[17:46:54] Haan, aapka record khol rahi hoon.
+[17:47:06] I see, this is your six-month review CT.
+[17:47:11] Did you bring your previous scan CD and report? We'll compare with the prior study.
+[17:47:14] Okay, sure.
+[17:47:18] How long will the MRI take?
+[17:47:18] The technician will explain before you go in.
+[17:47:26] Aap baithiye, aapko bulayenge.
+[17:47:35] Theek hai, thank you.
+[17:48:56] Doctor ne aaj aane bola tha, last time aayi thi.
+[17:49:11] Hi, welcome to Lumen Clinics. Bataiye.
+[17:49:21] Naam kya hai aapka?
+[17:49:22] Ritika.
+[17:49:25] Ek second, system me aapki file dekhti hoon.
+[17:49:33] Haan, aapka second scan of the series chal raha hai na.
+[17:49:41] Thank you, wahan baith jaiye.
+[17:49:48] Okay, thanks.
+[17:51:37] Hello ji, aaiye, bataiye kya help karun?
+[17:51:39] Excuse me.
+[17:51:44] Bataiye, kya concern hai?
+[17:51:49] Pehli baar aayi hoon. lumbar spine MRI ho raha hai, kaafi time se.
+[17:51:57] Aapka naam bataiye?
+[17:51:59] Karthik.
+[17:52:07] Mobile number bata dijiye.
+[17:52:13] Number hai 98987 27913 Before the scan please fill this safety checklist: any implants, pregnancy or contrast allergy?
+[17:52:27] No, not today, I'm in a hurry.
+[17:52:36] No problem, maybe next visit.
+[17:52:36] Please have a seat, we'll call you.
+[17:52:46] Theek hai, thank you.
+[17:52:48] TV: aaj ka match barish ki wajah se late shuru hoga.
+[18:20:48] Hi, I'm here for my follow-up.
+[18:21:28] Good morning, welcome. How can I help you?
+[18:21:35] Naam kya hai aapka?
+[18:21:41] Mera naam
+[18:21:48] Let me pull up your record.
+[18:21:57] Haan, aapka post-op follow-up scan chal raha hai na.
+[18:22:04] Pichla scan ya report laaye hain? Radiologist compare karenge.
+[18:22:06] Okay, sure.
+[18:22:12] How long will the MRI take?
+[18:22:15] The technician will explain before you go in.
+[18:22:21] Aap baithiye, aapko bulayenge.
+[18:22:25] Theek hai, thank you.
+[18:24:51] Hello, it's my first time here, I have CT abdomen.
+[18:24:57] Haan?
+[18:25:03] Kis cheez ke liye aaye hain aap?
+[18:25:10] I have CT abdomen for a few months.
+[18:25:16] Can I have your name please?
+[18:25:19] Ishita.
+[18:25:22] Mobile number bata dijiye.
+[18:25:23] Number hai 98661 51994.
+[18:25:28] Contrast lagega, toh pehle allergy aur creatinine wala screening form bhar dijiye.
+[18:25:38] Okay, sure.
+[18:25:43] Aap baithiye, aapko bulayenge.
+[18:25:49] Theek hai, thank you.
+[18:26:51] Hello, it's my first time here, I have knee MRI.
+[18:26:53] Good morning, welcome. How can I help you?
+[18:27:00] What brings you in today?
+[18:27:02] I have knee MRI for a few months.
+[18:27:10] Aapka naam bataiye?
+[18:27:14] Ritika.
+[18:27:21] Your phone number please?
+[18:27:23] Number hai 98882 49632.
+[18:27:27] Shalini, printer me paper hai?
+[18:27:32] Haan bhaiya, neeche drawer me.
+[18:27:43] Aap baithiye, aapko bulayenge.
+[18:27:46] Theek hai, thank you.
+[18:43:35] Good morning, welcome. How can I help you?
+[18:43:40] Hi, pehli baar aayi hoon, lumbar spine MRI ke liye.
+[18:43:46] What brings you in today?
+[18:43:50] lumbar spine MRI ho raha hai, kaafi time se.
+[18:43:55] Naam kya hai aapka?
+[18:44:01] Neha Kulkarni.
+[18:44:02] Aur aapka phone number?
+[18:44:06] Number hai 98729 18575.
+[18:44:13] Contrast lagega, toh pehle allergy aur creatinine wala screening form bhar dijiye.
+[18:44:15] Okay, sure.
+[18:44:23] After that the doctor will see you and explain the plan.
+[18:44:25] Please have a seat, we'll call you.
+[18:44:31] Thank you.
+[18:51:20] Namaste, welcome to Lumen! Bataiye.
+[18:51:22] Excuse me, lumbar spine MRI ka problem hai, pehli baar aaya hoon.
+[18:51:28] Bataiye, kya concern hai?
+[18:51:34] Mujhe lumbar spine MRI hai.
+[18:51:47] Naam kya hai aapka?
+[18:51:49] Vikram.
+[18:51:51] Your phone number please?
+[18:51:55] Number hai 98362 31677 Before the scan please fill this safety checklist: any implants, pregnancy or contrast allergy?
+[18:52:07] Okay, sure.
+[18:52:14] Uske baad phir doctor consultation, phir plan batayenge.
+[18:52:18] Aap baithiye, aapko bulayenge.
+[18:52:24] [inaudible]
+[18:52:54] Hello, Lumen Clinics, good morning, Shalini speaking.
+[18:53:00] Consultation ka charge front desk pe batayenge.
+[18:53:06] Ji, doctor shaam ko available hain.
+[18:53:13] Haan, gyarah baje
+[18:53:24] Ji, kal ka slot dekhti hoon.
+[18:53:32] [inaudible]
+[19:15:26] Excuse me.
+[19:15:55] Hello ji, aaiye, bataiye kya help karun?
+[19:15:55] [inaudible]
+[19:16:00] Follow-up hai, last time aayi thi.
+[19:16:09] Aapka naam bataiye?
+[19:16:09] Neha Menon.
+[19:16:14] Haan, aapka record khol rahi hoon.
+[19:16:28] Achha, six-month review CT hai aapka, good progress.
+[19:16:29] Pichla scan ya report laaye hain? Radiologist compare karenge.
+[19:16:35] Haan, kar lijiye.
+[19:16:44] Please have a seat, we'll call you.
+[19:16:47] [inaudible]
+[19:17:13] [inaudible]
+[19:17:22] Ji, kal ka slot dekhti hoon.
+[19:17:26] Haan ji, address message kar deti hoon.
+[19:17:39] Naam bata dijiye please.
+[19:17:44] Okay, booking kar di hai.
+[19:17:52] Theek hai, bye.
+[19:23:04] Hi, pehli baar aayi hoon, MRI brain ke liye.
+[19:23:41] Hi, welcome to Lumen Clinics. Bataiye.
+[19:23:45] Bataiye, kya concern hai?
+[19:23:51] [inaudible]
+[19:23:53] Naam kya hai aapka?
+[19:23:54] Rohan Menon.
+[19:23:58] Mobile number bata dijiye.
+[19:24:05] 98889 60218.
+[19:24:12] MRI se pehle yeh safety form bhar dijiye, koi metal, implant ya pacemaker toh nahi hai na?
+[19:24:22] Haan theek hai.
+[19:24:25] Uske baad phir doctor consultation, phir plan batayenge.
+[19:24:30] Report kab tak milega?
+[19:24:32] Shaam chhe baje tak, WhatsApp pe bhi aa jayega.
+[19:24:35] Please have a seat, we'll call you.
+[19:24:43] Thank you.
+[19:35:00] Hello, mera session hai aaj.
+[19:35:29] Ji, kya hai?
+[19:35:34] Can I have your name please?
+[19:35:42] Sameer.
+[19:35:47] Ek second, system me aapki file dekhti hoon.
+[19:35:54] I see, this is your second scan of the series.
+[19:35:59] Did you bring your previous scan CD and report? We'll compare with the prior study.
+[19:36:03] No, not today, I'm in a hurry.
+[19:36:12] No problem, maybe next visit.
+[19:36:20] Aap baithiye, aapko bulayenge.
+[19:36:26] Okay, thanks.
+[19:37:26] Hello, mera session hai aaj.
+[19:37:57] Hi, welcome to Lumen Clinics. Bataiye.
+[19:38:07] Naam kya hai aapka?
+[19:38:09] Vikram.
+[19:38:12] Ek second, system me aapki file dekhti hoon.
+[19:38:27] Achha, second scan of the series hai aapka, good progress.
+[19:38:27] Pichla scan ya report laaye hain? Radiologist compare karenge.
+[19:38:30] TV: aaj ka match barish ki wajah se late shuru hoga.
+[19:38:35] Haan, kar lijiye.
+[19:38:42] How long will the MRI take?
+[19:38:48] About thirty minutes on the table.
+[19:38:55] Khaali pet aana tha kya?
+[19:38:55] Technician aapko confirm karenge.
+[19:39:02] Thank you, wahan baith jaiye.
+[19:39:14] Theek hai, thank you.

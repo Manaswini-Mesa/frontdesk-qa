@@ -294,7 +294,7 @@
      }
     },
     "cost_inr_per_clinic_day": 0.0,
-    "runtime_seconds_per_clinic_day": 0.105
+    "runtime_seconds_per_clinic_day": 0.08
    },
    "validation": {
     "variant": "A",
@@ -587,7 +587,7 @@
      }
     },
     "cost_inr_per_clinic_day": 0.0,
-    "runtime_seconds_per_clinic_day": 0.065
+    "runtime_seconds_per_clinic_day": 0.05
    },
    "holdout": {
     "variant": "A",
@@ -881,7 +881,7 @@
      }
     },
     "cost_inr_per_clinic_day": 0.0,
-    "runtime_seconds_per_clinic_day": 0.11666666666666665
+    "runtime_seconds_per_clinic_day": 0.056666666666666664
    }
   },
   "B": {
@@ -938,6 +938,18 @@
     [
      "HYD1",
      "2026-10-15"
+    ],
+    [
+     "BLR2",
+     "2026-10-13"
+    ],
+    [
+     "BLR2",
+     "2026-10-14"
+    ],
+    [
+     "BLR2",
+     "2026-10-15"
     ]
    ],
    "skipped": []
@@ -987,6 +999,21 @@
     },
     {
      "clinic": "HYD1",
+     "date": "2026-10-15",
+     "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+    },
+    {
+     "clinic": "BLR2",
+     "date": "2026-10-13",
+     "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+    },
+    {
+     "clinic": "BLR2",
+     "date": "2026-10-14",
+     "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+    },
+    {
+     "clinic": "BLR2",
      "date": "2026-10-15",
      "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
     }
@@ -1039,6 +1066,21 @@
      "clinic": "HYD1",
      "date": "2026-10-15",
      "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+    },
+    {
+     "clinic": "BLR2",
+     "date": "2026-10-13",
+     "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+    },
+    {
+     "clinic": "BLR2",
+     "date": "2026-10-14",
+     "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+    },
+    {
+     "clinic": "BLR2",
+     "date": "2026-10-15",
+     "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
     }
    ]
   },
@@ -1089,6 +1131,21 @@
      "clinic": "HYD1",
      "date": "2026-10-15",
      "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+    },
+    {
+     "clinic": "BLR2",
+     "date": "2026-10-13",
+     "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+    },
+    {
+     "clinic": "BLR2",
+     "date": "2026-10-14",
+     "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+    },
+    {
+     "clinic": "BLR2",
+     "date": "2026-10-15",
+     "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
     }
    ]
   }
@@ -1109,33 +1166,33 @@
   "status": "pending_human_labels",
   "standards": {}
  },
- "git": "f32e082",
+ "git": "bb23843",
  "generator": {
-  "clinic_days": 9,
-  "lines": 5561,
-  "visitor_segments": 415,
-  "phone_segments": 90,
-  "staff_segments": 45,
-  "background_segments": 159,
+  "clinic_days": 12,
+  "lines": 7426,
+  "visitor_segments": 554,
+  "phone_segments": 120,
+  "staff_segments": 60,
+  "background_segments": 212,
   "render_validation_rate": 1.0,
   "render_valid_first_try": 1.0,
   "dropped_cards": [],
   "hard_case_counts": {
-   "asr_keyword": 10,
-   "back_to_back": 9,
-   "companion": 13,
-   "inaudible": 9,
-   "merged_line": 10,
-   "nested_phone": 10,
-   "no_apology": 41,
-   "offered_declined": 56,
-   "paraphrase_anchor": 9,
-   "regional": 12,
-   "sarcasm": 10,
-   "self_request": 9,
-   "staff_interrupt": 9,
-   "walk_out": 10,
-   "wrong_anchor": 10
+   "asr_keyword": 13,
+   "back_to_back": 12,
+   "companion": 16,
+   "inaudible": 13,
+   "merged_line": 13,
+   "nested_phone": 13,
+   "no_apology": 48,
+   "offered_declined": 74,
+   "paraphrase_anchor": 12,
+   "regional": 18,
+   "sarcasm": 13,
+   "self_request": 12,
+   "staff_interrupt": 12,
+   "walk_out": 13,
+   "wrong_anchor": 13
   },
   "hard_cases_below_min": [],
   "digests": {
@@ -1147,7 +1204,10 @@
    "PUN1_2026-10-15": "c739c866ccbb80fd",
    "HYD1_2026-10-13": "43fd6ef608120590",
    "HYD1_2026-10-14": "802f365a67d322fb",
-   "HYD1_2026-10-15": "b90b29716b8b877e"
+   "HYD1_2026-10-15": "b90b29716b8b877e",
+   "BLR2_2026-10-13": "5c0a4528e8d64ce0",
+   "BLR2_2026-10-14": "54120f973251c159",
+   "BLR2_2026-10-15": "d79fde378c76c009"
   },
   "planted_stories": {
    "pune_returning_S3": {
@@ -1155,8 +1215,8 @@
     "pass_rate": 0.159
    },
    "other_returning_S3": {
-    "n": 115,
-    "pass_rate": 0.635
+    "n": 175,
+    "pass_rate": 0.646
    },
    "blr_R2_S4": {
     "n": 23,

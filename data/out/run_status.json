@@ -36,6 +36,18 @@
    [
     "HYD1",
     "2026-10-15"
+   ],
+   [
+    "BLR2",
+    "2026-10-13"
+   ],
+   [
+    "BLR2",
+    "2026-10-14"
+   ],
+   [
+    "BLR2",
+    "2026-10-15"
    ]
   ],
   "skipped": []
@@ -85,6 +97,21 @@
    },
    {
     "clinic": "HYD1",
+    "date": "2026-10-15",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "BLR2",
+    "date": "2026-10-13",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "BLR2",
+    "date": "2026-10-14",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "BLR2",
     "date": "2026-10-15",
     "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
    }
@@ -137,6 +164,21 @@
     "clinic": "HYD1",
     "date": "2026-10-15",
     "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "BLR2",
+    "date": "2026-10-13",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "BLR2",
+    "date": "2026-10-14",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "BLR2",
+    "date": "2026-10-15",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
    }
   ]
  },
@@ -185,6 +227,21 @@
    },
    {
     "clinic": "HYD1",
+    "date": "2026-10-15",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "BLR2",
+    "date": "2026-10-13",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "BLR2",
+    "date": "2026-10-14",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "BLR2",
     "date": "2026-10-15",
     "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
    }

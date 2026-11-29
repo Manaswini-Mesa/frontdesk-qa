@@ -44,7 +44,7 @@ def rubric(business_type: str) -> dict:
 
 def all_clinic_days() -> list[tuple[str, str]]:
     out = []
-    for split in ("dev", "validation", "holdout"):
+    for split in pipeline()["splits"]:
         out += [tuple(x) for x in pipeline()["splits"][split]]
     return out
 

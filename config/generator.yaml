@@ -30,6 +30,15 @@ clinics:
       - {id: HYD1-R1, name: Lakshmi, start: "10:00", end: "15:00"}
       - {id: HYD1-R2, name: Swathi, start: "15:00", end: "20:00"}
 
+  BLR2:
+    city: Bengaluru
+    business_type: radiology
+    regional_language: kannada
+    visitors_per_day: [43, 48]
+    roster:
+      - {id: BLR2-R1, name: Divya, start: "10:00", end: "15:00"}
+      - {id: BLR2-R2, name: Shalini, start: "15:00", end: "20:00"}
+
 volumes:
   phone_calls_per_day: 10
   nested_phone_share: 0.3
@@ -196,3 +205,19 @@ businesses:
       - {q: "Kya ghar pe exercise karni padegi?", a: "Haan, therapist aapko chart denge.", route: "Therapist session me sab samjha denge."}
       - {q: "Parking kahan hai?", a: "Basement me, free hai.", route: "Security guard bata denge."}
       - {q: "Can I come in the evening?", a: "Yes, we have slots till eight.", route: "Let me check with the therapist and tell you."}
+  radiology:
+    concerns: ["MRI brain", "CT abdomen", "knee MRI", "ultrasound abdomen", "chest X-ray", "lumbar spine MRI"]
+    plan_stages: ["three-month follow-up MRI", "second scan of the series", "six-month review CT", "post-op follow-up scan"]
+    anchor_short: "screening"
+    anchor_new_keyword: ["MRI se pehle yeh safety form bhar dijiye, koi metal, implant ya pacemaker toh nahi hai na?", "Before the scan please fill this safety checklist: any implants, pregnancy or contrast allergy?", "Contrast lagega, toh pehle allergy aur creatinine wala screening form bhar dijiye."]
+    anchor_new_paraphrase: ["Andar jaane se pehle ek baat puchni hai, body me koi steel ki plate ya clip lagi hai kya, aur koi dawai se reaction hua hai kabhi?", "Ek chhota sa sawaal-jawaab kar lete hain, koi operation me kuch fit hua hai body me, ya ladies me koi chance hai, bata dijiye."]
+    anchor_returning: ["Pichla scan ya report laaye hain? Radiologist compare karenge.", "Did you bring your previous scan CD and report? We'll compare with the prior study."]
+    anchor_returning_paraphrase: ["Jo July me karwaya tha, uski CD aur file de dijiye, doctor dono saath me dekhenge."]
+    anchor_wrong: ["Pehli baar ka full screening form phir se bhar dijiye, shuru se.", "Please fill the new-patient form from the beginning again."]
+    anchor_self_request: ["Mujhe woh safety form bharna hai kya?", "Do you need my old reports?"]
+    anchor_keyword_words: [checklist, implant]
+    qa:
+      - {q: "Report kab tak milega?", a: "Shaam chhe baje tak, WhatsApp pe bhi aa jayega.", route: "Reporting desk pe Ramesh ji exact time batayenge."}
+      - {q: "Khaali pet aana tha kya?", a: "Haan, CT abdomen ke liye chaar ghante khaali pet.", route: "Technician aapko confirm karenge."}
+      - {q: "Insurance cashless hai?", a: "Haan, TPA desk pe form bharna hoga.", route: "TPA desk pe Suresh sir batayenge."}
+      - {q: "How long will the MRI take?", a: "About thirty minutes on the table.", route: "The technician will explain before you go in."}

@@ -3,5 +3,8 @@
   "framework": null,
   "buildCommand": "",
   "installCommand": "",
-  "outputDirectory": "web"
+  "outputDirectory": "web",
+  "headers": [
+    {"source": "/data/(.*)", "headers": [{"key": "Access-Control-Allow-Origin", "value": "*"}]}
+  ]
 }
