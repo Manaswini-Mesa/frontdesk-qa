@@ -93,7 +93,7 @@ function nav(active) {
     if (g !== grp) { html += `<div class="grp">${g}</div>`; grp = g; }
     html += `<a href="#/${id}" class="${id === active ? "on" : ""}"><span class="num">${n}</span>${name}</a>`;
   }
-  html += `<div class="side-foot"><a href="${REPO}" target="_blank" rel="noopener">GitHub repo ↗</a><br>Variant shown: <b>${S.summary.variant}</b><br>All text is redacted.</div>`;
+  html += `<div class="side-foot"><a href="${REPO}" target="_blank" rel="noopener">GitHub repo ↗</a><br><a href="https://radiology-ris-iota.vercel.app/#/qa/conversations" target="_blank" rel="noopener">Used in the radiology RIS ↗</a><br>Variant shown: <b>${S.summary.variant}</b><br>All text is redacted.</div>`;
   $("sidenav").innerHTML = html;
   $("topnav").innerHTML = PAGES.map(([id, name]) => `<a href="#/${id}" class="${id === active ? "on" : ""}">${name}</a>`).join("");
 }

@@ -2,6 +2,8 @@
 
 **Live app:** https://frontdesk-qa.vercel.app · **Spec:** [SPEC.md](SPEC.md) · **Evaluation:** [reports/eval.md](reports/eval.md) · **Where it breaks:** [reports/where_it_breaks.md](reports/where_it_breaks.md)
 
+**Used inside:** the [Lumen Imaging RIS](https://github.com/Manaswini-Mesa/radiology-ris) ([live](https://radiology-ris-iota.vercel.app/#/qa/conversations)) — its QA section shows this engine's scorecard for a radiology reception desk, run on `config/rubric.radiology.yaml` with no code changes (rules-only: 96% boundary F1, 79% verdict agreement on that desk).
+
 > **[Placeholder — my healthcare front-desk story]** At [hospital / clinic], I [your role]. Front-desk quality was judged by a manager
 > listening to a handful of calls a month, so the real patterns — waits during lunch cover, returning patients never offered a
 > follow-up check — stayed invisible. This engine reads every conversation from one unlabelled desk recording, audits it against a
