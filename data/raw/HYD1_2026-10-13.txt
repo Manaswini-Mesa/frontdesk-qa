@@ -1,0 +1,647 @@
+[10:00:32] Hello, Lumen Clinics, good morning, Lakshmi speaking.
+[10:00:36] Okay, booking kar di hai.
+[10:00:41] Consultation ka charge front desk pe batayenge.
+[10:00:50] Aapka number 98932 92359 hai na?
+[10:00:56] [inaudible]
+[10:01:03] Theek hai, bye.
+[10:21:00] Hi, welcome to Lumen Clinics. Bataiye.
+[10:21:02] Hi, pehli baar aayi hoon, neck pain ke liye.
+[10:21:13] Kis cheez ke liye aaye hain aap?
+[10:21:13] Mujhe neck pain hai.
+[10:21:23] Aapka naam bataiye?
+[10:21:27] Rohan.
+[10:21:35] Your phone number please?
+[10:21:37] 98699 10609.
+[10:21:45] Uske baad phir doctor consultation, phir plan batayenge.
+[10:21:52] Aap baithiye, aapko bulayenge.
+[10:21:58] Theek hai, thank you.
+[10:22:19] Hello, Lumen Clinics, Lakshmi bol rahi hoon.
+[10:22:27] Naam bata dijiye please.
+[10:22:36] Haan, gyarah baje available hai.
+[10:22:40] Consultation ka charge front desk pe batayenge.
+[10:22:49] Aapka number 98931 68793 hai na?
+[10:22:58] Ji, rakhti hoon, bye.
+[10:45:24] Hi, pehli baar aayi hoon, kamar dard ke liye.
+[10:45:32] Namaste, welcome to Lumen! Bataiye.
+[10:45:39] What brings you in today?
+[10:45:43] Mujhe kamar dard hai.
+[10:45:47] Token number 60, room 4 please.
+[10:45:51] Can I have your name please?
+[10:45:53] Ananya Nair.
+[10:46:03] Aur aapka phone number?
+[10:46:07] 98210 69722.
+[10:46:14] Aapka free posture check aur mobility assessment kar dete hain pehle.
+[10:46:24] Okay, sure Uske baad phir doctor consultation, phir plan batayenge.
+[10:46:32] Parking kahan hai?
+[10:46:38] Basement me, free hai.
+[10:46:41] Please have a seat, we'll call you.
+[10:46:45] Theek hai,
+[10:47:58] Hi, welcome to Lumen Clinics. Bataiye.
+[10:48:03] Hi, I'm here for my follow-up.
+[10:48:11] Can I have your name please?
+[10:48:14] Mera naam Ananya hai.
+[10:48:24] Haan, aapka record khol rahi hoon.
+[10:48:27] Chhe session ho gaye, aaj progress re-assessment kar lete hain, pehle wale se compare karenge.
+[10:48:36] Haan, kar lijiye.
+[10:48:38] Please have a seat, we'll call you.
+[10:48:46] Okay, thanks.
+[10:54:02] Good morning, welcome. How can I help you?
+[10:54:04] Mera beta hai, isko shoulder stiffness ho raha hai.
+[10:54:09] Aapka naam bataiye?
+[10:54:12] Mera naam Tanvi hai.
+[10:54:17] Today let's do your progress re-a sessment and compare with the start.
+[10:54:21] TV: aaj ka match barish ki wajah se late shuru hoga.
+[10:54:28] Haan theek hai.
+[10:54:28] Ek session ka kitna charge hai?
+[10:54:33] Ek session aath sau, das session ka package bhi hai.
+[10:54:44] Please have a seat, we'll call you.
+[10:54:52] Theek hai, thank you.
+[10:55:09] Hello, Lumen Clinics, good morning, Lakshmi speaking.
+[10:55:19] Ji, kal ka slot dekhti hoon.
+[10:55:25] Naam bata dijiye please.
+[10:55:34] Ji, rakhti hoon, bye.
+[11:02:54] Hi, I'm here for my follow-up.
+[11:03:06] Hi, welcome to Lumen Clinics. Bataiye.
+[11:03:10] Can I have your name please?
+[11:03:14] Mera naam Tanvi hai.
+[11:03:19] Let me pull up your record.
+[11:03:29] Parking kahan hai?
+[11:03:35] Security guard bata denge.
+[11:03:39] Thank you, wahan baith jaiye.
+[11:03:49] Okay, thanks.
+[11:04:24] Hello, Lumen Clinics, Lakshmi bol rahi hoon.
+[11:04:29] Ji, kal ka slot dekhti hoon.
+[11:04:39] Naam bata dijiye please.
+[11:04:48] Thank you for calling, bye.
+[11:13:15] Hello, it's my first time here, I have ghutne me dard.
+[11:13:32] Ji, kya hai?
+[11:13:42] Bataiye, kya concern hai?
+[11:13:50] Mujhe ghutne me dard hai.
+[11:13:54] Aapka naam bataiye?
+[11:13:56] Mera naam Ishita hai.
+[11:14:04] Mobile number bata dijiye.
+[11:14:09] 98717 27549.
+[11:14:11] We'll begin with a free mobility assessment.
+[11:14:20] Abhi nahi, aaj time nahi hai.
+[11:14:30] No problem, maybe next visit.
+[11:14:36] Uske baad phir doctor consultation, phir plan batayenge.
+[11:14:46] Can I come in the evening?
+[11:14:53] Let me check with the therapist and tell you.
+[11:14:58] Thank you, wahan baith jaiye.
+[11:15:07] Thank you.
+[11:15:38] Sir, next patient ready hai.
+[11:15:39] Haan bhejo, two minute.
+[11:24:22] Hello, mera session hai aaj.
+[11:24:41] Hello ji, aaiye, bataiye kya help karun?
+[11:24:45] Can I have your name please?
+[11:24:48] Meera Joshi.
+[11:24:53] Haan, aapka record khol rahi hoon.
+[11:25:02] Haan, aapka session number eight chal raha hai na.
+[11:25:03] Chhe session ho gaye, aaj progress re-assessment kar lete hain, pehle wale se compare karenge.
+[11:25:13] Rehne do, next time.
+[11:25:23] No problem, maybe next visit.
+[11:25:29] Parking kahan hai?
+[11:25:32] Mujhe nahi pata.
+[11:25:39] Aap baithiye, aapko bulayenge.
+[11:25:46] Okay, thanks.
+[11:26:13] Sir, next patient ready hai.
+[11:26:18] Haan bhejo, two minute.
+[11:55:35] Hi, I'm here for my follow-up.
+[11:58:12] Namaste, welcome to Lumen! Bataiye.
+[11:58:16] Can I have your name please?
+[11:58:19] Tanvi.
+[11:58:25] Haan, aapka record khol rahi hoon.
+[11:58:32] I see, this is your teesra hafta.
+[11:58:41] Parking kahan hai?
+[11:58:53] Mujhe nahi pata.
+[11:59:00] Please have a seat, we'll call you.
+[11:59:03] Okay, thanks.
+[12:17:49] Hello ji, aaiye, bataiye kya help karun?
+[12:17:52] Hi, I'm here for my follow-up.
+[12:17:56] Aapka naam bataiye?
+[12:18:03] Pooja.
+[12:18:05] Ek second, system me aapki file dekhti hoon.
+[12:18:15] Achha, sixth session hai aapka, good progress.
+[12:18:21] Today let's do your progress re-assessment and compare with the start.
+[12:18:28] Rehne do, next time.
+[12:18:32] No problem, maybe next visit.
+[12:18:40] Please have a seat, we'll call you.
+[12:18:44] Okay, thanks.
+[12:20:30] Namaskaram, naaku kamar dard undi.
+[12:20:55] Hi, welcome to Lumen Clinics. Bataiye.
+[12:21:02] Kis cheez ke liye aaye hain aap?
+[12:21:08] I have kamar dard for a few months.
+[12:21:15] Aapka naam bataiye?
+[12:21:15] Aditi Sharma.
+[12:21:28] Aur aapka phone number?
+[12:21:32] 98328 34292.
+[12:21:38] Shuru karne se pehle ek free mobility assessment kar lete hain, bees minute lagenge.
+[12:21:45] Haan, kar lijiye.
+[12:21:56] Aap baithiye, aapko bulayenge.
+[12:22:03] Sare, kurchuntanu.
+[12:23:16] Hello?
+[12:23:52] Haan, bolo.
+[12:23:57] Follow-up hai, last time aayi thi.
+[12:24:06] Can I have your name please? Divya.
+[12:24:17] Ek session ka kitna charge hai?
+[12:24:18] Ek session aath sau, das session ka package bhi hai.
+[12:24:29] Kya ghar pe exercise karni padegi?
+[12:24:32] Pata nahi.
+[12:24:39] Please have a seat, we'll call you.
+[12:24:44] Theek hai, thank you.
+[12:25:11] Good morning, welcome. How can I help you?
+[12:25:15] Doctor ne aaj aane bola tha, last time aayi thi.
+[12:25:18] Aapka naam bataiye?
+[12:25:23] Aakash.
+[12:25:35] Haan, aapka record khol rahi hoon.
+[12:25:43] Haan, aapka teesra hafta chal raha hai na.
+[12:25:53] Chhe session ho gaye, aaj progress re-assessment kar lete hain, pehle wale se compare karenge.
+[12:26:03] No, not today, I'm in a hurry.
+[12:26:06] Koi baat nahi, next time kar lenge.
+[12:26:13] Parking kahan hai?
+[12:26:22] Security guard bata denge.
+[12:26:29] Thank you, wahan baith jaiye.
+[12:26:32] Thank you.
+[12:26:54] Hello, Lumen Clinics, good morning, Lakshmi speaking.
+[12:27:01] Ji, doctor shaam ko available hain.
+[12:27:07] Ji, kal ka slot dekhti hoon.
+[12:27:14] Consultation ka charge front desk pe batayenge.
+[12:27:20] Naam bata dijiye please.
+[12:27:31] Theek hai, bye.
+[12:36:18] Excuse me, kamar dard ka problem hai, pehli baar aaya hoon.
+[12:36:28] Hello ji, aaiye, bataiye kya help karun?
+[12:36:40] Jaldi bolo, line lagi hai.
+[12:36:41] Kis cheez ke liye aaye hain aap?
+[12:36:47] Mujhe kamar dard hai.
+[12:36:53] Aapka naam bataiye?
+[12:36:56] Varun.
+[12:37:03] Shuru karne se pehle ek free mobility assessment kar lete hain, bees minute lagenge.
+[12:37:11] Haan, kar lijiye.
+[12:37:17] Uske baad phir doctor consultesion, phir plan batayenge.
+[12:37:23] Can I come in the evening?
+[12:37:23] Token number 49, Dr. Rao ke paas jaiye.
+[12:37:30] Let me check with the therapist and tell you.
+[12:37:34] Parking kahan hai?
+[12:37:43] Security guard bata denge.
+[12:37:47] Please have a seat, we'll call you.
+[12:37:57] Thank you.
+[12:38:44] Hi, I'm here for my follow-up.
+[12:39:17] Haan, next.
+[12:39:28] Can I have your name please?
+[12:39:33] Mera naam Aakash hai.
+[12:39:41] Haan, aapka record khol rahi hoon.
+[12:39:51] Achha, session number eight hai aapka, good progress.
+[12:39:57] [inaudible]
+[12:40:01] Haan, kar lijiye.
+[12:40:05] Parking kahan hai?
+[12:40:13] Basement me, free hai.
+[12:40:19] Thank you, wahan baith jaiye.
+[12:40:26] Theek hai, thank you.
+[12:41:00] Hello, Lumen Clinics, Lakshmi bol rahi hoon.
+[12:41:12] Haan, gyarah baje available hai.
+[12:41:14] Haan ji, address message kar deti hoon.
+[12:41:20] Ji, rakhti hoon, bye.
+[12:43:35] Hi.
+[12:44:10] Hello ji, aaiye, bataiye kya help karun?
+[12:44:20] Follow-up hai, last time aayi thi.
+[12:44:26] Can I have your name please? Shreya Joshi.
+[12:44:33] Let me pull up your record.
+[12:44:34] Let's do a fresh first assessment for you.
+[12:44:40] Haan theek hai.
+[12:44:48] Parking kahan hai?
+[12:44:56] Basement me, free hai.
+[12:45:04] Thank you, wahan
+[12:45:09] Theek hai, thank you.
+[12:53:29] Excuse me.
+[12:53:58] Haan, next.
+[12:54:04] What brings you in today?
+[12:54:06] Pehli baar aayi hoon. Mujhe kamar dard hai.
+[12:54:14] Can I have your name please?
+[12:54:15] [inaudible]
+[12:54:15] Token number 13, Dr. Rao ke paas jaiye.
+[12:54:21] Mobile number bata dijiye.
+[12:54:24] 98736 50571.
+[12:54:30] We'll begin with a free mobility asessment.
+[12:54:30] Token number 16, Dr. Rao ke paas jaiye.
+[12:54:41] Okay, sure.
+[12:54:45] Uske baad phir doctor consultation, phir plan batayenge.
+[12:54:48] Kya ghar pe exercise karni padegi?
+[12:54:54] Therapist session me sab samjha denge.
+[12:54:59] Ek session ka kitna charge hai?
+[12:55:07] Ek session aath sau, das session ka package bhi hai.
+[12:55:08] Aap baithiye, aapko bulayenge.
+[12:55:15] Theek hai, thank you.
+[12:55:40] Hello, Lumen Clinics, good morning, Lakshmi speaking.
+[12:55:47] Ji, kal ka slot dekhti hoon.
+[12:55:49] Token number 55, Dr. Rao ke paas jaiye.
+[12:55:53] Okay, booking kar di hai.
+[12:55:54] TV: aaj ka match barish ki wajah se late shuru hoga.
+[12:56:03] Ji, rakhti hoon, bye.
+[12:59:59] Hello, it's my first time here, I have knee pain.
+[13:00:25] Hi, welcome to Lumen Clinics. Bataiye.
+[13:00:33] What brings you in today?
+[13:00:36] Mujhe knee pain hai.
+[13:00:42] Can I have your name please?
+[13:00:48] Manoj.
+[13:00:54] Mobile number bata dijiye.
+[13:00:56] 98302 13613.
+[13:01:00] We'll begin with a free mobility assessment.
+[13:01:08] Okay, sure.
+[13:01:12] Uske baad phir doctor consultation, phir plan batayenge.
+[13:01:12] Ek session ka kitna charge hai?
+[13:01:18] Billing desk pe package detail milegi.
+[13:01:26] Aap baithiye, aapko bulayenge.
+[13:01:32] Theek hai, thank you.
+[13:23:48] Hello, it's my first time here, I have shoulder stiffness.
+[13:24:23] Namaste, welcome to Lumen! Bataiye.
+[13:24:29] Kis cheez ke liye aaye hain aap?
+[13:24:40] shoulder stiffness ho raha hai, kaafi time se.
+[13:24:44] Can I have your name please?
+[13:24:45] Aditi Patil.
+[13:24:53] Your phone number please?
+[13:24:57] Number hai 98245 45797.
+[13:25:01] We'll begin with a free mobility assessment.
+[13:25:13] Haan theek hai.
+[13:25:18] Thank you, wahan baith jaiye.
+[13:25:30] Thank you.
+[13:26:46] Hello, it's my first time here, I have kamar dard.
+[13:27:19] Hello ji, aaiye, bataiye kya help karun?
+[13:27:23] Jaldi bolo, line lagi hai.
+[13:27:34] Kis cheez ke liye aaye hain aap?
+[13:27:38] I have kamar dard for a few months.
+[13:27:44] Naam kya hai aapka?
+[13:27:49] Mera naam
+[13:27:51] Token number 47, room 3 please.
+[13:27:54] Your phone number please?
+[13:27:54] 98880 23046.
+[13:28:05] [inaudible]
+[13:28:07] Thank you.
+[13:32:21] Hi.
+[13:32:52] Hello ji, aaiye, bataiye kya help karun? Follow-up hai, last time aayi thi.
+[13:33:06] Aapka naam bataiye?
+[13:33:08] Mera naam Ritika hai.
+[13:33:18] Haan, aapka record khol rahi hoon.
+[13:33:27] Achha, second week of the plan hai aapka, good progress.
+[13:33:33] Parking kahan hai?
+[13:33:38] Security guard bata denge.
+[13:33:49] Thank you, wahan baith jaiye.
+[13:33:49] Theek hai, thank you.
+[13:34:21] Good morning, welcome. How can I help you?
+[13:34:25] Hi, I'm here for my follow-up.
+[13:34:30] Aapka naam bataiye?
+[13:34:34] Ritika.
+[13:34:40] Let me pull up your record.
+[13:34:51] Achha, teesra hafta hai aapka, good progress.
+[13:34:54] Kya ghar pe exercise karni padegi?
+[13:35:02] Haan, therapist aapko chart denge.
+[13:35:10] Please have a seat, we'll call you.
+[13:35:18] Theek hai, thank you.
+[13:36:25] Doctor ne aaj aane bola tha, last time aayi thi.
+[13:36:54] Haan?
+[13:36:56] TV: breaking news,
+[13:37:03] Can I have your name please?
+[13:37:06] Aakash Rao.
+[13:37:12] Let me pull up your record.
+[13:37:22] I see, this is your second week of the plan.
+[13:37:22] Token number 22, room 4 please.
+[13:37:28] Today let's do your prow grace re-asses mint and compare with the start.
+[13:37:36] No, not today, I'm in a hurry.
+[13:37:39] Koi baat nahi, next time kar lenge.
+[13:37:47] Aap baithiye, aapko bulayenge Theek hai, thank you.
+[13:39:24] Excuse me, kamar dard ka problem hai, pehli baar aaya hoon.
+[13:39:46] Namaste, welcome to Lumen! Bataiye.
+[13:39:49] Bataiye, kya concern hai?
+[13:39:52] [inaudible]
+[13:39:58] Uske baad phir doctor consultation, phir plan batayenge.
+[13:40:04] Can I come in the evening?
+[13:40:09] Yes, we have slots till eight.
+[13:40:15] Please have a seat, we'll call you.
+[13:40:20] [inaudible]
+[13:54:03] Hello ji, aaiye, bataiye kya help karun?
+[13:54:10] Excuse me.
+[13:54:13] Bataiye, kya concern hai?
+[13:54:17] Pehli baar aayi hoon. Mujhe knee pain hai.
+[13:54:20] Naam kya hai aapka?
+[13:54:28] Divya Menon.
+[13:54:33] Shuru karne se pehle ek free mobile ity assessment kar lete hain, bees minute lagenge.
+[13:54:38] Okay, sure.
+[13:54:40] Parking kahan hai?
+[13:54:49] Security guard bata denge.
+[13:54:57] Thank you, wahan baith jaiye.
+[13:55:01] Thank you.
+[14:14:25] Mera beta hai, isko back pain ho raha hai.
+[14:15:02] Namaste, welcome to Lumen! Bataiye.
+[14:15:07] Naam kya hai aapka?
+[14:15:11] Token number 38, Dr. Rao ke paas jaiye.
+[14:15:16] Mera naam Divya hai.
+[14:15:21] Let me pull up your record.
+[14:15:25] Achha, second week of the plan hai aapka, good progress.
+[14:15:34] Kya ghar pe exercise karni padegi?
+[14:15:38] Haan, therapist aapko chart denge.
+[14:15:40] Please have a seat, we'll call you.
+[14:15:49] Thank you.
+[14:22:47] Hello?
+[14:23:25] Hello ji, aaiye, bataiye kya help karun?
+[14:23:31] Follow-up hai, last time aayi thi.
+[14:23:36] Naam kya hai aapka?
+[14:23:39] Mera naam Ishita hai.
+[14:23:47] Haan, aapka record khol rahi hoon.
+[14:23:59] I see, this is your sixth session.
+[14:24:00] Can I come in the evening?
+[14:24:02] Yes, we have slots till eight.
+[14:24:09] Kya ghar pe exercise karni padegi?
+[14:24:12] Haan, therapist aapko chart denge.
+[14:24:23] Thank you,
+[14:24:26] Thank you.
+[14:44:58] Excuse me.
+[14:45:05] Ji, kya hai?
+[14:45:12] Follow-up hai, last time aayi thi.
+[14:45:18] Naam kya hai aapka?
+[14:45:22] Mera naam Arjun hai.
+[14:45:23] Today let's do your progress re-assessment and compare with the start.
+[14:45:31] Haan theek hai.
+[14:45:35] Kya ghar pe exercise karni padegi?
+[14:45:46] I don't know.
+[14:45:55] Thank you, wahan baith jaiye.
+[14:46:04] Theek hai, thank you.
+[15:00:00] Hi, follow-up ke liye aayi hoon.
+[15:00:12] Haan, bolo.
+[15:00:17] Naam kya hai aapka?
+[15:00:20] Mera naam Vikram hai.
+[15:00:31] Ek second, system me aapki file dekhti hoon.
+[15:00:44] Haan, aapka sixth session chal raha hai na.
+[15:00:47] Mujhe assessment karwana hai.
+[15:00:56] Haan ho jayega, baithiye.
+[15:00:57] Can I come in the evening?
+[15:01:03] Yes, we have slots till eight.
+[15:01:09] Please have a seat, we'll call you.
+[15:01:16] Thank you.
+[15:17:27] Excuse me.
+[15:17:49] Namaste, welcome to Lumen! Bataiye.
+[15:17:52] Kis cheez ke liye aaye hain aap?
+[15:18:02] Pehli baar aayi hoon. neck pain ho raha hai, kaafi time se.
+[15:18:05] Can I have your name please?
+[15:18:07] Ishita.
+[15:18:15] Your phone number please?
+[15:18:25] 98957 57662.
+[15:18:31] Aapka free posture check aur mobility asessment kar dete hain pehle.
+[15:18:36] Haan theek hai.
+[15:18:45] After that the doctor will see you and explain the plan.
+[15:18:48] Kya ghar pe exercise karni padegi?
+[15:18:55] Therapist session me sab samjha denge.
+[15:19:03] Ek session ka kitna charge hai?
+[15:19:12] Ek session aath sau, das session ka package bhi hai.
+[15:19:16] Please have a seat, we'll call you.
+[15:19:21] Okay, thanks.
+[15:20:48] Good morning, welcome. How can I help you?
+[15:20:53] Excuse me, kamar dard ka problem hai, pehli baar aaya hoon.
+[15:21:02] Kis cheez ke liye aaye hain aap?
+[15:21:11] kamar dard ho raha hai, kaafi time se.
+[15:21:12] Aapka naam bataiye?
+[15:21:14] Karthik Reddy.
+[15:21:22] Your phone number please?
+[15:21:27] 98417 88114.
+[15:21:34] We'll begin with a free mobility assessment.
+[15:21:42] Okay, sure.
+[15:21:53] Uske baad phir doctor consultation, phir plan batayenge.
+[15:21:59] Can I come in the evening?
+[15:22:01] Yes, we have slots till eight.
+[15:22:11] Please have a seat, we'll call you.
+[15:22:15] Okay, thanks.
+[15:24:09] Hi, pehli baar aayi hoon, knee pain ke liye.
+[15:24:44] Namaste, welcome to Lumen! Bataiye.
+[15:24:46] Kis cheez ke liye aaye hain aap?
+[15:24:51] I have knee pain for a few months.
+[15:25:00] Naam kya hai aapka?
+[15:25:00] Mera naam Aditi hai.
+[15:25:07] Mobile number bata dijiye.
+[15:25:10] Number hai 98689 13602.
+[15:25:16] After that the doctor will see you and explain the plan.
+[15:25:20] Parking kahan hai?
+[15:25:23] Security guard bata denge.
+[15:25:26] Bahut badhiya, form phir se bhool gaye, great.
+[15:25:27] TV: aaj ka match barish ki wajah se late shuru hoga.
+[15:25:35] Please have a seat, we'll call you.
+[15:25:37] Theek hai, thank you.
+[17:06:42] Namaste, welcome to Lumen! Bataiye.
+[17:06:49] Hello, it's my first time here, I have shoulder stiffness.
+[17:06:55] What brings you in today?
+[17:07:04] shoulder stiffness ho raha hai, kaafi time se.
+[17:07:12] Aapka naam bataiye?
+[17:07:14] Karthik.
+[17:07:18] Aur aapka phone number?
+[17:07:25] 98416 41735.
+[17:07:26] Aapka free posture check aur mobility assessment kar dete hain pehle.
+[17:07:36] Haan, kar lijiye.
+[17:07:44] Aap baithiye, aapko bulayenge.
+[17:07:45] Thank you.
+[17:08:19] Sir, next patient ready hai.
+[17:08:21] Haan bhejo, two minute.
+[17:27:26] Doctor ne aaj aane bola tha, last time aayi thi.
+[17:27:38] Good morning, welcome. How can I help you?
+[17:27:47] Can I have your name please?
+[17:27:47] Sameer.
+[17:27:58] Ek second, system me aapki file dekhti hoon.
+[17:28:06] Today let's do your progress re-assessment and compare with the start.
+[17:28:06] TV: aaj ka match barish ki wajah se late shuru hoga.
+[17:28:12] Rehne do, next time.
+[17:28:16] Koi baat nahi, next time kar lenge.
+[17:28:25] Please have a seat, we'll call you.
+[17:28:33] Thank you.
+[17:46:44] Hello, it's my first time here, I have ghutne me dard.
+[17:46:47] Good morning, welcome. How can I help you?
+[17:46:47] Bataiye, kya concern hai?
+[17:46:51] Mujhe ghutne me dard hai.
+[17:47:03] Naam kya hai aapka?
+[17:47:07] Vikram.
+[17:47:16] Your phone number please?
+[17:47:17] Number hai 98691 60094.
+[17:47:18] Token number 42, room 3 please.
+[17:47:23] Madam, room two khali hai, next bhejo.
+[17:47:26] Ji sir, abhi bhejti hoon.
+[17:47:32] Aapka free posture check aur mobility assessment kar dete hain pehle.
+[17:47:34] Haan, kar lijiye.
+[17:47:40] Uske baad phir doctor consultation, phir plan batayenge.
+[17:47:43] Please have a seat, we'll call you.
+[17:47:45] Theek hai, thank you.
+[17:48:56] Excuse me, knee pain ka problem hai, pehli baar aaya hoon.
+[17:49:11] Hello ji, aaiye, bataiye kya help karun?
+[17:49:16] Kis cheez ke liye aaye hain aap?
+[17:49:26] I have knee pain for a few months.
+[17:49:32] Can I have your name please?
+[17:49:38] Mera naam Vikram hai.
+[17:49:45] Aur aapka phone number?
+[17:49:49] Number hai 98481 43568.
+[17:49:51] Aapka free posture check aur mobility assessment kar dete hain pehle.
+[17:50:01] Okay, sure.
+[17:50:01] After that the doctor will see you and explain the plan.
+[17:50:10] Ek session ka kitna charge hai?
+[17:50:16] Ek session aath sau, das session ka package bhi hai.
+[17:50:22] Aap baithiye, aapko bulayenge.
+[17:50:28] Theek hai, thank you.
+[17:50:40] Hello?
+[17:50:49] Haan, next.
+[17:50:59] Kis cheez ke liye aaye hain aap?
+[17:51:07] Pehli baar aayi hoon. back pain ho raha hai, kaafi time se.
+[17:51:14] Aapka naam bataiye?
+[17:51:15] Aakash.
+[17:51:19] Your phone number please?
+[17:51:27] Number hai 98141 64239.
+[17:51:32] Uske baad phir doctor consultation, phir plan batayenge.
+[17:51:41] Kya ghar pe exercise karni padegi?
+[17:51:46] Haan, therapist aapko chart denge.
+[17:51:54] Please have a seat, we'll call you.
+[17:52:01] Theek hai, thank you.
+[17:58:41] Hi, welcome to Lumen Clinics. Bataiye.
+[17:58:42] Hi, pehli baar aayi hoon, ghutne me dard ke liye.
+[17:58:51] Bataiye, kya concern hai?
+[17:59:01] Mujhe ghutne me dard hai.
+[17:59:01] Aapka naam bataiye?
+[17:59:05] Mera naam Ishita hai.
+[17:59:13] Your phone number please?
+[17:59:14] 98786 86970.
+[17:59:19] Aapka free posture check aur mobility assessment kar dete hain pehle.
+[17:59:27] Haan, kar lijiye.
+[17:59:31] After that the doctor will see you and explain the plan.
+[17:59:38] Can I come in the evening?
+[17:59:46] Let me check with the therapist and tell you.
+[17:59:55] Kya ghar pe exercise karni padegi?
+[18:00:03] Haan, therapist aapko chart denge.
+[18:00:12] [inaudible]
+[18:00:19] Theek hai, thank you.
+[18:01:07] Hi.
+[18:01:21] Hello ji, aaiye, bataiye kya help karun?
+[18:01:23] What brings you in today?
+[18:01:29] Pehli baar aayi hoon. Mujhe back pain hai.
+[18:01:35] Aapka naam bataiye?
+[18:01:37] Manoj Menon.
+[18:01:40] Your phone number please?
+[18:01:43] Number hai 98930 15407.
+[18:01:49] Ek baar chalke aur jhukke dikhana padega, angles note karenge, free hai, phir plan banega.
+[18:01:59] Okay, sure.
+[18:02:05] After that the doctor will see you and explain the plan.
+[18:02:07] Can I come in the evening?
+[18:02:12] Mujhe nahi pata.
+[18:02:14] Please have a seat, we'll call you.
+[18:02:21] Okay, thanks.
+[18:02:59] Hello, Lumen Clinics, Swathi bol rahi hoon.
+[18:03:09] Haan ji, address message kar deti hoon.
+[18:03:19] Naam bata dijiye please.
+[18:03:28] Theek hai, bye.
+[18:05:44] Hi, welcome to Lumen Clinics. Bataiye.
+[18:05:48] Hi, pehli baar aayi hoon, neck pain ke liye.
+[18:05:56] Bataiye, kya concern hai?
+[18:06:02] Mujhe neck pain hai.
+[18:06:08] Can I have your name please?
+[18:06:11] Meera.
+[18:06:20] Your phone number please?
+[18:06:23] Number hai 98224 82422.
+[18:06:25] We'll begin with a free mobility assessment.
+[18:06:34] Rehne do, next time.
+[18:06:37] Koi baat nahi, next time kar lenge.
+[18:06:41] After that the doctor will see you and explain the plan.
+[18:06:44] TV: breaking news,
+[18:06:46] Please have a
+[18:06:56] Thank you.
+[18:07:21] Doctor, ek walk-in hai, bees minute me dekh lenge?
+[18:07:31] Haan, bula lena.
+[18:22:35] Namaste, welcome to Lumen! Bataiye.
+[18:22:39] Hello, it's my first time here, I have ghutne me dard.
+[18:22:45] Dikh nahi raha busy hoon? Wait karo.
+[18:22:50] Kis cheez ke liye aaye hain aap?
+[18:22:53] Mujhe ghutne me dard hai.
+[18:23:01] Naam kya hai aapka?
+[18:23:04] Rahul Nair.
+[18:23:07] Mobile number bata dijiye.
+[18:23:11] 98560 97737.
+[18:23:14] Aapka free posture check aur mobility assessment kar dete hain pehle.
+[18:23:23] [inaudible]
+[18:23:28] After that the doctor will see you and explain the plan.
+[18:23:34] Kya ghar pe exercise karni padegi?
+[18:23:36] Therapist session me sab samjha denge.
+[18:23:38] Please have a seat, we'll call you.
+[18:23:46] Theek hai, thank you.
+[18:25:10] Hi.
+[18:25:14] Hello, Lumen Clinics, good morning, Swathi speaking.
+[18:25:23] Naam bata
+[18:25:33] Okay, booking kar di hai.
+[18:25:36] Aapka number 98944 34146 hai na?
+[18:25:42] Haan ji, address message kar deti hoon.
+[18:25:56] Ji, rakhti hoon, bye.
+[18:26:31] Hi, welcome to Lumen Clinics. Bataiye.
+[18:26:39] Kis cheez ke liye aaye hain aap?
+[18:26:46] Pehli baar aayi hoon. I have kamar dard for a few months.
+[18:26:50] Aapka naam bataiye?
+[18:26:55] Shreya Reddy Your phone number please?
+[18:26:58] Token number 55, Dr. Rao ke paas jaiye.
+[18:27:01] Number hai 98944 34146.
+[18:27:04] We'll begin with a free mobility assessment.
+[18:27:11] Haan, kar lijiye.
+[18:27:20] Uske baad phir doctor consultation, phir plan batayenge.
+[18:27:27] Kya ghar pe exercise karni padegi?
+[18:27:27] TV: aaj ka match barish ki wajah se late shuru hoga.
+[18:27:29] Haan, therapist aapko chart denge.
+[18:27:36] Can I come in the evening?
+[18:27:39] Yes, we have slots till eight.
+[18:27:43] Thank you, wahan baith jaiye.
+[18:27:43] Theek hai,
+[18:28:20] Hello, Lumen Clinics, Swathi bol rahi hoon.
+[18:28:32] Aapka number 98366 31622 hai na?
+[18:28:44] Haan ji, address message kar deti hoon.
+[18:28:48] Okay, booking kar di hai.
+[18:28:56] [inaudible]
+[18:29:03] Ji, rakhti hoon, bye.
+[19:03:53] Hi, welcome to Lumen Clinics. Bataiye.
+[19:04:00] Hello, it's my first time here, I have shoulder stiffness.
+[19:04:05] Ek baar me samajh nahi aata kya?
+[19:04:12] Bataiye, kya concern hai?
+[19:04:16] shoulder stiffness ho raha hai, kaafi time se.
+[19:04:25] Can I have your name please?
+[19:04:26] Ishita.
+[19:04:35] Aur aapka phone number?
+[19:04:38] Number hai 98831 82102.
+[19:04:40] Shuru karne se pehle ek free mobile ity assessment kar lete hain, bees minute lagenge [inaudible]
+[19:04:49] TV: aaj ka match barish ki wajah se late shuru hoga.
+[19:04:50] Thank you, wahan baith jaiye.
+[19:04:58] Theek hai, thank you.
+[19:13:05] Hello, it's my first time here, I have shoulder stiffness.
+[19:13:34] Hello ji, aaiye, bataiye kya help karun?
+[19:13:40] Dikh nahi raha busy hoon? Wait karo.
+[19:13:44] Kis cheez ke liye aaye hain aap?
+[19:13:52] shoulder stiffness ho raha hai, kaafi time se.
+[19:13:59] Aapka naam bataiye?
+[19:14:00] Meera Gupta.
+[19:14:04] Aur aapka phone number?
+[19:14:07] Number hai 98912 99163 We'll begin with a free mobility assessment.
+[19:14:23] Haan, kar lijiye.
+[19:14:28] Uske baad phir doctor consultation, phir plan batayenge.
+[19:14:29] Kya ghar pe exercise karni padegi?
+[19:14:37] Haan, therapist aapko chart denge.
+[19:14:44] Please have a seat, we'll call you Okay, thanks.
+[19:32:03] Good morning, welcome. How can I help you?
+[19:32:08] Namaskaram, naaku ghutne me dard undi.
+[19:32:13] Can I have your name please?
+[19:32:18] Varun.
+[19:32:22] Haan, aapka record khol rahi hoon.
+[19:32:30] Haan, aapka sixth session chal raha hai na.
+[19:32:34] Today let's do your progress re-assessment and compare with the start.
+[19:32:39] Okay, sure.
+[19:32:45] Kya ghar pe exercise karni padegi?
+[19:32:49] TV: aaj ka match barish ki wajah se late shuru hoga.
+[19:32:55] Haan, therapist aapko chart denge.
+[19:33:02] Please have a seat, we'll call you.
+[19:33:07] Sare, kurchuntanu.
+[19:35:00] Hi.
+[19:37:03] Namaste, welcome to Lumen! Bataiye.
+[19:37:06] Follow-up hai, last time aayi thi.
+[19:37:15] Naam kya hai aapka?
+[19:37:20] Mera naam Ritika hai.
+[19:37:25] Ek second, system me aapki file dekhti hoon.
+[19:37:31] Haan, aapka sixth session chal raha hai na.
+[19:37:34] Today let's do your progress re-assessment and compare with the start.
+[19:37:41] Haan, kar lijiye.
+[19:37:44] Thank you, wahan baith jaiye.
+[19:37:53] Thank you.
+[19:38:44] Doctor ne aaj aane bola tha, last time aayi thi.
+[19:40:19] Excuse me, sun rahe ho?
+[19:41:54] Forget it, I'll come later.

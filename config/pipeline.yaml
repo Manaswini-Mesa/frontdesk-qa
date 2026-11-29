@@ -1,0 +1,64 @@
+version: "1.0.0"
+
+clinics:
+  BLR1: {city: Bengaluru, business_type: skin_hair, brand: Lumen Clinics, rubric: config/rubric.skin_hair.yaml}
+  PUN1: {city: Pune, business_type: dental, brand: Lumen Clinics, rubric: config/rubric.dental.yaml}
+  HYD1: {city: Hyderabad, business_type: physio, brand: Lumen Clinics, rubric: config/rubric.physio.yaml}
+
+splits:
+  dev:        [[BLR1, "2026-10-13"], [BLR1, "2026-10-14"], [PUN1, "2026-10-13"], [PUN1, "2026-10-14"]]
+  validation: [[BLR1, "2026-10-15"], [PUN1, "2026-10-15"]]
+  holdout:    [[HYD1, "2026-10-13"], [HYD1, "2026-10-14"], [HYD1, "2026-10-15"]]
+
+ingest:
+  raw_dir: data/raw
+  line_id_format: "{clinic}-{date}-{n:04d}"
+
+rules:
+  # gaps in seconds
+  boundary_gap_strong: 45
+  boundary_gap_soft: 20
+  phone_max_lines: 14
+  phone_line_gap_min: 4
+  staff_max_lines: 3
+  high_confidence: 0.8
+
+llm:
+  enabled_if_key: true            # LLM stages run only when ANTHROPIC_API_KEY is set
+  default_model: claude-haiku-5-5
+  escalation_model: claude-sonnet-5-5
+  max_tokens: 8000
+  cache_dir: data/cache
+  window_lines: 60
+  window_overlap: 15
+  retag_context_lines: 10
+  pricing_usd_per_mtok:           # Anthropic first-party list prices; update when they change
+    claude-haiku-5-5: {input: 0.10, output: 0.50}
+    claude-sonnet-5-5: {input: 2.00, output: 10.00}
+  usd_to_inr: 84.0
+
+audit:
+  escalate_below_confidence: 0.7
+  s3_votes: 3
+  review_below_confidence: 0.6
+  review_qc_rate: 0.05
+  review_seed: 7
+
+aggregate:
+  verbatims_per_problem: 3
+  ci_level: 0.90
+
+targets:
+  boundary_f1: 0.90
+  phone_precision: 0.95
+  phone_recall: 0.90
+  speaker_accuracy: 0.92
+  visitor_type_accuracy: 0.90
+  verdict_agreement: 0.88
+  kappa: 0.70
+  evidence_validity: 0.95
+  cost_inr_per_clinic_day: 40
+  runtime_seconds_per_clinic_day: 180
+
+retention:
+  raw_transcript_days: 30

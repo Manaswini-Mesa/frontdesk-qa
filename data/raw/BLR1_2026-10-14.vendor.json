@@ -1,0 +1,4568 @@
+{
+ "utterances": [
+  {
+   "start": 36023.0,
+   "end": 36025.8,
+   "text": "Priya, aaj ka collection report bhej dena.",
+   "confidence": 0.97,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36026.0,
+   "end": 36028.4,
+   "text": "Ji sir, shaam tak bhejti hoon.",
+   "confidence": 0.73,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36034.0,
+   "end": 36035.0,
+   "text": "Theek hai.",
+   "confidence": 0.84,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 36538.0,
+   "end": 36540.4,
+   "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+   "confidence": 0.64,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36538.0,
+   "end": 36542.4,
+   "text": "Excuse me, hair fall ka problem hai, pehli baar aaya hoon.",
+   "confidence": 0.76,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 36549.0,
+   "end": 36550.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.69,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36551.0,
+   "end": 36552.0,
+   "text": "Rohan Sharma.",
+   "confidence": 0.66,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 36557.0,
+   "end": 36558.6,
+   "text": "Aur aapka phone number?",
+   "confidence": 0.61,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36558.0,
+   "end": 36559.0,
+   "text": "98738 98519.",
+   "confidence": 0.71,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36565.0,
+   "end": 36569.4,
+   "text": "Pehle ek free skin analysis kar lete hain, das minute lagenge.",
+   "confidence": 0.76,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 36567.0,
+   "end": 36569.4,
+   "text": "Token number 35, room 2 please.",
+   "confidence": 0.66,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 36572.0,
+   "end": 36573.0,
+   "text": "Okay, sure.",
+   "confidence": 0.6,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 36579.0,
+   "end": 36583.4,
+   "text": "After that the doctor will see you and explain the plan.",
+   "confidence": 0.55,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36584.0,
+   "end": 36586.0,
+   "text": "Consultation ka kitna charge hai?",
+   "confidence": 0.75,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 36590.0,
+   "end": 36592.8,
+   "text": "Billing desk pe Ramesh ji detail batayenge.",
+   "confidence": 0.97,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36591.0,
+   "end": 36592.2,
+   "text": "Thank you, wahan",
+   "confidence": 0.89,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36601.0,
+   "end": 36602.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.59,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 36718.0,
+   "end": 36719.0,
+   "text": "Hello?",
+   "confidence": 0.91,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 36739.0,
+   "end": 36741.4,
+   "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+   "confidence": 0.97,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36745.0,
+   "end": 36747.4,
+   "text": "Follow-up hai, last time aayi thi.",
+   "confidence": 0.63,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 36752.0,
+   "end": 36753.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.66,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 36758.0,
+   "end": 36761.6,
+   "text": "[inaudible] Ek second, system me aapki file dekhti hoon.",
+   "confidence": 0.95,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 36765.0,
+   "end": 36767.8,
+   "text": "I see, this is your third month.",
+   "confidence": 0.79,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36776.0,
+   "end": 36778.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.95,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36782.0,
+   "end": 36783.0,
+   "text": "Okay, thanks.",
+   "confidence": 0.9,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 36809.0,
+   "end": 36811.8,
+   "text": "Hello, Lumen Clinics, good morning, Priya speaking.",
+   "confidence": 0.65,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36817.0,
+   "end": 36819.0,
+   "text": "Okay, booking kar di hai.",
+   "confidence": 0.94,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36827.0,
+   "end": 36829.4,
+   "text": "Ji, kal ka slot dekhti hoon.",
+   "confidence": 0.77,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36836.0,
+   "end": 36837.6,
+   "text": "Naam bata dijiye please.",
+   "confidence": 0.89,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 36850.0,
+   "end": 36852.0,
+   "text": "Thank you for calling, bye.",
+   "confidence": 0.7,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 37368.0,
+   "end": 37370.0,
+   "text": "Namaste, welcome to Lumen! Bataiye.",
+   "confidence": 0.75,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 37373.0,
+   "end": 37375.4,
+   "text": "Hi, follow-up ke liye aayi hoon.",
+   "confidence": 0.68,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 37378.0,
+   "end": 37379.2,
+   "text": "Aapka naam bataiye?",
+   "confidence": 0.82,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 37384.0,
+   "end": 37385.6,
+   "text": "Mera naam Ananya hai.",
+   "confidence": 0.81,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 37389.0,
+   "end": 37391.4,
+   "text": "Let me pull up your record.",
+   "confidence": 0.72,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 37395.0,
+   "end": 37397.8,
+   "text": "I see, this is your teesra mahina.",
+   "confidence": 0.71,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 37406.0,
+   "end": 37408.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.75,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 37411.0,
+   "end": 37412.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.95,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 37411.0,
+   "end": 37413.0,
+   "text": "TV: breaking news, traffic update.",
+   "confidence": 0.87,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39205.0,
+   "end": 39207.8,
+   "text": "Main iski mummy hoon, isko dandruff hai.",
+   "confidence": 0.71,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39226.0,
+   "end": 39228.4,
+   "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+   "confidence": 0.63,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39230.0,
+   "end": 39232.0,
+   "text": "What brings you in today?",
+   "confidence": 0.63,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39237.0,
+   "end": 39238.2,
+   "text": "Mujhe dandruff hai.",
+   "confidence": 0.95,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39239.0,
+   "end": 39241.4,
+   "text": "Can I have your name please?",
+   "confidence": 0.94,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39247.0,
+   "end": 39248.6,
+   "text": "Mera naam Aakash hai.",
+   "confidence": 0.88,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39254.0,
+   "end": 39258.4,
+   "text": "Pehle ek free skin analysis kar lete hain, das minute lagenge.",
+   "confidence": 0.98,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39263.0,
+   "end": 39264.2,
+   "text": "Haan, kar lijiye.",
+   "confidence": 0.76,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39264.0,
+   "end": 39268.4,
+   "text": "After that the doctor will see you and explain the plan.",
+   "confidence": 0.55,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39271.0,
+   "end": 39273.8,
+   "text": "How long does the treatment usually take?",
+   "confidence": 0.63,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39276.0,
+   "end": 39277.2,
+   "text": "Mujhe nahi pata.",
+   "confidence": 0.68,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39284.0,
+   "end": 39286.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.74,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39291.0,
+   "end": 39292.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.85,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39374.0,
+   "end": 39376.4,
+   "text": "Hi, I'm here for my follow-up.",
+   "confidence": 0.8,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39396.0,
+   "end": 39399.2,
+   "text": "Good morning, welcome. How can I help you?",
+   "confidence": 0.89,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39400.0,
+   "end": 39402.4,
+   "text": "Can I have your name please?",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39406.0,
+   "end": 39407.0,
+   "text": "Divya Menon.",
+   "confidence": 0.73,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39410.0,
+   "end": 39413.2,
+   "text": "Ek second, system me aapki file dekhti hoon.",
+   "confidence": 0.57,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39410.0,
+   "end": 39412.0,
+   "text": "TV: breaking news, traffic update.",
+   "confidence": 0.77,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39419.0,
+   "end": 39421.8,
+   "text": "I see, this is your fifth session.",
+   "confidence": 0.69,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39426.0,
+   "end": 39431.2,
+   "text": "Let's do your progress photo review today, we'll compare with your first visit.",
+   "confidence": 0.76,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39428.0,
+   "end": 39430.4,
+   "text": "Abhi nahi, aaj time nahi hai.",
+   "confidence": 0.96,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39440.0,
+   "end": 39442.8,
+   "text": "Koi baat nahi, next time kar lenge.",
+   "confidence": 0.6,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39447.0,
+   "end": 39449.8,
+   "text": "Please have a seat, we'll call you.",
+   "confidence": 0.64,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39451.0,
+   "end": 39452.0,
+   "text": "[inaudible]",
+   "confidence": 0.9,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39496.0,
+   "end": 39500.0,
+   "text": "Excuse me, dandruff ka problem hai, pehli baar aaya hoon.",
+   "confidence": 0.74,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39502.0,
+   "end": 39504.4,
+   "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39505.0,
+   "end": 39507.0,
+   "text": "What brings you in today?",
+   "confidence": 0.76,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39510.0,
+   "end": 39511.2,
+   "text": "Mujhe dandruff hai.",
+   "confidence": 0.7,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39518.0,
+   "end": 39520.4,
+   "text": "Can I have your name please?",
+   "confidence": 0.83,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39524.0,
+   "end": 39525.0,
+   "text": "Ananya.",
+   "confidence": 0.89,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39531.0,
+   "end": 39532.6,
+   "text": "Aur aapka phone number?",
+   "confidence": 0.65,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39533.0,
+   "end": 39534.0,
+   "text": "98544 39212.",
+   "confidence": 0.98,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39540.0,
+   "end": 39544.4,
+   "text": "Pehle ek free skin analysis kar lete hain, das minute lagenge.",
+   "confidence": 0.57,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39548.0,
+   "end": 39549.2,
+   "text": "Haan theek hai.",
+   "confidence": 0.93,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39550.0,
+   "end": 39553.2,
+   "text": "Uske baad phir doctor consultation, phir plan batayenge.",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39555.0,
+   "end": 39556.6,
+   "text": "Aap baithiye, aapko bulayenge.",
+   "confidence": 0.68,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39562.0,
+   "end": 39563.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.74,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 39592.0,
+   "end": 39594.0,
+   "text": "Sir, next patient ready hai.",
+   "confidence": 0.81,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 39596.0,
+   "end": 39597.6,
+   "text": "Haan bhejo, two minute.",
+   "confidence": 0.75,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 40189.0,
+   "end": 40191.4,
+   "text": "Hi, I'm here for my follow-up.",
+   "confidence": 0.66,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 40211.0,
+   "end": 40214.2,
+   "text": "Good morning, welcome. How can I help you?",
+   "confidence": 0.85,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 40216.0,
+   "end": 40218.4,
+   "text": "Can I have your name please?",
+   "confidence": 0.63,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 40219.0,
+   "end": 40220.0,
+   "text": "Neha Kulkarni.",
+   "confidence": 0.97,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 40226.0,
+   "end": 40228.4,
+   "text": "Let me pull up your record.",
+   "confidence": 0.75,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 40238.0,
+   "end": 40241.2,
+   "text": "Achha, month four hai aapka, good pro gress.",
+   "confidence": 0.62,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 40246.0,
+   "end": 40248.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.74,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 40248.0,
+   "end": 40249.0,
+   "text": "Okay, thanks.",
+   "confidence": 0.87,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 40271.0,
+   "end": 40273.8,
+   "text": "Ramesh bhaiya, water bottle khatam ho gaye.",
+   "confidence": 0.68,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 40275.0,
+   "end": 40276.2,
+   "text": "Abhi laata hoon.",
+   "confidence": 0.85,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 42033.0,
+   "end": 42037.0,
+   "text": "Doctor ne aaj aane bola tha, last time aayi thi.",
+   "confidence": 0.57,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 42091.0,
+   "end": 42093.0,
+   "text": "Excuse me, sun rahe ho?",
+   "confidence": 0.79,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 42155.0,
+   "end": 42157.0,
+   "text": "Chalo, baad me aati hoon.",
+   "confidence": 0.62,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43262.0,
+   "end": 43265.2,
+   "text": "Hi, pehli baar aayi hoon, dandruff ke liye.",
+   "confidence": 0.73,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43294.0,
+   "end": 43296.0,
+   "text": "Namaste, welcome to Lumen! Bataiye.",
+   "confidence": 0.86,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43300.0,
+   "end": 43302.8,
+   "text": "Kis cheez ke liye aaye hain aap?",
+   "confidence": 0.62,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43304.0,
+   "end": 43306.8,
+   "text": "dandruff ho raha hai, kaafi time se.",
+   "confidence": 0.78,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43307.0,
+   "end": 43308.2,
+   "text": "Aapka naam bataiye?",
+   "confidence": 0.71,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43310.0,
+   "end": 43311.0,
+   "text": "Ritika Rao.",
+   "confidence": 0.69,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43316.0,
+   "end": 43317.6,
+   "text": "Mobile number bata dijiye.",
+   "confidence": 0.78,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43318.0,
+   "end": 43320.0,
+   "text": "TV: breaking news, traffic update.",
+   "confidence": 0.9,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43323.0,
+   "end": 43324.6,
+   "text": "Number hai 98220 75038.",
+   "confidence": 0.91,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43328.0,
+   "end": 43333.2,
+   "text": "We'll start with a free hair and scalp analysis, it takes ten minutes.",
+   "confidence": 0.82,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43332.0,
+   "end": 43334.4,
+   "text": "Abhi nahi, aaj time nahi hai.",
+   "confidence": 0.56,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43335.0,
+   "end": 43337.0,
+   "text": "No problem, maybe next visit.",
+   "confidence": 0.59,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43345.0,
+   "end": 43347.8,
+   "text": "Kya EMI option milega treatment ke liye?",
+   "confidence": 0.66,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43352.0,
+   "end": 43355.2,
+   "text": "Haan, teen aur chhe mahine ka EMI hai.",
+   "confidence": 0.64,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43358.0,
+   "end": 43360.8,
+   "text": "Please have a seat, we'll call you.",
+   "confidence": 0.59,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43362.0,
+   "end": 43363.0,
+   "text": "Thank you.",
+   "confidence": 0.97,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43404.0,
+   "end": 43406.4,
+   "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+   "confidence": 0.97,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43408.0,
+   "end": 43412.0,
+   "text": "Hello, it's my first time here, I have hair fall.",
+   "confidence": 0.57,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43420.0,
+   "end": 43422.0,
+   "text": "Jaldi bolo, line lagi hai.",
+   "confidence": 0.55,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43424.0,
+   "end": 43426.0,
+   "text": "What brings you in today?",
+   "confidence": 0.58,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43432.0,
+   "end": 43435.2,
+   "text": "hair fall ho raha hai, kaafi time se.",
+   "confidence": 0.79,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43436.0,
+   "end": 43438.4,
+   "text": "Can I have your name please?",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43440.0,
+   "end": 43441.0,
+   "text": "Neha Sharma.",
+   "confidence": 0.89,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43443.0,
+   "end": 43444.6,
+   "text": "Aur aapka phone number?",
+   "confidence": 0.92,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43449.0,
+   "end": 43450.6,
+   "text": "Number hai 98652 26091.",
+   "confidence": 0.92,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43454.0,
+   "end": 43459.2,
+   "text": "We'll start with a free hair and scalp analysis, it takes ten minutes.",
+   "confidence": 0.95,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43459.0,
+   "end": 43460.2,
+   "text": "Haan theek hai.",
+   "confidence": 0.8,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43463.0,
+   "end": 43465.8,
+   "text": "Please have a seat, we'll call you.",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43475.0,
+   "end": 43476.0,
+   "text": "Thank you.",
+   "confidence": 0.88,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43496.0,
+   "end": 43498.8,
+   "text": "Hello ji, aaiye, bataiye kya help karun?",
+   "confidence": 0.63,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43504.0,
+   "end": 43508.0,
+   "text": "Excuse me, acne ka problem hai, pehli baar aaya hoon.",
+   "confidence": 0.68,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43505.0,
+   "end": 43507.0,
+   "text": "What brings you in today?",
+   "confidence": 0.79,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43517.0,
+   "end": 43518.2,
+   "text": "Mujhe acne hai.",
+   "confidence": 0.65,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43521.0,
+   "end": 43523.4,
+   "text": "Can I have your name please?",
+   "confidence": 0.83,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43526.0,
+   "end": 43527.0,
+   "text": "[inaudible]",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43530.0,
+   "end": 43531.6,
+   "text": "Mobile number bata dijiye.",
+   "confidence": 0.6,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43536.0,
+   "end": 43537.6,
+   "text": "Number hai 98854 56110.",
+   "confidence": 0.62,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43542.0,
+   "end": 43546.8,
+   "text": "Aapka free scalp test kar dete hain machine se, phir doctor dekhenge.",
+   "confidence": 0.98,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43544.0,
+   "end": 43545.2,
+   "text": "Haan theek hai.",
+   "confidence": 0.7,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43549.0,
+   "end": 43551.0,
+   "text": "consultesion ka kitna charge hai?",
+   "confidence": 0.68,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43557.0,
+   "end": 43559.8,
+   "text": "Billing desk pe Ramesh ji detail batayenge.",
+   "confidence": 0.81,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43559.0,
+   "end": 43561.8,
+   "text": "How long does the treatment usually take?",
+   "confidence": 0.84,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43567.0,
+   "end": 43570.2,
+   "text": "The doctor will explain that in the consultation.",
+   "confidence": 0.69,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43572.0,
+   "end": 43574.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.83,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43581.0,
+   "end": 43582.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.62,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43622.0,
+   "end": 43624.8,
+   "text": "Hello, Lumen Clinics, Priya bol rahi hoon.",
+   "confidence": 0.81,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43629.0,
+   "end": 43631.8,
+   "text": "consultesion ka charge front desk pe batayenge.",
+   "confidence": 0.91,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43640.0,
+   "end": 43641.6,
+   "text": "Ji, doctor shaam ko",
+   "confidence": 0.66,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43642.0,
+   "end": 43644.0,
+   "text": "TV: breaking news, traffic update.",
+   "confidence": 0.69,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43647.0,
+   "end": 43649.0,
+   "text": "Haan, gyarah baje available hai.",
+   "confidence": 0.74,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 43657.0,
+   "end": 43659.4,
+   "text": "Aapka number 98822 91605 hai na?",
+   "confidence": 0.74,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 43663.0,
+   "end": 43664.2,
+   "text": "Thank you for",
+   "confidence": 0.59,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 44743.0,
+   "end": 44744.0,
+   "text": "Excuse me.",
+   "confidence": 0.78,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 44745.0,
+   "end": 44747.4,
+   "text": "Token number 48, room 4 please.",
+   "confidence": 0.69,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 44748.0,
+   "end": 44750.8,
+   "text": "Hello, Lumen Clinics, Priya bol rahi hoon.",
+   "confidence": 0.58,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 44755.0,
+   "end": 44757.4,
+   "text": "Aapka number 98723 17612 hai na?",
+   "confidence": 0.7,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 44764.0,
+   "end": 44766.0,
+   "text": "Okay, booking kar di hai.",
+   "confidence": 0.78,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 44771.0,
+   "end": 44773.4,
+   "text": "Ji, kal ka slot dekhti hoon.",
+   "confidence": 0.6,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 44781.0,
+   "end": 44783.4,
+   "text": "Ji, doctor shaam ko available hain.",
+   "confidence": 0.97,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 44789.0,
+   "end": 44790.2,
+   "text": "Theek hai, bye.",
+   "confidence": 0.73,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 44900.0,
+   "end": 44905.2,
+   "text": "Sorry for the wait, ma'am. Good morning, welcome. How can I help you?",
+   "confidence": 0.85,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 44902.0,
+   "end": 44904.4,
+   "text": "Follow-up hai, last time aayi thi.",
+   "confidence": 0.63,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 44909.0,
+   "end": 44911.4,
+   "text": "Can I have your name please?",
+   "confidence": 0.67,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 44911.0,
+   "end": 44912.0,
+   "text": "Aakash.",
+   "confidence": 0.85,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 44921.0,
+   "end": 44924.2,
+   "text": "Ek second, system me aapki file dekhti hoon.",
+   "confidence": 0.77,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 44930.0,
+   "end": 44934.0,
+   "text": "Haan, aapka kit ka second refill chal raha hai na.",
+   "confidence": 0.96,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 44933.0,
+   "end": 44938.2,
+   "text": "Let's do your progress photo review today, we'll compare with your first visit.",
+   "confidence": 0.87,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 44938.0,
+   "end": 44939.2,
+   "text": "Haan, kar lijiye.",
+   "confidence": 0.61,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 44947.0,
+   "end": 44951.8,
+   "text": "Consultation ka kitna charge hai? Consultation paanch sau rupaye, analysis free hai.",
+   "confidence": 0.93,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 44957.0,
+   "end": 44959.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.86,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 44958.0,
+   "end": 44959.0,
+   "text": "Okay, thanks.",
+   "confidence": 0.66,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45214.0,
+   "end": 45216.4,
+   "text": "Hi, I'm here for my follow-up.",
+   "confidence": 0.61,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45252.0,
+   "end": 45254.8,
+   "text": "Hello ji, aaiye, bataiye kya help karun?",
+   "confidence": 0.6,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45258.0,
+   "end": 45260.4,
+   "text": "Can I have your name please?",
+   "confidence": 0.95,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45265.0,
+   "end": 45266.0,
+   "text": "Rahul Nair.",
+   "confidence": 0.93,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45268.0,
+   "end": 45270.4,
+   "text": "Haan, aapka record khol rahi hoon.",
+   "confidence": 0.58,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45279.0,
+   "end": 45285.0,
+   "text": "Teen mahine ho gaye, aaj progress photos le lete hain, pichli wali se compare karenge.",
+   "confidence": 0.92,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45282.0,
+   "end": 45283.6,
+   "text": "Rehne do, next time.",
+   "confidence": 0.7,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45287.0,
+   "end": 45289.0,
+   "text": "No problem, maybe next visit.",
+   "confidence": 0.66,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45297.0,
+   "end": 45299.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.63,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45306.0,
+   "end": 45307.0,
+   "text": "Thank you.",
+   "confidence": 0.6,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45366.0,
+   "end": 45369.6,
+   "text": "Hi, pehli baar aayi hoon, dark spots ke liye.",
+   "confidence": 0.59,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45379.0,
+   "end": 45381.0,
+   "text": "Namaste, welcome to Lumen! Bataiye.",
+   "confidence": 0.64,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45391.0,
+   "end": 45392.6,
+   "text": "Bataiye, kya concern hai?",
+   "confidence": 0.91,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45394.0,
+   "end": 45397.2,
+   "text": "dark spots ho raha hai, kaafi time se.",
+   "confidence": 0.73,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45407.0,
+   "end": 45411.4,
+   "text": "Pehle ek free skin analysis kar lete hain, das minute lagenge.",
+   "confidence": 0.79,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45409.0,
+   "end": 45410.0,
+   "text": "Okay, sure.",
+   "confidence": 0.8,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45414.0,
+   "end": 45417.2,
+   "text": "Uske baad phir doctor consultation, phir plan batayenge.",
+   "confidence": 0.71,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45420.0,
+   "end": 45422.8,
+   "text": "How long does the treatment usually take?",
+   "confidence": 0.68,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45424.0,
+   "end": 45427.2,
+   "text": "The doctor will explain that in the consultation.",
+   "confidence": 0.89,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45430.0,
+   "end": 45431.6,
+   "text": "Doctor kab tak aayenge?",
+   "confidence": 0.66,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45436.0,
+   "end": 45438.8,
+   "text": "Dr. Rao bees minute me aa jayenge.",
+   "confidence": 0.96,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45447.0,
+   "end": 45448.6,
+   "text": "Aap baithiye, aapko bulayenge.",
+   "confidence": 0.65,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45452.0,
+   "end": 45453.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.98,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45532.0,
+   "end": 45533.0,
+   "text": "Excuse me.",
+   "confidence": 0.77,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45568.0,
+   "end": 45569.0,
+   "text": "Haan, bolo.",
+   "confidence": 0.68,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45576.0,
+   "end": 45578.0,
+   "text": "Jaldi bolo, line lagi hai.",
+   "confidence": 0.61,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45578.0,
+   "end": 45579.6,
+   "text": "Bataiye, kya concern hai?",
+   "confidence": 0.62,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45589.0,
+   "end": 45592.2,
+   "text": "Pehli baar aayi hoon. Mujhe baal jhadna hai.",
+   "confidence": 0.69,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45595.0,
+   "end": 45597.4,
+   "text": "Can I have your name please?",
+   "confidence": 0.62,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45599.0,
+   "end": 45600.0,
+   "text": "Rahul.",
+   "confidence": 0.76,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45601.0,
+   "end": 45603.8,
+   "text": "How long does the treatment usually take?",
+   "confidence": 0.64,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45607.0,
+   "end": 45608.0,
+   "text": "Pata nahi.",
+   "confidence": 0.87,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45610.0,
+   "end": 45612.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.68,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45613.0,
+   "end": 45614.0,
+   "text": "Thank you.",
+   "confidence": 0.67,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45721.0,
+   "end": 45722.6,
+   "text": "Namaskara, nanage acne ide.",
+   "confidence": 0.66,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45736.0,
+   "end": 45739.2,
+   "text": "Good morning, welcome. How can I help you?",
+   "confidence": 0.95,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45742.0,
+   "end": 45744.8,
+   "text": "Pehli baar aayi hoon, acne ke liye.",
+   "confidence": 0.86,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45748.0,
+   "end": 45749.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.7,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45750.0,
+   "end": 45751.0,
+   "text": "Ritika Joshi.",
+   "confidence": 0.71,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45759.0,
+   "end": 45760.6,
+   "text": "Aur aapka phone number?",
+   "confidence": 0.57,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45764.0,
+   "end": 45765.0,
+   "text": "98780 12905.",
+   "confidence": 0.73,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45769.0,
+   "end": 45773.8,
+   "text": "Aapka free scalp test kar dete hain machine se, phir doctor dekhenge.",
+   "confidence": 0.72,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45779.0,
+   "end": 45780.2,
+   "text": "Haan, kar lijiye.",
+   "confidence": 0.8,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 45785.0,
+   "end": 45788.2,
+   "text": "Uske baad phir doctor consultesion, phir plan batayenge.",
+   "confidence": 0.74,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45791.0,
+   "end": 45793.0,
+   "text": "Consultation ka kitna charge hai?",
+   "confidence": 0.71,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45796.0,
+   "end": 45798.8,
+   "text": "Billing desk pe Ramesh ji detail batayenge.",
+   "confidence": 0.72,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45804.0,
+   "end": 45806.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.64,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 45809.0,
+   "end": 45810.0,
+   "text": "Sari, kootkoltini.",
+   "confidence": 0.96,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46118.0,
+   "end": 46122.0,
+   "text": "Hi, pehli baar aayi hoon, chehre pe daane ke liye.",
+   "confidence": 0.68,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46159.0,
+   "end": 46161.0,
+   "text": "Namaste, welcome to Lumen! Bataiye.",
+   "confidence": 0.88,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46166.0,
+   "end": 46167.2,
+   "text": "Aapka naam bataiye?",
+   "confidence": 0.77,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46169.0,
+   "end": 46170.6,
+   "text": "Mera naam Arjun hai.",
+   "confidence": 0.86,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46175.0,
+   "end": 46183.8,
+   "text": "Ek kaam karte hain, aapke scalp ki close-up photos le lete hain magnifier se, free hai, phir doctor ko sab clear dikhega.",
+   "confidence": 0.72,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46184.0,
+   "end": 46185.0,
+   "text": "Okay, sure.",
+   "confidence": 0.9,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46186.0,
+   "end": 46189.2,
+   "text": "Uske baad phir doctor consultesion, phir plan batayenge.",
+   "confidence": 0.82,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46188.0,
+   "end": 46190.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.61,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46194.0,
+   "end": 46195.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.9,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46330.0,
+   "end": 46332.0,
+   "text": "Hello, mera session hai aaj.",
+   "confidence": 0.96,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46335.0,
+   "end": 46337.8,
+   "text": "Hello, Lumen Clinics, good morning, Priya speaking.",
+   "confidence": 0.78,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46345.0,
+   "end": 46347.4,
+   "text": "Ji, kal ka slot dekhti hoon.",
+   "confidence": 0.7,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46355.0,
+   "end": 46357.8,
+   "text": "Consultation ka charge front desk pe batayenge.",
+   "confidence": 0.71,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46363.0,
+   "end": 46365.4,
+   "text": "Aapka number 98170 60515 hai na?",
+   "confidence": 0.88,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46371.0,
+   "end": 46373.8,
+   "text": "Haan ji, address message kar deti hoon.",
+   "confidence": 0.64,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46380.0,
+   "end": 46381.6,
+   "text": "Ji, rakhti hoon, bye.",
+   "confidence": 0.95,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46432.0,
+   "end": 46434.8,
+   "text": "Hello ji, aaiye, bataiye kya help karun?",
+   "confidence": 0.64,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46438.0,
+   "end": 46439.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.67,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46444.0,
+   "end": 46445.0,
+   "text": "Divya.",
+   "confidence": 0.85,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46444.0,
+   "end": 46446.4,
+   "text": "Haan, aapka record khol rahi hoon.",
+   "confidence": 0.68,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46447.0,
+   "end": 46452.2,
+   "text": "Let's do your progress photo review today, we'll compare with your first visit.",
+   "confidence": 0.75,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46456.0,
+   "end": 46457.0,
+   "text": "Okay, sure.",
+   "confidence": 0.86,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46463.0,
+   "end": 46465.0,
+   "text": "consultesion ka kitna charge hai?",
+   "confidence": 0.9,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46464.0,
+   "end": 46466.8,
+   "text": "Billing desk pe Ramesh ji detail batayenge.",
+   "confidence": 0.86,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46474.0,
+   "end": 46476.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.92,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46476.0,
+   "end": 46477.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.59,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46516.0,
+   "end": 46520.0,
+   "text": "Hello, it's my first time here, I have baal jhadna.",
+   "confidence": 0.87,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46519.0,
+   "end": 46521.4,
+   "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+   "confidence": 0.67,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46530.0,
+   "end": 46532.0,
+   "text": "What brings you in today?",
+   "confidence": 0.56,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46535.0,
+   "end": 46538.2,
+   "text": "I have baal jhadna for a few months.",
+   "confidence": 0.85,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46536.0,
+   "end": 46540.4,
+   "text": "TV: aaj ka match barish ki wajah se late shuru hoga.",
+   "confidence": 0.57,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46540.0,
+   "end": 46544.4,
+   "text": "Pehle ek free skin analysis kar lete hain, das minute lagenge.",
+   "confidence": 0.79,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46540.0,
+   "end": 46541.0,
+   "text": "Okay, sure.",
+   "confidence": 0.95,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46550.0,
+   "end": 46553.2,
+   "text": "Uske baad phir doctor consultation, phir plan batayenge.",
+   "confidence": 0.73,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46556.0,
+   "end": 46558.8,
+   "text": "Please have a seat, we'll call you.",
+   "confidence": 0.88,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46564.0,
+   "end": 46565.0,
+   "text": "Okay, thanks.",
+   "confidence": 0.89,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46637.0,
+   "end": 46641.0,
+   "text": "Excuse me, dandruff ka problem hai, pehli baar aaya hoon.",
+   "confidence": 0.73,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46766.0,
+   "end": 46768.4,
+   "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+   "confidence": 0.94,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46772.0,
+   "end": 46774.0,
+   "text": "What brings you in today?",
+   "confidence": 0.91,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46773.0,
+   "end": 46775.8,
+   "text": "I have dandruff for a few months.",
+   "confidence": 0.74,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46775.0,
+   "end": 46776.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.61,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46781.0,
+   "end": 46782.0,
+   "text": "[inaudible]",
+   "confidence": 0.78,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46788.0,
+   "end": 46789.6,
+   "text": "Mobile number bata dijiye.",
+   "confidence": 0.91,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46788.0,
+   "end": 46789.0,
+   "text": "98992 27363.",
+   "confidence": 0.91,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46797.0,
+   "end": 46802.2,
+   "text": "We'll start with a free hair and scalp analysis, it takes ten minutes.",
+   "confidence": 0.79,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46799.0,
+   "end": 46800.0,
+   "text": "Okay, sure.",
+   "confidence": 0.86,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46807.0,
+   "end": 46810.2,
+   "text": "Uske baad phir doctor consultation, phir plan batayenge.",
+   "confidence": 0.77,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46817.0,
+   "end": 46819.8,
+   "text": "How long does the treatment usually take?",
+   "confidence": 0.8,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46821.0,
+   "end": 46824.6,
+   "text": "Usually four to six months, the doctor will confirm.",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46831.0,
+   "end": 46832.6,
+   "text": "Aap baithiye, aapko bulayenge.",
+   "confidence": 0.64,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46838.0,
+   "end": 46839.0,
+   "text": "Okay, thanks.",
+   "confidence": 0.82,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46885.0,
+   "end": 46888.6,
+   "text": "Hi, pehli baar aayi hoon, baal jhadna ke liye.",
+   "confidence": 0.8,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46894.0,
+   "end": 46897.2,
+   "text": "Good morning, welcome. How can I help you?",
+   "confidence": 0.71,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46901.0,
+   "end": 46903.0,
+   "text": "What brings you in today?",
+   "confidence": 0.69,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46903.0,
+   "end": 46906.2,
+   "text": "baal jhadna ho raha hai, kaafi time se.",
+   "confidence": 0.73,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46909.0,
+   "end": 46911.4,
+   "text": "Can I have your name please?",
+   "confidence": 0.87,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46914.0,
+   "end": 46915.0,
+   "text": "Pooja.",
+   "confidence": 0.56,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46921.0,
+   "end": 46922.6,
+   "text": "Mobile number bata dijiye.",
+   "confidence": 0.72,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46928.0,
+   "end": 46929.0,
+   "text": "98346 26252.",
+   "confidence": 0.62,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46931.0,
+   "end": 46935.8,
+   "text": "Aapka free scalp test kar dete hain machine se, phir doctor dekhenge.",
+   "confidence": 0.61,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46938.0,
+   "end": 46939.2,
+   "text": "Haan theek hai.",
+   "confidence": 0.62,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46948.0,
+   "end": 46952.4,
+   "text": "After that the doctor will see you and explain the plan.",
+   "confidence": 0.67,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46952.0,
+   "end": 46954.8,
+   "text": "Kya EMI option milega treatment ke liye?",
+   "confidence": 0.79,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 46961.0,
+   "end": 46964.2,
+   "text": "Haan, teen aur chhe mahine ka EMI hai.",
+   "confidence": 0.97,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46963.0,
+   "end": 46965.8,
+   "text": "Please have a seat, we'll call you.",
+   "confidence": 0.77,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 46972.0,
+   "end": 46973.0,
+   "text": "Thank you.",
+   "confidence": 0.58,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 47227.0,
+   "end": 47228.0,
+   "text": "Hello?",
+   "confidence": 0.55,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 47347.0,
+   "end": 47349.4,
+   "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 47350.0,
+   "end": 47352.0,
+   "text": "Jaldi bolo, line lagi hai.",
+   "confidence": 0.75,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 47353.0,
+   "end": 47355.4,
+   "text": "Follow-up hai, last time aayi thi.",
+   "confidence": 0.89,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 47364.0,
+   "end": 47365.2,
+   "text": "Aapka naam bataiye?",
+   "confidence": 0.56,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 47364.0,
+   "end": 47365.0,
+   "text": "Karthik.",
+   "confidence": 0.78,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 47373.0,
+   "end": 47375.4,
+   "text": "Haan, aapka record khol rahi hoon.",
+   "confidence": 0.91,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 47386.0,
+   "end": 47389.6,
+   "text": "Achha, kit ka second refill hai aapka, good progress.",
+   "confidence": 0.98,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 47386.0,
+   "end": 47391.2,
+   "text": "Let's do your progress photo review today, we'll compare with your first visit.",
+   "confidence": 0.87,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 47393.0,
+   "end": 47394.2,
+   "text": "Haan theek hai.",
+   "confidence": 0.76,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 47401.0,
+   "end": 47403.0,
+   "text": "consultesion ka kitna charge hai?",
+   "confidence": 0.68,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 47406.0,
+   "end": 47408.8,
+   "text": "Billing desk pe Ramesh ji detail batayenge.",
+   "confidence": 0.57,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 47414.0,
+   "end": 47415.6,
+   "text": "Doctor kab tak aayenge?",
+   "confidence": 0.88,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 47419.0,
+   "end": 47421.8,
+   "text": "Dr. Rao bees minute me aa jayenge.",
+   "confidence": 0.62,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 47427.0,
+   "end": 47429.8,
+   "text": "Please have a seat, we'll call you.",
+   "confidence": 0.72,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 47430.0,
+   "end": 47431.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.89,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 47458.0,
+   "end": 47460.8,
+   "text": "Hello, Lumen Clinics, Priya bol rahi hoon.",
+   "confidence": 0.94,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 47465.0,
+   "end": 47467.4,
+   "text": "Ji, doctor shaam ko available hain.",
+   "confidence": 0.78,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 47471.0,
+   "end": 47473.0,
+   "text": "Haan, gyarah baje available hai.",
+   "confidence": 0.63,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 47482.0,
+   "end": 47483.0,
+   "text": "[inaudible]",
+   "confidence": 0.91,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 48496.0,
+   "end": 48498.8,
+   "text": "Hello ji, aaiye, bataiye kya help karun?",
+   "confidence": 0.57,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 48500.0,
+   "end": 48501.0,
+   "text": "Hello?",
+   "confidence": 0.85,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 48507.0,
+   "end": 48509.4,
+   "text": "Follow-up hai, last time aayi thi.",
+   "confidence": 0.76,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 48507.0,
+   "end": 48511.4,
+   "text": "TV: aaj ka match barish ki wajah se late shuru hoga.",
+   "confidence": 0.58,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 48512.0,
+   "end": 48513.2,
+   "text": "Aapka naam bataiye?",
+   "confidence": 0.85,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 48513.0,
+   "end": 48514.6,
+   "text": "Mera naam Vikram hai.",
+   "confidence": 0.93,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 48517.0,
+   "end": 48519.4,
+   "text": "Let me pull up your record.",
+   "confidence": 0.76,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 48527.0,
+   "end": 48529.8,
+   "text": "I see, this is your month four.",
+   "confidence": 0.87,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 48533.0,
+   "end": 48538.2,
+   "text": "Let's do your progress photo review today, we'll compare with your first visit.",
+   "confidence": 0.74,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 48534.0,
+   "end": 48535.2,
+   "text": "Haan, kar lijiye.",
+   "confidence": 0.69,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 48546.0,
+   "end": 48548.8,
+   "text": "How long does the treatment usually take?",
+   "confidence": 0.73,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 48552.0,
+   "end": 48553.0,
+   "text": "Pata nahi.",
+   "confidence": 0.58,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 48560.0,
+   "end": 48562.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.96,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 48563.0,
+   "end": 48564.0,
+   "text": "Thank you.",
+   "confidence": 0.72,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 48587.0,
+   "end": 48589.8,
+   "text": "Hello, Lumen Clinics, good morning, Priya speaking.",
+   "confidence": 0.57,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 48596.0,
+   "end": 48597.0,
+   "text": "[inaudible]",
+   "confidence": 0.89,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 48607.0,
+   "end": 48608.6,
+   "text": "Naam bata dijiye please.",
+   "confidence": 0.76,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 48612.0,
+   "end": 48613.6,
+   "text": "Ji, rakhti hoon, bye.",
+   "confidence": 0.98,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 48939.0,
+   "end": 48940.0,
+   "text": "Hi.",
+   "confidence": 0.8,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 49093.0,
+   "end": 49097.4,
+   "text": "Maaf kijiye, phone pe thi, bataiye. Namaste, welcome to Lumen! Bataiye.",
+   "confidence": 0.8,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 49096.0,
+   "end": 49098.0,
+   "text": "What brings you in today?",
+   "confidence": 0.74,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 49106.0,
+   "end": 49110.8,
+   "text": "Pehli baar aayi hoon. I have baal jhadna for a few months.",
+   "confidence": 0.9,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 49113.0,
+   "end": 49114.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.73,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 49117.0,
+   "end": 49118.0,
+   "text": "Tanvi Iyer.",
+   "confidence": 0.82,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 49121.0,
+   "end": 49122.6,
+   "text": "Your phone number please?",
+   "confidence": 0.78,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 49128.0,
+   "end": 49129.6,
+   "text": "Number hai 98783 82225.",
+   "confidence": 0.9,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 49129.0,
+   "end": 49134.2,
+   "text": "We'll start with a free hair and skelp analysis, it takes ten minutes.",
+   "confidence": 0.61,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 49135.0,
+   "end": 49136.6,
+   "text": "Rehne do, next time.",
+   "confidence": 0.66,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 49146.0,
+   "end": 49148.8,
+   "text": "Koi baat nahi, next time kar lenge.",
+   "confidence": 0.9,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 49146.0,
+   "end": 49150.4,
+   "text": "After that the doctor will see you and explain the plan.",
+   "confidence": 0.87,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 49153.0,
+   "end": 49155.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.57,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 49165.0,
+   "end": 49166.0,
+   "text": "Okay, thanks.",
+   "confidence": 0.95,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51359.0,
+   "end": 51361.8,
+   "text": "Hello ji, aaiye, bataiye kya help karun?",
+   "confidence": 0.68,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 51359.0,
+   "end": 51363.0,
+   "text": "Excuse me, pigmentation ka problem hai, pehli baar aaya hoon.",
+   "confidence": 0.93,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51364.0,
+   "end": 51366.0,
+   "text": "What brings you in today?",
+   "confidence": 0.74,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 51369.0,
+   "end": 51371.8,
+   "text": "pigmentation ho raha hai, kaafi time se.",
+   "confidence": 0.79,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51370.0,
+   "end": 51374.4,
+   "text": "TV: aaj ka match barish ki wajah se late shuru hoga.",
+   "confidence": 0.66,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51373.0,
+   "end": 51374.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.78,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 51377.0,
+   "end": 51378.0,
+   "text": "Rohan Reddy.",
+   "confidence": 0.88,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51388.0,
+   "end": 51389.6,
+   "text": "Your phone number please?",
+   "confidence": 0.84,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 51394.0,
+   "end": 51395.0,
+   "text": "[inaudible]",
+   "confidence": 0.57,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51394.0,
+   "end": 51396.0,
+   "text": "TV: breaking news, traffic update.",
+   "confidence": 0.64,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51399.0,
+   "end": 51403.8,
+   "text": "Aapka free scalp test kar dete hain machine se, phir doctor dekhenge.",
+   "confidence": 0.63,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 51409.0,
+   "end": 51410.2,
+   "text": "Haan theek hai.",
+   "confidence": 0.6,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51412.0,
+   "end": 51414.8,
+   "text": "How long does the treatment usually take?",
+   "confidence": 0.65,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51415.0,
+   "end": 51418.6,
+   "text": "Usually four to six months, the doctor will confirm.",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 51418.0,
+   "end": 51420.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.85,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51426.0,
+   "end": 51427.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.67,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51443.0,
+   "end": 51447.0,
+   "text": "Excuse me, pigmentation ka problem hai, pehli baar aaya hoon.",
+   "confidence": 0.75,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 51460.0,
+   "end": 51461.2,
+   "text": "Ji, kya hai?",
+   "confidence": 0.66,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 51473.0,
+   "end": 51475.0,
+   "text": "What brings you in today?",
+   "confidence": 0.76,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 51477.0,
+   "end": 51478.2,
+   "text": "Mujhe pigmentation hai.",
+   "confidence": 0.66,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 51484.0,
+   "end": 51485.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.85,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 51484.0,
+   "end": 51485.0,
+   "text": "Ritika Iyer.",
+   "confidence": 0.84,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51493.0,
+   "end": 51494.6,
+   "text": "Aur aapka phone number?",
+   "confidence": 0.58,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 51496.0,
+   "end": 51498.4,
+   "text": "Token number 20, room 4 please.",
+   "confidence": 0.55,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51501.0,
+   "end": 51502.0,
+   "text": "98321 64907.",
+   "confidence": 0.6,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51507.0,
+   "end": 51511.4,
+   "text": "Pehle ek free skin analysis kar lete hain, das minute lagenge.",
+   "confidence": 0.64,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 51509.0,
+   "end": 51510.2,
+   "text": "Haan, kar lijiye.",
+   "confidence": 0.75,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51510.0,
+   "end": 51514.4,
+   "text": "After that the doctor will see you and explain the plan.",
+   "confidence": 0.86,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 51517.0,
+   "end": 51518.6,
+   "text": "Aap baithiye, aapko bulayenge.",
+   "confidence": 0.63,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 51524.0,
+   "end": 51525.0,
+   "text": "Okay, thanks.",
+   "confidence": 0.82,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 52045.0,
+   "end": 52047.0,
+   "text": "Hello, mera session hai aaj.",
+   "confidence": 0.78,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 52211.0,
+   "end": 52214.2,
+   "text": "Good morning, welcome. How can I help you?",
+   "confidence": 0.73,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 52220.0,
+   "end": 52221.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.62,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 52226.0,
+   "end": 52227.0,
+   "text": "Tanvi Nair.",
+   "confidence": 0.67,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 52229.0,
+   "end": 52232.2,
+   "text": "Let's do a fresh baseline analysis for you.",
+   "confidence": 0.73,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 52235.0,
+   "end": 52236.2,
+   "text": "Haan, kar lijiye.",
+   "confidence": 0.61,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 52244.0,
+   "end": 52246.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.91,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 52247.0,
+   "end": 52248.0,
+   "text": "Thank you.",
+   "confidence": 0.82,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 52249.0,
+   "end": 52250.2,
+   "text": "TV: breaking news,",
+   "confidence": 0.81,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 54519.0,
+   "end": 54521.0,
+   "text": "Namaskara, nanage baal jhadna ide.",
+   "confidence": 0.57,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 54553.0,
+   "end": 54554.2,
+   "text": "Namaskara, banni, heli.",
+   "confidence": 0.82,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 54560.0,
+   "end": 54561.6,
+   "text": "Bataiye, kya concern hai?",
+   "confidence": 0.97,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 54562.0,
+   "end": 54563.0,
+   "text": "Mujhe baal",
+   "confidence": 0.87,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 54567.0,
+   "end": 54569.4,
+   "text": "Can I have your name please?",
+   "confidence": 0.85,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 54572.0,
+   "end": 54573.0,
+   "text": "[inaudible]",
+   "confidence": 0.57,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 54577.0,
+   "end": 54578.6,
+   "text": "Aur aapka phone number?",
+   "confidence": 0.61,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 54580.0,
+   "end": 54581.6,
+   "text": "Number hai 98401 69083.",
+   "confidence": 0.6,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 54590.0,
+   "end": 54594.4,
+   "text": "Pehle ek free skin analysis kar lete hain, das minute lagenge.",
+   "confidence": 0.58,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 54598.0,
+   "end": 54599.0,
+   "text": "[inaudible]",
+   "confidence": 0.71,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 54601.0,
+   "end": 54605.4,
+   "text": "After that the doctor will see you and explain the plan.",
+   "confidence": 0.57,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 54610.0,
+   "end": 54611.6,
+   "text": "Please have a seat,",
+   "confidence": 0.6,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 54620.0,
+   "end": 54621.0,
+   "text": "Sari, kootkoltini.",
+   "confidence": 0.95,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 55481.0,
+   "end": 55485.4,
+   "text": "Excuse me, hair fall ka problem hai, pehli baar aaya hoon.",
+   "confidence": 0.59,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 55489.0,
+   "end": 55492.2,
+   "text": "Good morning, welcome. How can I help you?",
+   "confidence": 0.7,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 55491.0,
+   "end": 55495.4,
+   "text": "TV: aaj ka match barish ki wajah se late shuru hoga.",
+   "confidence": 0.88,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 55493.0,
+   "end": 55495.8,
+   "text": "Kis cheez ke liye aaye hain aap?",
+   "confidence": 0.87,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 55494.0,
+   "end": 55497.2,
+   "text": "I have hair fall for a few months.",
+   "confidence": 0.9,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 55504.0,
+   "end": 55506.0,
+   "text": "Naam kya hai aapka? Ishita.",
+   "confidence": 0.67,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 55518.0,
+   "end": 55520.8,
+   "text": "Kya EMI option milega treatment ke liye?",
+   "confidence": 0.71,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 55523.0,
+   "end": 55526.2,
+   "text": "Haan, teen aur chhe mahine ka EMI hai.",
+   "confidence": 0.91,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 55525.0,
+   "end": 55527.0,
+   "text": "Consultation ka kitna charge hai?",
+   "confidence": 0.74,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 55532.0,
+   "end": 55534.8,
+   "text": "Billing desk pe Ramesh ji detail batayenge.",
+   "confidence": 0.84,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 55543.0,
+   "end": 55544.6,
+   "text": "Aap baithiye, aapko bulayenge.",
+   "confidence": 0.96,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 55547.0,
+   "end": 55548.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.59,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56051.0,
+   "end": 56054.6,
+   "text": "Hello, it's my first time here, I have pigmentation.",
+   "confidence": 0.56,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 56064.0,
+   "end": 56065.0,
+   "text": "Haan, bolo.",
+   "confidence": 0.7,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 56065.0,
+   "end": 56067.0,
+   "text": "TV: breaking news, traffic update.",
+   "confidence": 0.67,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 56069.0,
+   "end": 56070.6,
+   "text": "Bataiye, kya concern hai?",
+   "confidence": 0.55,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56073.0,
+   "end": 56074.2,
+   "text": "Mujhe pigmentation hai.",
+   "confidence": 0.9,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 56078.0,
+   "end": 56079.2,
+   "text": "Aapka naam bataiye?",
+   "confidence": 0.83,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56082.0,
+   "end": 56083.0,
+   "text": "Karthik Rao.",
+   "confidence": 0.7,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 56092.0,
+   "end": 56093.6,
+   "text": "Your phone number please?",
+   "confidence": 0.93,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56092.0,
+   "end": 56093.0,
+   "text": "98785 60188.",
+   "confidence": 0.69,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 56098.0,
+   "end": 56099.0,
+   "text": "[inaudible]",
+   "confidence": 0.91,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56108.0,
+   "end": 56110.8,
+   "text": "No, not today, I'm in a hurry.",
+   "confidence": 0.9,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56115.0,
+   "end": 56117.8,
+   "text": "Koi baat nahi, next time kar lenge.",
+   "confidence": 0.79,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56123.0,
+   "end": 56127.4,
+   "text": "After that the doctor will see you and explain the plan.",
+   "confidence": 0.9,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56127.0,
+   "end": 56128.6,
+   "text": "Doctor kab tak aayenge?",
+   "confidence": 0.76,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 56131.0,
+   "end": 56134.2,
+   "text": "Main doctor ke assistant se puchke batati hoon.",
+   "confidence": 0.76,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56138.0,
+   "end": 56140.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.57,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56147.0,
+   "end": 56148.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.91,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56164.0,
+   "end": 56166.8,
+   "text": "Hello, Lumen Clinics, good morning, Kavya speaking.",
+   "confidence": 0.76,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56171.0,
+   "end": 56173.4,
+   "text": "Ji, kal ka slot dekhti hoon.",
+   "confidence": 0.66,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56179.0,
+   "end": 56181.0,
+   "text": "Okay, booking kar di hai.",
+   "confidence": 0.68,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56181.0,
+   "end": 56183.4,
+   "text": "Ji, doctor shaam ko available hain.",
+   "confidence": 0.68,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56186.0,
+   "end": 56188.4,
+   "text": "Aapka number 98288 32340 hai na?",
+   "confidence": 0.67,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56195.0,
+   "end": 56197.0,
+   "text": "Thank you for calling, bye.",
+   "confidence": 0.6,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56907.0,
+   "end": 56909.4,
+   "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+   "confidence": 0.71,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56910.0,
+   "end": 56912.4,
+   "text": "Hi, follow-up ke liye aayi hoon.",
+   "confidence": 0.72,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56920.0,
+   "end": 56921.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.89,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56925.0,
+   "end": 56926.0,
+   "text": "Neha.",
+   "confidence": 0.72,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 56930.0,
+   "end": 56932.4,
+   "text": "Haan, aapka record khol rahi hoon.",
+   "confidence": 0.75,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56932.0,
+   "end": 56933.6,
+   "text": "Doctor kab tak aayenge?",
+   "confidence": 0.82,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 56939.0,
+   "end": 56942.2,
+   "text": "Main doctor ke assistant se puchke batati hoon.",
+   "confidence": 0.58,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56946.0,
+   "end": 56948.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.62,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 56955.0,
+   "end": 56956.0,
+   "text": "Okay, thanks.",
+   "confidence": 0.89,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57044.0,
+   "end": 57047.2,
+   "text": "Good morning, welcome. How can I help you?",
+   "confidence": 0.67,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57047.0,
+   "end": 57050.2,
+   "text": "Hi, pehli baar aayi hoon, dandruff ke liye.",
+   "confidence": 0.75,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57047.0,
+   "end": 57048.6,
+   "text": "Bataiye, kya concern hai?",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 57057.0,
+   "end": 57058.2,
+   "text": "Mujhe dandruff hai.",
+   "confidence": 0.61,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57059.0,
+   "end": 57060.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.87,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57061.0,
+   "end": 57062.0,
+   "text": "Meera Nair.",
+   "confidence": 0.79,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57071.0,
+   "end": 57076.2,
+   "text": "We'll start with a free hair and skelp analysis, it takes ten minutes.",
+   "confidence": 0.92,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 57073.0,
+   "end": 57074.2,
+   "text": "Haan, kar lijiye.",
+   "confidence": 0.57,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57080.0,
+   "end": 57086.0,
+   "text": "How long does the treatment usually take? The doctor will explain that in the consultation.",
+   "confidence": 0.67,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57093.0,
+   "end": 57094.6,
+   "text": "Doctor kab tak aayenge?",
+   "confidence": 0.57,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57097.0,
+   "end": 57100.2,
+   "text": "Main doctor ke assistant se puchke batati hoon.",
+   "confidence": 0.93,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 57099.0,
+   "end": 57101.8,
+   "text": "Please have a seat, we'll call you.",
+   "confidence": 0.82,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 57104.0,
+   "end": 57105.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.67,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57180.0,
+   "end": 57183.2,
+   "text": "Good morning, welcome. How can I help you?",
+   "confidence": 0.9,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57180.0,
+   "end": 57184.0,
+   "text": "Doctor ne aaj aane bola tha, last time aayi thi.",
+   "confidence": 0.84,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57185.0,
+   "end": 57187.4,
+   "text": "Can I have your name please?",
+   "confidence": 0.63,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 57190.0,
+   "end": 57191.0,
+   "text": "Varun Menon.",
+   "confidence": 0.64,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57194.0,
+   "end": 57196.4,
+   "text": "Haan, aapka record khol rahi hoon.",
+   "confidence": 0.72,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57198.0,
+   "end": 57203.2,
+   "text": "Let's do your progress photo review today, we'll compare with your first visit.",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 57207.0,
+   "end": 57208.0,
+   "text": "Okay, sure.",
+   "confidence": 0.56,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57214.0,
+   "end": 57216.8,
+   "text": "Kya EMI option milega treatment ke liye?",
+   "confidence": 0.9,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57217.0,
+   "end": 57220.2,
+   "text": "Haan, teen aur chhe mahine ka EMI hai.",
+   "confidence": 0.62,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 57220.0,
+   "end": 57222.8,
+   "text": "Please have a seat, we'll call you.",
+   "confidence": 0.79,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 57231.0,
+   "end": 57232.0,
+   "text": "Thank you.",
+   "confidence": 0.83,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 58188.0,
+   "end": 58192.4,
+   "text": "Excuse me, hair fall ka problem hai, pehli baar aaya hoon.",
+   "confidence": 0.62,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 58223.0,
+   "end": 58225.0,
+   "text": "Namaste, welcome to Lumen! Bataiye.",
+   "confidence": 0.57,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 58234.0,
+   "end": 58235.6,
+   "text": "Bataiye, kya concern hai?",
+   "confidence": 0.77,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 58243.0,
+   "end": 58244.6,
+   "text": "Mujhe hair fall hai.",
+   "confidence": 0.9,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 58245.0,
+   "end": 58246.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.62,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 58252.0,
+   "end": 58253.6,
+   "text": "Mera naam Ritika hai.",
+   "confidence": 0.61,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 58261.0,
+   "end": 58265.8,
+   "text": "Aapka free scalp test kar dete hain machine se, phir doctor dekhenge.",
+   "confidence": 0.72,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 58261.0,
+   "end": 58262.2,
+   "text": "Haan theek hai.",
+   "confidence": 0.97,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 58266.0,
+   "end": 58267.6,
+   "text": "Doctor kab tak aayenge?",
+   "confidence": 0.64,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 58274.0,
+   "end": 58276.8,
+   "text": "Dr. Rao bees minute me aa jayenge.",
+   "confidence": 0.79,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 58281.0,
+   "end": 58283.8,
+   "text": "Please have a seat, we'll call you.",
+   "confidence": 0.65,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 58285.0,
+   "end": 58286.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.67,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 60207.0,
+   "end": 60210.2,
+   "text": "Hi, pehli baar aayi hoon, dandruff ke liye.",
+   "confidence": 0.67,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 60241.0,
+   "end": 60243.0,
+   "text": "Namaste, welcome to Lumen! Bataiye.",
+   "confidence": 0.87,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 60250.0,
+   "end": 60252.8,
+   "text": "Kis cheez ke liye aaye hain aap?",
+   "confidence": 0.82,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 60252.0,
+   "end": 60253.2,
+   "text": "Mujhe dandruff hai.",
+   "confidence": 0.9,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 60261.0,
+   "end": 60262.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.94,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 60261.0,
+   "end": 60262.0,
+   "text": "Ananya Menon.",
+   "confidence": 0.76,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 60269.0,
+   "end": 60274.2,
+   "text": "We'll start with a free hair and scalp analysis, it takes ten minutes.",
+   "confidence": 0.63,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 60269.0,
+   "end": 60270.2,
+   "text": "Haan, kar lijiye.",
+   "confidence": 0.94,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 60281.0,
+   "end": 60285.4,
+   "text": "After that the doctor will see you and explain the plan.",
+   "confidence": 0.88,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 60282.0,
+   "end": 60284.8,
+   "text": "How long does the treatment usually take?",
+   "confidence": 0.86,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 60286.0,
+   "end": 60289.2,
+   "text": "The doctor will explain that in the consultation.",
+   "confidence": 0.78,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 60287.0,
+   "end": 60288.6,
+   "text": "Aap baithiye, aapko bulayenge.",
+   "confidence": 0.95,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 60295.0,
+   "end": 60296.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.55,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 62457.0,
+   "end": 62458.0,
+   "text": "Hello?",
+   "confidence": 0.77,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 62496.0,
+   "end": 62498.4,
+   "text": "Hi, welcome to Lumen Clinics. Bataiye.",
+   "confidence": 0.93,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 62504.0,
+   "end": 62506.8,
+   "text": "Kis cheez ke liye aaye hain aap?",
+   "confidence": 0.85,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 62511.0,
+   "end": 62515.4,
+   "text": "Pehli baar aayi hoon. acne ho raha hai, kaafi time se.",
+   "confidence": 0.58,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 62518.0,
+   "end": 62520.4,
+   "text": "Can I have your name please?",
+   "confidence": 0.78,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 62524.0,
+   "end": 62525.0,
+   "text": "Rohan Joshi.",
+   "confidence": 0.88,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 62531.0,
+   "end": 62532.6,
+   "text": "Mobile number bata dijiye.",
+   "confidence": 0.71,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 62533.0,
+   "end": 62534.0,
+   "text": "98858 17127.",
+   "confidence": 0.8,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 62541.0,
+   "end": 62546.2,
+   "text": "We'll start with a free hair and scalp analysis, it takes ten minutes.",
+   "confidence": 0.88,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 62544.0,
+   "end": 62546.4,
+   "text": "Abhi nahi, aaj time nahi hai.",
+   "confidence": 0.72,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 62547.0,
+   "end": 62549.0,
+   "text": "No problem, maybe next visit.",
+   "confidence": 0.8,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 62553.0,
+   "end": 62557.4,
+   "text": "After that the doctor will see you and explain the plan.",
+   "confidence": 0.64,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 62559.0,
+   "end": 62561.8,
+   "text": "Please have a seat, we'll call you.",
+   "confidence": 0.58,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 62565.0,
+   "end": 62566.0,
+   "text": "Okay, thanks.",
+   "confidence": 0.92,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63148.0,
+   "end": 63152.8,
+   "text": "Excuse me, chehre pe daane ka problem hai, pehli baar aaya hoon.",
+   "confidence": 0.95,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63165.0,
+   "end": 63167.8,
+   "text": "Hello ji, aaiye, bataiye kya help karun?",
+   "confidence": 0.83,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63171.0,
+   "end": 63172.6,
+   "text": "Bataiye, kya concern hai?",
+   "confidence": 0.67,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63176.0,
+   "end": 63178.0,
+   "text": "Mujhe chehre pe daane hai.",
+   "confidence": 0.57,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63183.0,
+   "end": 63184.2,
+   "text": "Aapka naam bataiye?",
+   "confidence": 0.56,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63183.0,
+   "end": 63184.0,
+   "text": "Meera Iyer.",
+   "confidence": 0.81,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63187.0,
+   "end": 63188.6,
+   "text": "Aur aapka phone number?",
+   "confidence": 0.65,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63194.0,
+   "end": 63195.6,
+   "text": "Number hai 98371 71790.",
+   "confidence": 0.73,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63200.0,
+   "end": 63205.2,
+   "text": "We'll start with a free hair and scalp analysis, it takes ten minutes.",
+   "confidence": 0.73,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63202.0,
+   "end": 63203.2,
+   "text": "Haan, kar lijiye.",
+   "confidence": 0.79,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63211.0,
+   "end": 63215.4,
+   "text": "After that the doctor will see you and explain the plan.",
+   "confidence": 0.78,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63219.0,
+   "end": 63220.6,
+   "text": "Doctor kab tak aayenge?",
+   "confidence": 0.75,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63224.0,
+   "end": 63227.2,
+   "text": "Main doctor ke assistant se puchke batati hoon.",
+   "confidence": 0.69,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63230.0,
+   "end": 63232.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.61,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63239.0,
+   "end": 63240.0,
+   "text": "Okay, thanks.",
+   "confidence": 0.89,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63268.0,
+   "end": 63270.8,
+   "text": "Hello, Lumen Clinics, Kavya bol rahi hoon.",
+   "confidence": 0.78,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63276.0,
+   "end": 63278.0,
+   "text": "Haan, gyarah baje available hai.",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63289.0,
+   "end": 63291.4,
+   "text": "Aapka number 98754 52387 hai na?",
+   "confidence": 0.62,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63298.0,
+   "end": 63300.4,
+   "text": "Ji, kal ka slot dekhti hoon.",
+   "confidence": 0.83,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63304.0,
+   "end": 63305.6,
+   "text": "Naam bata dijiye please.",
+   "confidence": 0.63,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63314.0,
+   "end": 63316.0,
+   "text": "Thank you for calling, bye.",
+   "confidence": 0.9,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63485.0,
+   "end": 63487.8,
+   "text": "Hello ji, aaiye, bataiye kya help karun?",
+   "confidence": 0.73,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63485.0,
+   "end": 63486.0,
+   "text": "Excuse me.",
+   "confidence": 0.73,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63491.0,
+   "end": 63492.6,
+   "text": "Bataiye, kya concern hai?",
+   "confidence": 0.8,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63499.0,
+   "end": 63503.8,
+   "text": "Pehli baar aayi hoon. dark spots ho raha hai, kaafi time se.",
+   "confidence": 0.73,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63504.0,
+   "end": 63505.2,
+   "text": "Aapka naam bataiye?",
+   "confidence": 0.76,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63508.0,
+   "end": 63509.0,
+   "text": "Meera Menon.",
+   "confidence": 0.66,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63512.0,
+   "end": 63513.6,
+   "text": "Your phone number please?",
+   "confidence": 0.63,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63515.0,
+   "end": 63516.6,
+   "text": "Number hai 98579 75408.",
+   "confidence": 0.89,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63526.0,
+   "end": 63530.4,
+   "text": "Pehle ek free skin analysis kar lete hain, das minute lagenge.",
+   "confidence": 0.72,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63528.0,
+   "end": 63530.8,
+   "text": "No, not today, I'm in a hurry.",
+   "confidence": 0.98,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63528.0,
+   "end": 63530.8,
+   "text": "Koi baat nahi, next time kar lenge.",
+   "confidence": 0.94,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63536.0,
+   "end": 63540.4,
+   "text": "After that the doctor will see you and explain the plan.",
+   "confidence": 0.63,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 63542.0,
+   "end": 63543.2,
+   "text": "Please have a",
+   "confidence": 0.9,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 63545.0,
+   "end": 63546.0,
+   "text": "Okay, thanks.",
+   "confidence": 0.79,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66568.0,
+   "end": 66570.8,
+   "text": "Hello ji, aaiye, bataiye kya help karun?",
+   "confidence": 0.59,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66570.0,
+   "end": 66574.4,
+   "text": "TV: aaj ka match barish ki wajah se late shuru hoga.",
+   "confidence": 0.73,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66571.0,
+   "end": 66573.0,
+   "text": "Hello, mera session hai aaj.",
+   "confidence": 0.76,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66579.0,
+   "end": 66580.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.82,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66583.0,
+   "end": 66584.0,
+   "text": "[inaudible]",
+   "confidence": 0.79,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66592.0,
+   "end": 66598.4,
+   "text": "Teen mahine ho gaye, aaj pro gress photos le lete hain, pichli wali se compare karenge.",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66600.0,
+   "end": 66601.2,
+   "text": "Haan theek hai.",
+   "confidence": 0.8,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66605.0,
+   "end": 66606.6,
+   "text": "Doctor kab tak aayenge?",
+   "confidence": 0.66,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66613.0,
+   "end": 66615.8,
+   "text": "Dr. Rao bees minute me aa jayenge.",
+   "confidence": 0.66,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66620.0,
+   "end": 66622.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.75,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66622.0,
+   "end": 66624.4,
+   "text": "Token number 45, room 4 please.",
+   "confidence": 0.76,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66627.0,
+   "end": 66628.0,
+   "text": "Thank you.",
+   "confidence": 0.95,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66711.0,
+   "end": 66713.8,
+   "text": "Hello ji, aaiye, bataiye kya help karun?",
+   "confidence": 0.96,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66716.0,
+   "end": 66720.0,
+   "text": "Hello, it's my first time here, I have baal jhadna.",
+   "confidence": 0.86,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66717.0,
+   "end": 66719.8,
+   "text": "Kis cheez ke liye aaye hain aap?",
+   "confidence": 0.68,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66724.0,
+   "end": 66725.6,
+   "text": "Mujhe baal jhadna hai.",
+   "confidence": 0.74,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66727.0,
+   "end": 66728.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.58,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66736.0,
+   "end": 66737.0,
+   "text": "[inaudible]",
+   "confidence": 0.93,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66740.0,
+   "end": 66741.6,
+   "text": "Aur aapka phone number?",
+   "confidence": 0.87,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66745.0,
+   "end": 66746.6,
+   "text": "Number hai 98926 53673.",
+   "confidence": 0.72,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66751.0,
+   "end": 66755.4,
+   "text": "Pehle ek free skin analysis kar lete hain, das minute lagenge.",
+   "confidence": 0.64,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66758.0,
+   "end": 66759.0,
+   "text": "Okay, sure.",
+   "confidence": 0.72,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66763.0,
+   "end": 66766.2,
+   "text": "Uske baad phir doctor consultesion, phir plan batayenge.",
+   "confidence": 0.71,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66772.0,
+   "end": 66774.0,
+   "text": "consultesion ka kitna charge hai?",
+   "confidence": 0.69,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66776.0,
+   "end": 66778.8,
+   "text": "Billing desk pe Ramesh ji detail batayenge.",
+   "confidence": 0.62,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66780.0,
+   "end": 66782.0,
+   "text": "TV: breaking news, traffic update.",
+   "confidence": 0.82,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66784.0,
+   "end": 66788.4,
+   "text": "Haan haan, aapke liye toh doctor intezaar hi kar rahe the.",
+   "confidence": 0.92,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66787.0,
+   "end": 66788.6,
+   "text": "Aap baithiye, aapko bulayenge.",
+   "confidence": 0.7,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66800.0,
+   "end": 66801.0,
+   "text": "Thank you.",
+   "confidence": 0.81,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66917.0,
+   "end": 66921.0,
+   "text": "Doctor ne aaj aane bola tha, last time aayi thi.",
+   "confidence": 0.58,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66935.0,
+   "end": 66937.0,
+   "text": "Namaste, welcome to Lumen! Bataiye.",
+   "confidence": 0.59,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66937.0,
+   "end": 66938.2,
+   "text": "Aapka naam bataiye?",
+   "confidence": 0.89,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66939.0,
+   "end": 66940.0,
+   "text": "Manoj.",
+   "confidence": 0.82,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66942.0,
+   "end": 66944.0,
+   "text": "TV: breaking news, traffic update.",
+   "confidence": 0.68,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66942.0,
+   "end": 66945.2,
+   "text": "Ek second, system me aapki file dekhti hoon.",
+   "confidence": 0.94,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66945.0,
+   "end": 66947.4,
+   "text": "Token number 42, room 1 please.",
+   "confidence": 0.96,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66948.0,
+   "end": 66954.4,
+   "text": "Let's do your progress photo review today, we'll compare with your first visit Haan, kar lijiye.",
+   "confidence": 0.59,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66962.0,
+   "end": 66964.8,
+   "text": "How long does the treatment usually take?",
+   "confidence": 0.74,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 66965.0,
+   "end": 66968.6,
+   "text": "Usually four to six months, the doctor will confirm.",
+   "confidence": 0.93,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66971.0,
+   "end": 66973.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.73,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 66975.0,
+   "end": 66976.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.86,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67114.0,
+   "end": 67117.6,
+   "text": "Hello, it's my first time here, I have dandruff.",
+   "confidence": 0.67,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67125.0,
+   "end": 67126.0,
+   "text": "Haan?",
+   "confidence": 0.58,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67128.0,
+   "end": 67130.0,
+   "text": "Jaldi bolo, line lagi hai.",
+   "confidence": 0.79,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67133.0,
+   "end": 67134.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.68,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67137.0,
+   "end": 67138.0,
+   "text": "Nikhil Menon.",
+   "confidence": 0.68,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67144.0,
+   "end": 67145.6,
+   "text": "Mobile number bata dijiye.",
+   "confidence": 0.63,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67146.0,
+   "end": 67147.6,
+   "text": "Number hai 98658 13651.",
+   "confidence": 0.78,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67158.0,
+   "end": 67160.4,
+   "text": "Kavya, file number 32 kahan hai?",
+   "confidence": 0.8,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67161.0,
+   "end": 67163.8,
+   "text": "Doctor ke cabin me rakhi hai sir.",
+   "confidence": 0.67,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67170.0,
+   "end": 67174.8,
+   "text": "Aapka free scalp test kar dete hain machine se, phir doctor dekhenge.",
+   "confidence": 0.7,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67177.0,
+   "end": 67178.2,
+   "text": "Haan, kar lijiye.",
+   "confidence": 0.81,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67180.0,
+   "end": 67183.2,
+   "text": "Uske baad phir doctor consultation, phir plan batayenge.",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67188.0,
+   "end": 67189.6,
+   "text": "Please have a seat,",
+   "confidence": 0.56,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67192.0,
+   "end": 67193.0,
+   "text": "Okay, thanks.",
+   "confidence": 0.82,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67225.0,
+   "end": 67227.8,
+   "text": "Hello, Lumen Clinics, Kavya bol rahi hoon.",
+   "confidence": 0.76,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67236.0,
+   "end": 67238.4,
+   "text": "Ji, doctor shaam ko available hain.",
+   "confidence": 0.66,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67246.0,
+   "end": 67248.8,
+   "text": "Consultation ka charge front desk pe batayenge.",
+   "confidence": 0.79,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67254.0,
+   "end": 67256.4,
+   "text": "Aapka number 98614 88975 hai na?",
+   "confidence": 0.78,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67264.0,
+   "end": 67266.0,
+   "text": "Haan, gyarah baje available hai.",
+   "confidence": 0.88,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67271.0,
+   "end": 67273.0,
+   "text": "Thank you for calling, bye.",
+   "confidence": 0.62,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67850.0,
+   "end": 67853.6,
+   "text": "Hi, pehli baar aayi hoon, dark spots ke liye.",
+   "confidence": 0.6,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67858.0,
+   "end": 67860.8,
+   "text": "Hello ji, aaiye, bataiye kya help karun?",
+   "confidence": 0.69,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67864.0,
+   "end": 67867.6,
+   "text": "What brings you in today? Mujhe dark spots hai.",
+   "confidence": 0.78,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67882.0,
+   "end": 67883.2,
+   "text": "Aapka naam bataiye?",
+   "confidence": 0.95,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67888.0,
+   "end": 67889.0,
+   "text": "Ishita.",
+   "confidence": 0.58,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67897.0,
+   "end": 67898.6,
+   "text": "Mobile number bata dijiye.",
+   "confidence": 0.87,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67902.0,
+   "end": 67903.0,
+   "text": "98272 13839.",
+   "confidence": 0.82,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67907.0,
+   "end": 67911.4,
+   "text": "Pehle ek free skin analysis kar lete hain, das minute lagenge.",
+   "confidence": 0.78,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67911.0,
+   "end": 67912.2,
+   "text": "Haan, kar lijiye.",
+   "confidence": 0.79,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67920.0,
+   "end": 67922.8,
+   "text": "How long does the treatment usually take?",
+   "confidence": 0.78,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67928.0,
+   "end": 67929.2,
+   "text": "I don't know.",
+   "confidence": 0.69,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67932.0,
+   "end": 67934.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.73,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67941.0,
+   "end": 67942.0,
+   "text": "Thank you.",
+   "confidence": 0.81,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 67960.0,
+   "end": 67963.6,
+   "text": "Doctor, ek walk-in hai, bees minute me dekh lenge?",
+   "confidence": 0.97,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 67967.0,
+   "end": 67968.2,
+   "text": "Haan, bula lena.",
+   "confidence": 0.85,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 69201.0,
+   "end": 69203.0,
+   "text": "Hello, mera session hai aaj.",
+   "confidence": 0.95,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 69232.0,
+   "end": 69233.0,
+   "text": "Haan, bolo.",
+   "confidence": 0.84,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 69237.0,
+   "end": 69239.8,
+   "text": "Ek baar me samajh nahi aata kya?",
+   "confidence": 0.82,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 69244.0,
+   "end": 69245.2,
+   "text": "Aapka naam bataiye?",
+   "confidence": 0.93,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 69244.0,
+   "end": 69245.0,
+   "text": "Manoj.",
+   "confidence": 0.71,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 69254.0,
+   "end": 69256.4,
+   "text": "Haan, aapka record khol rahi hoon.",
+   "confidence": 0.84,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 69262.0,
+   "end": 69267.2,
+   "text": "Let's do your progress photo review today, we'll compare with your first visit.",
+   "confidence": 0.84,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 69269.0,
+   "end": 69271.8,
+   "text": "No, not today, I'm in a hurry.",
+   "confidence": 0.65,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 69273.0,
+   "end": 69275.8,
+   "text": "Koi baat nahi, next time kar lenge.",
+   "confidence": 0.71,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 69279.0,
+   "end": 69281.8,
+   "text": "Kya EMI option milega treatment ke liye?",
+   "confidence": 0.98,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 69290.0,
+   "end": 69293.2,
+   "text": "Haan, teen aur chhe mahine ka EMI hai.",
+   "confidence": 0.97,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 69292.0,
+   "end": 69293.6,
+   "text": "Aap baithiye, aapko bulayenge.",
+   "confidence": 0.82,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 69302.0,
+   "end": 69303.6,
+   "text": "Theek hai, thank you.",
+   "confidence": 0.66,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 69320.0,
+   "end": 69322.8,
+   "text": "Hello, Lumen Clinics, Kavya bol rahi hoon.",
+   "confidence": 0.95,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 69332.0,
+   "end": 69334.4,
+   "text": "Ji, kal ka slot dekhti hoon.",
+   "confidence": 0.97,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 69340.0,
+   "end": 69342.0,
+   "text": "Okay, booking kar di hai.",
+   "confidence": 0.67,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 69345.0,
+   "end": 69346.2,
+   "text": "Theek hai, bye.",
+   "confidence": 0.69,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70222.0,
+   "end": 70225.2,
+   "text": "Good morning, welcome. How can I help you?",
+   "confidence": 0.72,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70223.0,
+   "end": 70225.4,
+   "text": "Hi, I'm here for my follow-up.",
+   "confidence": 0.97,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70232.0,
+   "end": 70233.2,
+   "text": "Aapka naam bataiye?",
+   "confidence": 0.64,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70234.0,
+   "end": 70235.0,
+   "text": "Ananya.",
+   "confidence": 0.81,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70244.0,
+   "end": 70246.4,
+   "text": "Haan, aapka record khol rahi hoon.",
+   "confidence": 0.75,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70250.0,
+   "end": 70255.2,
+   "text": "Let's do your progress photo review today, we'll compare with your first visit.",
+   "confidence": 0.79,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70255.0,
+   "end": 70256.2,
+   "text": "Haan theek hai.",
+   "confidence": 0.74,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70257.0,
+   "end": 70259.8,
+   "text": "Please have a seat, we'll call you.",
+   "confidence": 0.59,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70268.0,
+   "end": 70269.0,
+   "text": "Thank you.",
+   "confidence": 0.63,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70500.0,
+   "end": 70502.0,
+   "text": "Namaste, welcome to Lumen! Bataiye.",
+   "confidence": 0.75,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70506.0,
+   "end": 70510.0,
+   "text": "Excuse me, dandruff ka problem hai, pehli baar aaya hoon.",
+   "confidence": 0.72,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70508.0,
+   "end": 70509.6,
+   "text": "Bataiye, kya concern hai?",
+   "confidence": 0.73,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70514.0,
+   "end": 70516.8,
+   "text": "I have dandruff for a few months.",
+   "confidence": 0.97,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70519.0,
+   "end": 70520.6,
+   "text": "Naam kya hai aapka?",
+   "confidence": 0.94,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70520.0,
+   "end": 70521.6,
+   "text": "Mera naam Meera hai.",
+   "confidence": 0.57,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70528.0,
+   "end": 70530.4,
+   "text": "Mujhe woh scalp test karwana hai.",
+   "confidence": 0.71,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70535.0,
+   "end": 70536.6,
+   "text": "Okay, have a seat.",
+   "confidence": 0.73,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70543.0,
+   "end": 70546.2,
+   "text": "Uske baad phir doctor consultation, phir plan batayenge.",
+   "confidence": 0.7,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70547.0,
+   "end": 70549.0,
+   "text": "Consultation ka kitna charge hai?",
+   "confidence": 0.7,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70555.0,
+   "end": 70557.8,
+   "text": "Consultation paanch sau rupaye, analysis free hai.",
+   "confidence": 0.64,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70564.0,
+   "end": 70566.8,
+   "text": "How long does the treatment usually take?",
+   "confidence": 0.92,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70571.0,
+   "end": 70574.6,
+   "text": "Usually four to six months, the doctor will confirm.",
+   "confidence": 0.8,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70574.0,
+   "end": 70576.0,
+   "text": "Thank you, wahan baith jaiye.",
+   "confidence": 0.72,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70581.0,
+   "end": 70582.0,
+   "text": "Thank you.",
+   "confidence": 0.73,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70665.0,
+   "end": 70669.4,
+   "text": "Excuse me, baal jhadna ka problem hai, pehli baar aaya hoon.",
+   "confidence": 0.87,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70686.0,
+   "end": 70687.0,
+   "text": "Haan, bolo.",
+   "confidence": 0.66,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70691.0,
+   "end": 70692.6,
+   "text": "Bataiye, kya concern hai?",
+   "confidence": 0.8,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70699.0,
+   "end": 70702.2,
+   "text": "I have baal jhadna for a few months.",
+   "confidence": 0.57,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70706.0,
+   "end": 70708.4,
+   "text": "Can I have your name please?",
+   "confidence": 0.66,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70712.0,
+   "end": 70713.0,
+   "text": "Ritika.",
+   "confidence": 0.96,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70717.0,
+   "end": 70718.6,
+   "text": "Mobile number bata dijiye.",
+   "confidence": 0.95,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70720.0,
+   "end": 70721.6,
+   "text": "Number hai 98534 29430.",
+   "confidence": 0.71,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70728.0,
+   "end": 70730.8,
+   "text": "How long does the treatment usually take?",
+   "confidence": 0.83,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70733.0,
+   "end": 70736.6,
+   "text": "Usually four to six months, the doctor will confirm.",
+   "confidence": 0.6,
+   "speaker": "spk_0"
+  },
+  {
+   "start": 70741.0,
+   "end": 70742.6,
+   "text": "Aap baithiye, aapko bulayenge.",
+   "confidence": 0.79,
+   "speaker": "spk_1"
+  },
+  {
+   "start": 70741.0,
+   "end": 70742.0,
+   "text": "Okay, thanks.",
+   "confidence": 0.66,
+   "speaker": "spk_0"
+  }
+ ]
+}

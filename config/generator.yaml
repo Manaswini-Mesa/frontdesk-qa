@@ -1,0 +1,198 @@
+version: "1.0.0"
+seed: 20261014
+days: ["2026-10-13", "2026-10-14", "2026-10-15"]
+open_time: "10:00:00"
+close_time: "20:00:00"
+
+clinics:
+  BLR1:
+    city: Bengaluru
+    business_type: skin_hair
+    regional_language: kannada
+    visitors_per_day: [43, 48]
+    roster:   # receptionist_id, display name (fictional), shift start, shift end
+      - {id: BLR1-R1, name: Priya, start: "10:00", end: "15:00"}
+      - {id: BLR1-R2, name: Kavya, start: "15:00", end: "20:00"}
+  PUN1:
+    city: Pune
+    business_type: dental
+    regional_language: null
+    visitors_per_day: [43, 48]
+    roster:
+      - {id: PUN1-R1, name: Sneha, start: "10:00", end: "15:00"}
+      - {id: PUN1-R2, name: Rutuja, start: "15:00", end: "20:00"}
+  HYD1:
+    city: Hyderabad
+    business_type: physio
+    regional_language: telugu
+    visitors_per_day: [43, 48]
+    roster:
+      - {id: HYD1-R1, name: Lakshmi, start: "10:00", end: "15:00"}
+      - {id: HYD1-R2, name: Swathi, start: "15:00", end: "20:00"}
+
+volumes:
+  phone_calls_per_day: 10
+  nested_phone_share: 0.3
+  staff_chatter_per_day: 4
+
+base_rates:
+  returning_share: 0.45
+  receptionist_first: 0.35        # receptionist greets before visitor speaks
+  greeted: 0.85
+  concern_asked: 0.88
+  details_captured: 0.82
+  next_step_explained: 0.6
+  anchor_offered_new: 0.78
+  anchor_offered_returning: 0.72
+  anchor_declined: 0.2
+  record_looked_up: 0.88
+  plan_stage_acknowledged: 0.8
+  has_question: 0.55
+  questions_answered: 0.85
+  curt_line: 0.06
+  long_wait: 0.12
+  apology_after_wait: 0.5
+  companion: 0.0
+  regional_share: 0.0
+
+planted_stories:
+  - id: pune_recall
+    text: Pune dental almost never offers returning patients the recall check.
+    clinic: PUN1
+    override: {anchor_offered_returning: 0.12}
+  - id: blr_lunch_waits
+    text: Bengaluru waits spike 13:00-15:00 when one receptionist covers lunch and phones.
+    clinic: BLR1
+    hours: [13, 15]
+    override: {long_wait: 0.7, apology_after_wait: 0.35}
+  - id: hyd_evening_tone
+    text: Hyderabad intake is strong, but tone slips after 18:00.
+    clinic: HYD1
+    hours: [18, 20]
+    override: {curt_line: 0.45, details_captured: 0.95, concern_asked: 0.97}
+  - id: blr_r2_plan_stage
+    text: One Bengaluru receptionist never acknowledges returning visitors' plan stage.
+    clinic: BLR1
+    receptionist: BLR1-R2
+    override: {plan_stage_acknowledged: 0.0}
+
+hard_cases:
+  rate: 0.34                       # share of visitors that receive one forced hard case
+  min_per_tag: 6
+  tags: [paraphrase_anchor, self_request, offered_declined, wrong_anchor, back_to_back,
+         nested_phone, companion, staff_interrupt, sarcasm, no_apology, merged_line,
+         asr_keyword, regional, walk_out, inaudible]
+
+noise:
+  asr_domain_word_rate: 0.08
+  truncation_rate: 0.04
+  merged_line_rate: 0.02
+  inaudible_rate: 0.02
+  background_line_rate: 0.03
+  timestamp_jitter_seconds: 2
+
+# ------------------------------------------------------------------ phrase banks
+people:
+  first_names: [Ananya, Rohan, Meera, Arjun, Divya, Karthik, Neha, Vikram, Pooja, Sameer, Ishita, Rahul, Aditi, Nikhil, Shreya, Varun, Tanvi, Aakash, Ritika, Manoj]
+  surnames: [Sharma, Reddy, Iyer, Kulkarni, Patil, Rao, Nair, Gupta, Joshi, Menon]
+  staff: ["Dr. Rao", "Dr. Mehta", "Ramesh bhaiya", "Suresh sir"]
+
+phrases:
+  greeting: ["Namaste, welcome to Lumen! Bataiye.", "Good morning, welcome. How can I help you?", "Hello ji, aaiye, bataiye kya help karun?", "Hi, welcome to Lumen Clinics. Bataiye."]
+  neutral_first: ["Haan, bolo.", "Haan?", "Ji, kya hai?", "Haan, next."]
+  apology: ["Sorry, aapko wait karna pada.", "Sorry for the wait, ma'am.", "Maaf kijiye, phone pe thi, bataiye."]
+  concern_ask: ["Bataiye, kya concern hai?", "What brings you in today?", "Kis cheez ke liye aaye hain aap?"]
+  name_ask: ["Aapka naam bataiye?", "Can I have your name please?", "Naam kya hai aapka?"]
+  phone_ask: ["Aur aapka phone number?", "Your phone number please?", "Mobile number bata dijiye."]
+  name_reply: ["{name}.", "Mera naam {name} hai.", "{name} {surname}."]
+  phone_reply: ["{phone}.", "Number hai {phone}."]
+  record_lookup: ["Ek second, system me aapki file dekhti hoon.", "Let me pull up your record.", "Haan, aapka record khol rahi hoon."]
+  plan_ack: ["Haan, aapka {plan_stage} chal raha hai na.", "I see, this is your {plan_stage}.", "Achha, {plan_stage} hai aapka, good progress."]
+  next_step: ["Uske baad phir doctor consultation, phir plan batayenge.", "After that the doctor will see you and explain the plan."]
+  decline: ["Abhi nahi, aaj time nahi hai.", "No, not today, I'm in a hurry.", "Rehne do, next time."]
+  decline_ack: ["Koi baat nahi, next time kar lenge.", "No problem, maybe next visit."]
+  accept: ["Haan theek hai.", "Okay, sure.", "Haan, kar lijiye."]
+  agree_self_request: ["Haan theek hai, baithiye.", "Okay, have a seat.", "Haan ho jayega, baithiye."]
+  dont_know: ["Pata nahi.", "I don't know.", "Mujhe nahi pata."]
+  curt: ["Dikh nahi raha busy hoon? Wait karo.", "Jaldi bolo, line lagi hai.", "Abhi nahi, baad me pucho.", "Ek baar me samajh nahi aata kya?"]
+  sarcasm: ["Wah, aap toh bilkul time pe aaye hain, sirf ek ghanta late.", "Haan haan, aapke liye toh doctor intezaar hi kar rahe the.", "Bahut badhiya, form phir se bhool gaye, great."]
+  closing_r: ["Aap baithiye, aapko bulayenge.", "Please have a seat, we'll call you.", "Thank you, wahan baith jaiye."]
+  closing_v: ["Thank you.", "Okay, thanks.", "Theek hai, thank you."]
+  opener_new: ["Hi, pehli baar aayi hoon, {concern} ke liye.", "Hello, it's my first time here, I have {concern}.", "Excuse me, {concern} ka problem hai, pehli baar aaya hoon."]
+  opener_returning: ["Hi, follow-up ke liye aayi hoon.", "Hello, mera session hai aaj.", "Hi, I'm here for my follow-up.", "Doctor ne aaj aane bola tha, last time aayi thi."]
+  opener_plain: ["Excuse me.", "Hello?", "Hi."]
+  concern_reply: ["{concern} ho raha hai, kaafi time se.", "Mujhe {concern} hai.", "I have {concern} for a few months."]
+  walk_out_wait: ["Hello? Koi hai?", "Kitna time lagega?", "Excuse me, sun rahe ho?"]
+  walk_out_leave: ["Chalo, baad me aati hoon.", "Forget it, I'll come later.", "Rehne do, kal aaunga."]
+  companion_intro: ["Main iski mummy hoon, isko {concern} hai.", "I'm her husband, she has {concern}.", "Mera beta hai, isko {concern} ho raha hai."]
+  staff_interrupt:
+    - [["OTHER_STAFF", "{rname}, file number {n} kahan hai?"], ["RECEPTIONIST", "Doctor ke cabin me rakhi hai sir."]]
+    - [["OTHER_STAFF", "Madam, room two khali hai, next bhejo."], ["RECEPTIONIST", "Ji sir, abhi bhejti hoon."]]
+    - [["OTHER_STAFF", "{rname}, printer me paper hai?"], ["RECEPTIONIST", "Haan bhaiya, neeche drawer me."]]
+  staff_chatter:
+    - [["RECEPTIONIST", "Sir, next patient ready hai."], ["OTHER_STAFF", "Haan bhejo, two minute."]]
+    - [["RECEPTIONIST", "Ramesh bhaiya, water bottle khatam ho gaye."], ["OTHER_STAFF", "Abhi laata hoon."]]
+    - [["OTHER_STAFF", "{rname}, aaj ka collection report bhej dena."], ["RECEPTIONIST", "Ji sir, shaam tak bhejti hoon."], ["OTHER_STAFF", "Theek hai."]]
+    - [["RECEPTIONIST", "Doctor, ek walk-in hai, bees minute me dekh lenge?"], ["OTHER_STAFF", "Haan, bula lena."]]
+  phone_open: ["Hello, Lumen Clinics, {rname} bol rahi hoon.", "Hello, Lumen Clinics, good morning, {rname} speaking."]
+  phone_mid: ["Ji, kal ka slot dekhti hoon.", "Haan, gyarah baje available hai.", "Naam bata dijiye please.", "Aapka number {phone} hai na?", "Ji, doctor shaam ko available hain.", "Consultation ka charge front desk pe batayenge.", "Okay, booking kar di hai.", "Haan ji, address message kar deti hoon."]
+  phone_close: ["Theek hai, bye.", "Thank you for calling, bye.", "Ji, rakhti hoon, bye."]
+  background: ["Token number {n}, room {m} please.", "TV: aaj ka match barish ki wajah se late shuru hoga.", "Token number {n}, Dr. Rao ke paas jaiye.", "TV: breaking news, traffic update."]
+
+regional:
+  kannada:
+    visitor: ["Namaskara, nanage {concern} ide.", "Eshtu aagutte?", "Sari, kootkoltini.", "Nanna hesaru {name}."]
+    receptionist: ["Namaskara, banni, heli.", "Swalpa kootkolli."]
+  telugu:
+    visitor: ["Namaskaram, naaku {concern} undi.", "Entha avutundi?", "Sare, kurchuntanu.", "Naa peru {name}."]
+    receptionist: ["Namaskaram, randi, cheppandi.", "Konchem kurchondi."]
+
+businesses:
+  skin_hair:
+    concerns: ["hair fall", "dandruff", "acne", "pigmentation", "baal jhadna", "chehre pe daane", "dark spots"]
+    plan_stages: ["third month", "teesra mahina", "fifth session", "kit ka second refill", "month four"]
+    anchor_short: "analysis"
+    anchor_new_keyword: ["Pehle ek free skin analysis kar lete hain, das minute lagenge.", "We'll start with a free hair and scalp analysis, it takes ten minutes.", "Aapka free scalp test kar dete hain machine se, phir doctor dekhenge."]
+    anchor_new_paraphrase: ["Ek kaam karte hain, aapke scalp ki close-up photos le lete hain magnifier se, free hai, phir doctor ko sab clear dikhega.", "Doctor se milne se pehle roots ko zoom karke dekh lete hain, koi charge nahi, das minute."]
+    anchor_returning: ["Teen mahine ho gaye, aaj progress photos le lete hain, pichli wali se compare karenge.", "Let's do your progress photo review today, we'll compare with your first visit."]
+    anchor_returning_paraphrase: ["Aaj phir se same angle se photos le lete hain, dekhte hain pehle se kitna farak aaya."]
+    anchor_wrong: ["Aapka ek naya skin analysis kar dete hain, shuru se.", "Let's do a fresh baseline analysis for you."]
+    anchor_self_request: ["Mujhe woh scalp test karwana hai.", "Can I get the skin analysis done?"]
+    anchor_keyword_words: [analysis, scalp]
+    qa:
+      - {q: "Consultation ka kitna charge hai?", a: "Consultation paanch sau rupaye, analysis free hai.", route: "Billing desk pe Ramesh ji detail batayenge."}
+      - {q: "Doctor kab tak aayenge?", a: "Dr. Rao bees minute me aa jayenge.", route: "Main doctor ke assistant se puchke batati hoon."}
+      - {q: "Kya EMI option milega treatment ke liye?", a: "Haan, teen aur chhe mahine ka EMI hai.", route: "Uske liye counsellor aapko detail batayenge."}
+      - {q: "How long does the treatment usually take?", a: "Usually four to six months, the doctor will confirm.", route: "The doctor will explain that in the consultation."}
+  dental:
+    concerns: ["daant me dard", "sensitivity", "bleeding gums", "cavity", "toothache", "wisdom tooth pain"]
+    plan_stages: ["second sitting", "root canal ka third visit", "braces ka month six", "cleaning follow-up"]
+    anchor_short: "check-up"
+    anchor_new_keyword: ["Pehle ek free check-up aur X-ray kar lete hain, pandrah minute lagenge.", "We'll start with a free dental check-up and X-ray.", "Aapka free dental check-up kar dete hain, phir doctor plan batayenge."]
+    anchor_new_paraphrase: ["Doctor se pehle ek baar poore mooh ki picture le lete hain, koi charge nahi, sab daant clear dikh jayenge.", "Ek chhota sa look karte hain chair pe, poore mooh ka, light daal ke, free hai."]
+    anchor_returning: ["Chhe mahine ho gaye, aaj recall check bhi kar lete hain, pichli baar se compare ho jayega.", "Your six-monthly recall check is due, let's do it today."]
+    anchor_returning_paraphrase: ["Last visit ke baad kitna theek hua, aaj ek baar wapas dekh lete hain sab daant, compare karke."]
+    anchor_wrong: ["Aapka ek naya full check-up shuru se kar dete hain.", "Let's do a fresh first-time check-up and X-ray for you."]
+    anchor_self_request: ["Mujhe X-ray karwana hai.", "Can I get a full check-up done?"]
+    anchor_keyword_words: [check-up, x-ray]
+    qa:
+      - {q: "Root canal ka kitna kharcha aayega?", a: "Lagbhag aath se das hazaar, doctor confirm karenge.", route: "Doctor check karke exact batayenge."}
+      - {q: "Insurance chalega kya?", a: "Haan, cashless nahi hai, reimbursement ke documents de denge.", route: "Billing desk pe Ramesh ji batayenge."}
+      - {q: "Kitna time lagega aaj?", a: "Takriban aadha ghanta.", route: "Doctor ke assistant se puchke batati hoon."}
+      - {q: "Is the cleaning painful?", a: "No, it's quick and mostly painless.", route: "The doctor will explain before starting."}
+  physio:
+    concerns: ["kamar dard", "back pain", "knee pain", "shoulder stiffness", "neck pain", "ghutne me dard"]
+    plan_stages: ["sixth session", "teesra hafta", "session number eight", "second week of the plan"]
+    anchor_short: "assessment"
+    anchor_new_keyword: ["Shuru karne se pehle ek free mobility assessment kar lete hain, bees minute lagenge.", "We'll begin with a free mobility assessment.", "Aapka free posture check aur mobility assessment kar dete hain pehle."]
+    anchor_new_paraphrase: ["Pehle therapist dekhenge aap kitna jhuk paate ho, kitna haath upar jaata hai, measure karenge, uska koi charge nahi.", "Ek baar chalke aur jhukke dikhana padega, angles note karenge, free hai, phir plan banega."]
+    anchor_returning: ["Chhe session ho gaye, aaj progress re-assessment kar lete hain, pehle wale se compare karenge.", "Today let's do your progress re-assessment and compare with the start."]
+    anchor_returning_paraphrase: ["Aaj phir se angles measure kar lete hain, dekhte hain shuru se kitna farak aaya."]
+    anchor_wrong: ["Aapka ek naya baseline assessment kar dete hain, shuru se.", "Let's do a fresh first assessment for you."]
+    anchor_self_request: ["Mujhe assessment karwana hai.", "Can I get the mobility test done?"]
+    anchor_keyword_words: [assessment, mobility]
+    qa:
+      - {q: "Ek session ka kitna charge hai?", a: "Ek session aath sau, das session ka package bhi hai.", route: "Billing desk pe package detail milegi."}
+      - {q: "Kya ghar pe exercise karni padegi?", a: "Haan, therapist aapko chart denge.", route: "Therapist session me sab samjha denge."}
+      - {q: "Parking kahan hai?", a: "Basement me, free hai.", route: "Security guard bata denge."}
+      - {q: "Can I come in the evening?", a: "Yes, we have slots till eight.", route: "Let me check with the therapist and tell you."}

@@ -1,0 +1,631 @@
+[10:01:04] Hi, pehli baar aayi hoon, daant me dard ke liye.
+[10:01:36] Good morning, welcome. How can I help you?
+[10:01:42] What brings you in today?
+[10:01:45] daant me dard ho raha hai, kaafi time se.
+[10:01:51] Naam kya hai aapka?
+[10:01:52] Ritika Gupta.
+[10:02:03] Mobile number bata dijiye.
+[10:02:07] Number hai 98243 68956.
+[10:02:14] We'll start with a free dental check-up and X-ray.
+[10:02:20] Haan theek hai.
+[10:02:23] After that the doctor will see you and explain the plan.
+[10:02:27] Is the cleaning painful?
+[10:02:39] No, it's quick and mostly painless.
+[10:02:47] Thank you, wahan baith jaiye.
+[10:02:53] Theek hai, thank you.
+[10:09:51] Excuse me.
+[10:09:56] Hello, Lumen Clinics, Sneha bol rahi hoon.
+[10:10:08] Consultation ka charge front desk pe batayenge.
+[10:10:16] Naam bata dijiye please.
+[10:10:23] Okay, booking kar di hai.
+[10:10:25] Ji, rakhti hoon, bye.
+[10:11:26] Hi, welcome to Lumen Clinics. Bataiye.
+[10:11:31] Follow-up hai, last time aayi thi.
+[10:11:39] Naam kya hai aapka?
+[10:11:40] Tanvi Nair.
+[10:11:47] Let me pull up your record.
+[10:11:56] Haan, aapka second sitting chal raha hai na.
+[10:12:00] Root canal ka kitna kharcha aayega?
+[10:12:07] Doctor check karke exact batayenge.
+[10:12:13] Aap baithiye, aapko bulayenge.
+[10:12:24] Okay, thanks.
+[10:12:56] Hello, Lumen Clinics, Sneha bol rahi hoon.
+[10:13:08] Consultation ka charge front desk pe batayenge.
+[10:13:15] Ji, kal ka slot dekhti hoon.
+[10:13:21] Haan ji, address message kar deti hoon.
+[10:13:27] Aapka number 98211 16887 hai na?
+[10:13:37] Thank you for calling, bye.
+[10:19:37] Excuse me, cavity ka problem hai, pehli baar aaya hoon.
+[10:20:03] Hi, welcome to Lumen Clinics. Bataiye.
+[10:20:13] Naam kya hai aapka?
+[10:20:19] Manoj.
+[10:20:22] Your phone number please?
+[10:20:27] 98708 97666.
+[10:20:32] Doctor se pehle ek baar poore mooh ki picture le lete hain, koi charge nahi, sab daant clear dikh jayenge.
+[10:20:39] Haan theek hai.
+[10:20:46] After that the doctor will see you and explain the plan.
+[10:20:52] Is the cleaning painful?
+[10:20:55] The doctor will explain before starting.
+[10:21:05] Aap baithiye, aapko bulayenge.
+[10:21:07] Thank you.
+[10:21:46] Hello, Lumen Clinics, good morning, Sneha speaking.
+[10:21:49] Naam bata dijiye please.
+[10:21:57] Haan, gyarah baje available hai.
+[10:22:04] Ji, doctor shaam ko available hain.
+[10:22:12] Okay, booking kar di hai.
+[10:22:25] Theek hai, bye.
+[10:22:25] TV: aaj ka match barish ki wajah se late shuru hoga.
+[10:28:32] Hi, pehli baar aayi hoon, bleeding gums ke liye.
+[10:29:00] Haan, next.
+[10:29:11] Jaldi bolo, line lagi hai.
+[10:29:20] Aapka naam bataiye?
+[10:29:21] Shreya Nair.
+[10:29:32] Mobile number bata dijiye.
+[10:29:37] Number hai 98891 18907.
+[10:29:37] Aapka free dental check-up kar dete hain, phir doctor plan batayenge.
+[10:29:41] Okay, sure.
+[10:29:51] Uske baad phir doctor consultation, phir plan batayenge.
+[10:29:56] Aap baithiye, aapko bulayenge.
+[10:30:00] Thank you.
+[11:06:15] Good morning, welcome. How can I help you?
+[11:06:21] Excuse me.
+[11:06:28] What brings you in today?
+[11:06:34] Pehli baar aayi hoon. I have wisdom tooth pain for a few months.
+[11:06:36] Naam kya hai aapka?
+[11:06:42] Pooja.
+[11:06:43] Aur aapka phone number?
+[11:06:44] 98262 15900.
+[11:06:52] Can I get a full check-up done?
+[11:06:57] Okay, have a seat.
+[11:07:02] Uske baad phir doctor consultation, phir plan batayenge.
+[11:07:08] Kitna time lagega aaj?
+[11:07:17] Pata nahi.
+[11:07:23] Thank you, wahan baith jaiye.
+[11:07:28] Theek hai, thank you.
+[11:09:33] Good morning, welcome. How can I help you?
+[11:09:37] Doctor ne aaj aane bola tha, last time aayi thi.
+[11:09:45] Can I have your name please?
+[11:09:47] Mera naam Nikhil hai.
+[11:09:51] Let me pull up your record.
+[11:10:03] Haan, aapka braces ka month six chal raha hai na.
+[11:10:09] Insurance chalega kya?
+[11:10:09] Haan, cashless nahi hai, reimbursement ke documents de denge.
+[11:10:16] Kitna time lagega aaj?
+[11:10:18] Takriban aadha ghanta.
+[11:10:26] Thank you, wahan
+[11:10:32] Okay, thanks.
+[11:25:11] Hi, pehli baar aayi hoon, toothache ke liye.
+[11:25:46] Haan, bolo.
+[11:25:52] Kis cheez ke liye aaye hain aap?
+[11:26:01] toothache ho raha hai, kaafi time se.
+[11:26:04] Aapka naam bataiye?
+[11:26:08] [inaudible]
+[11:26:18] Aur aapka phone number?
+[11:26:21] Number hai 98225 68221.
+[11:26:28] We'll start with a free dental check-up and X-ray.
+[11:26:33] Rehne do, next time.
+[11:26:33] No problem, maybe next visit.
+[11:26:37] Token number 41, Dr. Rao ke paas jaiye.
+[11:26:41] Kitna time lagega aaj?
+[11:26:48] Takriban aadha ghanta.
+[11:26:53] Please have a seat, we'll call you.
+[11:26:59] Thank you.
+[11:27:23] Doctor, ek walk-in hai, bees minute me dekh lenge?
+[11:27:33] Haan, bula lena.
+[11:36:57] Namaste, welcome to Lumen! Bataiye.
+[11:37:04] Hello?
+[11:37:08] Kis cheez ke liye aaye hain aap?
+[11:37:11] Pehli baar aayi hoon. bleeding gums ho raha hai, kaafi time se.
+[11:37:21] Naam kya hai aapka?
+[11:37:25] Rahul Menon.
+[11:37:33] Aur aapka phone number?
+[11:37:37] Number hai 98924 77808.
+[11:37:44] Sneha, printer me paper hai?
+[11:37:55] Haan bhaiya, neeche drawer me.
+[11:37:55] We'll start with a free dental check-up and X-ray.
+[11:38:02] Abhi nahi, aaj time nahi hai.
+[11:38:04] Token number 47, room 3 please.
+[11:38:04] Koi baat nahi, next time kar lenge.
+[11:38:12] Uske baad phir doctor consultation, phir plan batayenge.
+[11:38:24] Insurance chalega kya?
+[11:38:33] Haan, cashless nahi hai, reimbursement ke documents de denge.
+[11:38:39] Is the cleaning painful?
+[11:38:47] I don't know.
+[11:38:54] Thank you, wahan baith jaiye.
+[11:39:02] Theek hai, thank you.
+[11:39:52] Hello?
+[11:40:31] Namaste, welcome to Lumen! Bataiye.
+[11:40:37] Dikh nahi raha busy hoon? Wait karo.
+[11:40:43] Kis cheez ke liye aaye hain aap?
+[11:40:48] Pehli baar aayi hoon. Mujhe sensitivity hai.
+[11:40:50] Can I have your name please?
+[11:40:55] Mera naam Manoj hai.
+[11:41:01] Aur aapka phone number?
+[11:41:04] 98963 67723.
+[11:41:05] Token number 40, room 2 please.
+[11:41:15] Uske baad phir doctor consultation, phir plan batayenge.
+[11:41:24] Root canal ka kitna kharcha aayega?
+[11:41:28] Lagbhag aath se das hazaar, doctor confirm karenge.
+[11:41:33] Is the cleaning painful?
+[11:41:35] No, it's quick and mostly painless.
+[11:41:43] Please have a seat, we'll call you.
+[11:41:45] Okay, thanks.
+[11:42:57] Hello?
+[11:42:59] Hello ji, aaiye, bataiye kya help karun?
+[11:43:10] Kis cheez ke liye aaye hain aap?
+[11:43:13] Pehli baar aayi hoon. Mujhe wisdom tooth pain hai.
+[11:43:18] Can I have your name please?
+[11:43:21] Mera naam Aditi hai.
+[11:43:27] Mobile number bata dijiye.
+[11:43:32] Number hai 98903 69254.
+[11:43:39] Aapka free dental chek up kar dete hain, phir doctor plan batayenge.
+[11:43:44] Abhi nahi, aaj time nahi hai.
+[11:43:53] Koi baat nahi, next time kar lenge.
+[11:44:03] Is the cleaning painful?
+[11:44:05] The doctor will explain before starting.
+[11:44:14] Aap baithiye, aapko bulayenge.
+[11:44:18] [inaudible]
+[11:45:18] Hello?
+[11:45:50] Namaste, welcome to Lumen! Bataiye.
+[11:45:55] What brings you in today?
+[11:45:58] Pehli baar aayi hoon. I have bleeding gums for a few months.
+[11:45:58] Naam kya hai aapka?
+[11:46:03] Manoj Iyer.
+[11:46:14] Mobile number bata dijiye.
+[11:46:17] 98184 51592.
+[11:46:26] We'll start with a free dental check-up and X-ray.
+[11:46:33] Okay, sure.
+[11:46:42] Uske baad phir doctor consultation, phir plan batayenge.
+[11:46:47] Insurance chalega kya?
+[11:46:51] Haan, cashless nahi hai, reimbursement ke documents de denge.
+[11:46:59] Aap baithiye, aapko bulayenge.
+[11:47:01] Okay, thanks.
+[11:47:39] Mera beta hai, isko daant me dard ho raha hai.
+[11:48:02] Hello ji, aaiye, bataiye kya help karun?
+[11:48:07] Aapka naam bataiye?
+[11:48:12] Mera naam Neha hai.
+[11:48:18] Haan, aapka record khol rahi hoon.
+[11:48:24] Achha, root canal ka third visit hai aapka, good progress.
+[11:48:32] Please have a seat, we'll call you.
+[11:48:42] Theek hai, thank you.
+[11:49:12] Hello, Lumen Clinics, good morning, Sneha speaking.
+[11:49:14] Okay, booking kar di hai.
+[11:49:23] Aapka number 98536 50457 hai na?
+[11:49:33] Ji, rakhti hoon, bye.
+[11:56:06] Hi, I'm here for my follow-up.
+[11:57:16] Haan, bolo.
+[11:57:19] Naam kya hai aapka?
+[11:57:24] Sameer.
+[11:57:31] Is the cleaning painful?
+[11:57:41] No, it's quick and mostly painless.
+[11:57:47] Thank you, wahan baith jaiye.
+[11:57:51] Theek hai, thank you.
+[12:03:45] Hi, welcome to Lumen Clinics. Bataiye.
+[12:03:48] Main iski mummy hoon, isko bleeding gums hai.
+[12:03:55] What brings you in today?
+[12:04:00] I have bleeding gums for a
+[12:04:09] Naam kya hai aapka?
+[12:04:09] Mera naam Sameer hai.
+[12:04:12] Your phone number please?
+[12:04:18] 98788 16039.
+[12:04:19] Aapka free dental check cup kar dete hain, phir doctor plan batayenge.
+[12:04:20] Token number 53, Dr. Rao
+[12:04:25] Haan theek hai.
+[12:04:34] Thank you, wahan baith jaiye.
+[12:04:38] [inaudible]
+[12:05:30] Hi, I'm here for my follow-up.
+[12:06:00] Good morning, welcome. How can I help you?
+[12:06:05] Naam kya hai aapka?
+[12:06:09] Ananya.
+[12:06:19] Let me pull up your record.
+[12:06:24] Haan, aapka cleaning follow-up chal raha hai na.
+[12:06:33] Your six-monthly recall check is due, let's do it today.
+[12:06:37] Haan, kar lijiye.
+[12:06:41] Aap baithiye, aapko bulayenge.
+[12:06:45] Thank you.
+[12:08:12] Hello, it's my first time here, I have wisdom tooth pain.
+[12:09:42] Excuse me, sun rahe ho?
+[12:11:07] Chalo, baad me aati hoon.
+[12:11:43] Hello, mera session hai aaj.
+[12:14:05] Hi, welcome to Lumen Clinics. Bataiye.
+[12:14:16] Aapka naam bataiye?
+[12:14:17] Ritika.
+[12:14:26] Haan, aapka record khol rahi hoon.
+[12:14:34] Achha, braces ka month six hai aapka, good progress.
+[12:14:44] Please have a seat, we'll call you.
+[12:14:46] Thank you.
+[12:15:32] Excuse me, wisdom tooth pain ka problem hai, pehli baar aaya hoon.
+[12:16:09] Hi, welcome to Lumen Clinics. Bataiye.
+[12:16:17] What brings you in today?
+[12:16:19] wisdom tooth pain ho raha hai, kaafi time se.
+[12:16:27] We'll start with a free dental check-up and X-ray.
+[12:16:35] Haan, kar lijiye.
+[12:16:40] After that the doctor will see you and explain the plan.
+[12:16:43] Is the cleaning painful?
+[12:16:47] No, it's quick and mostly painless.
+[12:16:51] Thank you, wahan baith jaiye.
+[12:16:55] Thank you.
+[12:17:58] Doctor ne aaj aane bola tha, last time aayi thi.
+[12:18:25] Good morning, welcome. How can I help you?
+[12:18:31] Aapka naam bataiye?
+[12:18:33] Mera naam Vikram hai.
+[12:18:36] Chhe mahine ho gaye, aaj recall check bhi kar lete hain, pichli baar se compare ho jayega.
+[12:18:42] Okay, sure.
+[12:18:51] Insurance chalega kya?
+[12:19:00] Haan, cashless nahi hai, reimbursement ke documents de denge.
+[12:19:02] Root canal ka kitna kharcha aayega?
+[12:19:14] Lagbhag aath se das hazaar, doctor confirm karenge.
+[12:19:15] Token number 41, room 2 please.
+[12:19:21] Thank you, wahan baith jaiye.
+[12:19:25] Thank you.
+[12:19:42] Doctor, ek walk-in hai, bees minute me dekh lenge?
+[12:19:49] Haan, bula lena.
+[12:56:19] Hi, welcome to Lumen Clinics. Bataiye.
+[12:56:26] Excuse me, toothache ka problem hai, pehli baar aaya hoon.
+[12:56:32] What brings you in today?
+[12:56:40] Mujhe toothache hai.
+[12:56:46] Can I have your name please?
+[12:56:53] Sameer Menon.
+[12:57:02] Pehle ek free check-up aur X-ray kar lete hain, pandrah minute lagenge.
+[12:57:04] Haan theek hai.
+[12:57:08] Uske baad phir doctor consultation, phir plan batayenge.
+[12:57:19] Thank you, wahan baith jaiye.
+[12:57:21] Okay, thanks.
+[14:22:57] Namaste, welcome to Lumen! Bataiye.
+[14:23:01] Doctor ne aaj aane bola tha, last time aayi thi.
+[14:23:05] Aapka naam bataiye?
+[14:23:12] [inaudible]
+[14:23:19] Please have a seat, we'll call you.
+[14:23:28] Thank you.
+[14:33:14] Hello, mera session hai aaj.
+[14:33:56] Namaste, welcome to Lumen! Bataiye.
+[14:33:59] Aapka naam bataiye?
+[14:34:05] Karthik Kulkarni.
+[14:34:13] Haan, aapka record khol rahi hoon.
+[14:34:23] Achha, second sitting hai aapka, good progress.
+[14:34:31] Aapka ek naya full check cup shuru se kar dete hain.
+[14:34:37] Okay, sure.
+[14:34:41] Insurance chalega kya?
+[14:34:51] Billing desk pe Ramesh ji batayenge.
+[14:34:54] Please have a seat, we'll call you.
+[14:35:00] Theek hai, thank you.
+[14:35:56] Hello, mera session hai aaj.
+[14:36:24] Good morning, welcome. How can I help you?
+[14:36:34] Can I have your name please?
+[14:36:36] Sameer.
+[14:36:41] Ek second, system me aapki file dekhti hoon.
+[14:36:43] Your six-monthly recall check is due, let's do it today.
+[14:36:53] Abhi nahi, aaj time nahi hai.
+[14:36:53] TV: aaj ka match barish ki wajah se late shuru hoga.
+[14:36:59] Koi baat nahi, next
+[14:37:07] Thank you, wahan baith jaiye.
+[14:37:09] Thank you.
+[14:38:26] Hello ji, aaiye, bataiye kya help karun?
+[14:38:34] Excuse me, daant me dard ka problem hai, pehli baar aaya hoon.
+[14:38:35] TV: aaj ka match barish ki wajah se late shuru hoga.
+[14:38:38] Naam kya hai aapka?
+[14:38:40] Vikram.
+[14:38:48] Your phone number please?
+[14:38:50] [inaudible]
+[14:39:00] Aapka free dental check-up kar dete hain, phir doctor plan batayenge Haan, kar lijiye.
+[14:39:11] After that the doctor will see you and explain the plan.
+[14:39:11] Kitna time lagega aaj?
+[14:39:18] Doctor ke assistant se puchke batati hoon.
+[14:39:22] Aap baithiye, aapko bulayenge.
+[14:39:29] Okay, thanks.
+[14:39:54] Hello, Lumen Clinics, Sneha bol rahi hoon.
+[14:40:02] Haan, gyarah baje available hai.
+[14:40:13] Ji, doctor shaam ko available hain.
+[14:40:22] Ji, rakhti hoon, bye.
+[14:57:56] Hi, welcome to Lumen Clinics. Bataiye.
+[14:58:01] Hi, pehli baar aayi hoon, sensitivity ke liye.
+[14:58:03] Bataiye, kya concern hai?
+[14:58:07] I have sensitivity for a few months.
+[14:58:14] Aapka naam bataiye?
+[14:58:15] Aakash Rao.
+[14:58:19] Aur aapka phone number?
+[14:58:29] 98269 26089.
+[14:58:31] Aapka free dental check-up kar dete hain, phir doctor plan batayenge.
+[14:58:38] Haan theek hai.
+[14:58:43] After that the doctor will see you and explain the plan.
+[14:58:48] Aap baithiye, aapko bulayenge.
+[14:58:55] Thank you.
+[14:59:25] Hello, Lumen Clinics, Sneha bol rahi hoon.
+[14:59:34] Ji, doctor shaam ko available hain.
+[14:59:40] Haan ji, address message kar deti hoon.
+[14:59:48] Aapka number 98254 14427 hai na?
+[15:00:01] Ji, kal ka slot dekhti hoon.
+[15:00:11] Theek hai, bye.
+[16:14:33] Excuse me, toothache ka problem hai, pehli baar aaya hoon.
+[16:15:09] Namaste, welcome to Lumen! Bataiye.
+[16:15:14] Bataiye, kya concern hai?
+[16:15:23] toothache ho raha hai, kaafi time se.
+[16:15:27] Naam kya hai aapka?
+[16:15:32] Mera naam
+[16:15:39] Your phone number please?
+[16:15:44] 98972 32544.
+[16:15:48] We'll start with a free dental chek up and x ray.
+[16:15:56] Haan theek hai.
+[16:16:04] Kitna time lagega aaj?
+[16:16:13] Takriban aadha ghanta.
+[16:16:13] Token number 22, Dr. Rao ke paas jaiye.
+[16:16:17] Please have a seat, we'll call you.
+[16:16:24] [inaudible]
+[16:26:22] Doctor ne aaj aane bola tha, last time aayi thi.
+[16:26:28] Hi, welcome to Lumen Clinics. Bataiye.
+[16:26:34] Can I have your name please?
+[16:26:36] Ritika Joshi.
+[16:26:47] Haan, aapka record khol rahi hoon.
+[16:26:53] I see, this is your second sitting.
+[16:26:57] Root canal ka kitna kharcha aayega?
+[16:27:06] I don't know.
+[16:27:09] [inaudible]
+[16:27:22] Thank you.
+[16:27:23] Hello, it's my first time here, I have sensitivity.
+[16:27:31] Haan, next.
+[16:27:31] Can I have your name please?
+[16:27:36] Mera naam Sameer hai.
+[16:27:41] Aur aapka phone number?
+[16:27:46] Number hai 98681 94776.
+[16:27:47] Please have a seat, we'll call you.
+[16:27:52] Theek hai, thank you.
+[16:28:28] Sir, next patient ready hai.
+[16:28:35] Haan bhejo, two minute.
+[16:33:38] Excuse me, toothache ka problem hai, pehli baar aaya hoon.
+[16:33:48] Haan, next.
+[16:33:56] Can I have your name please?
+[16:34:02] Manoj Sharma.
+[16:34:07] Your phone number please?
+[16:34:09] Token number 10, Dr. Rao ke paas jaiye.
+[16:34:09] 98642 19710.
+[16:34:18] Insurance chalega kya?
+[16:34:26] Haan, cashless nahi hai, reimbursement ke documents de denge.
+[16:34:33] Thank you, wahan baith jaiye.
+[16:34:42] Okay, thanks.
+[16:36:43] Hi, follow-up ke liye aayi hoon.
+[16:39:30] Sorry, aapko wait karna pada. Hello ji, aaiye, bataiye kya help karun?
+[16:39:38] Aapka naam bataiye?
+[16:39:38] Aditi.
+[16:39:41] Haan, aapka record khol rahi hoon.
+[16:39:51] I see, this is your second sitting.
+[16:39:59] Is the cleaning painful?
+[16:40:09] The doctor will explain before starting.
+[16:40:12] Aap baithiye, aapko bulayenge.
+[16:40:13] TV: breaking news, traffic update.
+[16:40:21] Thank you.
+[16:49:09] Hi, pehli baar aayi hoon, sensitivity ke liye.
+[16:49:38] Namaste, welcome to Lumen! Bataiye.
+[16:49:46] Bataiye, kya concern hai?
+[16:49:50] Mujhe sensitivity hai.
+[16:49:58] Naam kya hai aapka?
+[16:50:02] Arjun.
+[16:50:09] Mobile number bata dijiye.
+[16:50:09] Number hai 98554 59709.
+[16:50:17] We'll start with a free dental check-up and X-ray.
+[16:50:23] Haan theek hai.
+[16:50:28] Uske baad phir doctor consultation, phir plan batayenge.
+[16:50:37] Is the cleaning painful?
+[16:50:41] No, it's quick and mostly painless.
+[16:50:50] Insurance chalega kya?
+[16:50:55] Haan, cashless nahi hai, reimbursement ke documents de denge.
+[16:51:02] Please have a seat, we'll call you.
+[16:51:08] Theek hai, thank you.
+[16:51:42] Hello, Lumen Clinics, Rutuja bol rahi hoon.
+[16:51:51] Ji, doctor shaam
+[16:51:53] Haan, gyarah baje available hai.
+[16:52:00] Theek hai, bye.
+[17:42:54] Hello, mera session hai aaj.
+[17:43:34] Namaste, welcome to Lumen! Bataiye.
+[17:43:34] TV: breaking news, traffic update.
+[17:43:36] Naam kya hai aapka?
+[17:43:41] Nikhil Kulkarni.
+[17:43:44] Haan, aapka record khol rahi hoon.
+[17:43:56] Achha, second sitting hai aapka, good progress.
+[17:43:59] Kitna time lagega aaj?
+[17:44:06] Takriban aadha ghanta.
+[17:44:15] Is the cleaning painful?
+[17:44:20] No, it's quick and mostly painless.
+[17:44:29] Aap baithiye, aapko bulayenge.
+[17:44:38] Okay, thanks.
+[17:50:50] Hi, pehli baar aayi hoon, cavity ke liye.
+[17:52:45] Haan?
+[17:52:50] Bataiye, kya concern hai?
+[17:52:57] cavity ho raha hai, kaafi time se.
+[17:53:06] Aapka naam bataiye?
+[17:53:11] Tanvi Gupta.
+[17:53:11] TV: aaj ka match barish ki wajah se late shuru hoga.
+[17:53:16] Mobile number bata dijiye.
+[17:53:20] Number hai 98983 54207.
+[17:53:27] Aapka free dental check-up kar dete hain, phir doctor plan batayenge.
+[17:53:35] Haan theek hai.
+[17:53:42] Uske baad phir doctor consultation, phir plan batayenge.
+[17:53:51] Insurance chalega kya?
+[17:53:58] Haan, cashless nahi hai, reimbursement ke documents de denge.
+[17:54:04] Root canal ka kitna kharcha aayega?
+[17:54:09] Doctor check karke exact batayenge.
+[17:54:18] Please have a seat, we'll call you.
+[17:54:23] Okay, thanks.
+[17:54:40] Hello, Lumen Clinics, Rutuja bol rahi hoon.
+[17:54:47] Ji, kal ka slot dekhti hoon.
+[17:54:52] Haan, gyarah baje available hai.
+[17:55:00] Ji, doctor shaam ko available hain.
+[17:55:09] Ji, rakhti hoon, bye.
+[18:13:10] Hello ji, aaiye, bataiye kya help karun?
+[18:13:13] Excuse me, daant me dard ka problem hai, pehli baar aaya hoon.
+[18:13:20] Kis cheez ke liye aaye hain aap?
+[18:13:28] Mujhe daant me dard hai.
+[18:13:28] Token number 28, Dr. Rao ke paas jaiye.
+[18:13:34] Can I have your name please?
+[18:13:36] Mera naam Meera hai.
+[18:13:42] We'll start with a free dental check-up and X-ray Haan theek hai.
+[18:13:54] Please have a seat, we'll call you.
+[18:13:59] Theek hai, thank you.
+[18:15:13] Hi.
+[18:15:18] Hello ji, aaiye, bataiye kya help karun?
+[18:15:25] What brings you in today?
+[18:15:30] Pehli baar aayi hoon. I have wisdom tooth pain for a few months.
+[18:15:39] We'll start with a free dental chek up and X-ray.
+[18:15:48] Okay, sure.
+[18:15:52] Uske baad phir doctor consultation, phir plan batayenge.
+[18:15:56] Wah, aap toh bilkul time pe aaye hain, sirf ek ghanta late.
+[18:16:05] Thank you, wahan baith jaiye.
+[18:16:06] Theek hai, thank you.
+[18:17:16] Hello ji, aaiye, bataiye kya help karun?
+[18:17:19] Hi.
+[18:17:28] Follow-up hai, last time aayi thi.
+[18:17:34] Can I have your name please?
+[18:17:34] Mera naam Tanvi hai.
+[18:17:46] Ek second, system me aapki file dekhti hoon.
+[18:17:58] Haan, aapka second sitting chal raha hai na.
+[18:18:00] [inaudible]
+[18:18:07] Haan, kar lijiye.
+[18:18:17] Is the cleaning painful?
+[18:18:21] No, it's quick and mostly painless.
+[18:18:28] Insurance chalega kya?
+[18:18:37] Haan, cashless nahi hai, reimbursement ke documents de denge.
+[18:18:46] Thank you, wahan baith jaiye.
+[18:18:54] Theek hai, thank you.
+[18:19:28] Hello, it's my first time here, I have sensitivity.
+[18:19:41] Hi, welcome to Lumen Clinics. Bataiye.
+[18:19:48] What brings you in today?
+[18:19:56] sensitivity ho raha hai, kaafi time se.
+[18:19:58] Aapka naam bataiye?
+[18:20:02] Tanvi.
+[18:20:11] Your phone number please?
+[18:20:15] Number hai 98765 52513.
+[18:20:18] After that the doctor will see you and explain the plan.
+[18:20:29] Please have a seat, we'll call you.
+[18:20:37] Theek hai, thank you.
+[18:21:56] Good morning, welcome. How can I help you?
+[18:22:01] Hi, I'm here for my follow-up.
+[18:22:11] Aapka naam bataiye?
+[18:22:12] Shreya Nair.
+[18:22:19] Haan, aapka record khol rahi hoon.
+[18:22:30] I see, this is your root canal ka third visit.
+[18:22:38] Is the cleaning painful?
+[18:22:43] The doctor will explain before starting.
+[18:22:50] [inaudible]
+[18:22:57] Thank you.
+[18:24:05] Hi.
+[18:24:46] Hi, welcome to Lumen Clinics. Bataiye.
+[18:24:49] Kis cheez ke liye aaye hain aap?
+[18:24:57] Pehli baar aayi hoon. I have wisdom tooth pain for a few months.
+[18:25:01] Aapka naam bataiye?
+[18:25:04] Manoj Gupta.
+[18:25:14] Your phone number please?
+[18:25:17] 98106 28536.
+[18:25:17] Uske baad phir doctor consultesion, phir plan batayenge.
+[18:25:25] Thank you, wahan baith jaiye.
+[18:25:29] Okay, thanks.
+[18:26:03] Hello, Lumen Clinics, good morning, Rutuja speaking.
+[18:26:10] Ji, doctor shaam ko available hain.
+[18:26:16] Haan ji, address message kar deti hoon.
+[18:26:22] Ji, kal ka slot dekhti hoon.
+[18:26:30] Theek hai, bye.
+[18:38:52] Hello, it's my first time here, I have bleeding gums.
+[18:39:05] Haan, bolo.
+[18:39:09] What brings you in today?
+[18:39:18] bleeding gums ho raha hai, kaafi time se Can I have your name please?
+[18:39:27] Divya Iyer.
+[18:39:27] TV: breaking news, traffic update.
+[18:39:34] Aur aapka phone number?
+[18:39:37] 98128 52140.
+[18:39:43] We'll start with a free dental check-up and X-ray.
+[18:39:47] Okay, sure.
+[18:39:50] Kitna time lagega aaj?
+[18:39:59] Takriban aadha ghanta.
+[18:40:06] Please have a seat, we'll call you.
+[18:40:11] Thank you.
+[18:40:57] Hi, pehli baar aayi hoon, wisdom tooth pain ke liye.
+[18:41:20] Hello ji, aaiye, bataiye kya help karun?
+[18:41:26] What brings you in today?
+[18:41:34] Mujhe wisdom tooth pain hai.
+[18:41:40] Naam kya hai aapka?
+[18:41:44] Karthik.
+[18:41:50] Aur aapka phone number?
+[18:41:56] 98600 49298.
+[18:42:00] Uske baad phir doctor consultation, phir plan batayenge.
+[18:42:08] Thank you, wahan baith jaiye.
+[18:42:09] Thank you.
+[18:42:11] TV: breaking news, traffic update.
+[18:42:54] Hello, mera session hai aaj.
+[18:43:27] Namaste, welcome to Lumen! Bataiye.
+[18:43:31] Can I have your name please?
+[18:43:37] Pooja.
+[18:43:44] Haan, aapka record khol rahi hoon.
+[18:43:52] I see, this is your cleaning follow-up.
+[18:44:01] Please have a seat, we'll call you.
+[18:44:06] Theek hai, thank you.
+[18:44:06] TV: breaking news, traffic update.
+[18:50:14] Doctor ne aaj aane bola tha, last time aayi thi.
+[18:50:29] Ji, kya hai?
+[18:50:33] Can I have your name please? Mera naam Arjun hai.
+[18:50:42] Let me pull up your record.
+[18:50:46] TV: aaj ka match barish ki wajah se late shuru hoga.
+[18:50:56] I see, this is your second sitting.
+[18:51:05] Aap baithiye, aapko bulayenge.
+[18:51:11] Okay, thanks.
+[18:51:46] Hello, Lumen Clinics, good morning, Rutuja speaking.
+[18:51:56] Okay, booking kar di hai.
+[18:52:07] Naam bata dijiye please.
+[18:52:10] Haan, gyarah baje available hai.
+[18:52:20] Aapka number 98222 16069 hai na?
+[18:52:30] Ji, rakhti hoon, bye.
+[18:55:13] Hello ji, aaiye, bataiye kya help karun?
+[18:55:19] Hello, it's my first time here, I have daant me dard.
+[18:55:24] Kis cheez ke liye aaye hain aap?
+[18:55:30] daant me dard ho raha hai, kaafi time se.
+[18:55:39] Naam kya hai aapka?
+[18:55:42] Shreya.
+[18:55:46] Your phone number please?
+[18:55:47] 98956 18975.
+[18:55:56] We'll start with a free dental check-up and X-ray.
+[18:56:02] Haan theek hai.
+[18:56:08] Kitna time lagega aaj?
+[18:56:12] Takriban aadha ghanta.
+[18:56:17] Is the cleaning painful?
+[18:56:21] No, it's quick and mostly painless.
+[18:56:23] Please have a seat, we'll call you.
+[18:56:28] Theek hai, thank you.
+[19:00:03] Hi, pehli baar aayi hoon, wisdom tooth pain ke liye.
+[19:00:55] Kitna time lagega?
+[19:01:54] Rehne do, kal aaunga.
+[19:02:23] Ramesh bhaiya, water bottle khatam ho gaye.
+[19:02:27] Abhi laata hoon.
+[19:33:27] Hi, pehli baar aayi hoon, cavity ke liye.
+[19:33:43] Hi, welcome to Lumen Clinics. Bataiye.
+[19:33:51] Bataiye, kya concern hai?
+[19:33:59] cavity ho raha hai, kaafi time se.
+[19:34:04] Aapka naam bataiye?
+[19:34:08] Pooja.
+[19:34:19] Mobile number bata dijiye.
+[19:34:20] Number hai 98923 50582.
+[19:34:26] Aapka free dental check-up kar dete hain, phir doctor plan batayenge.
+[19:34:37] Okay, sure.
+[19:34:43] Aap baithiye, aapko bulayenge.
+[19:34:55] Theek hai, thank you.
+[19:35:28] Excuse me, toothache ka problem hai, pehli baar aaya hoon.
+[19:35:35] Hi, welcome to Lumen Clinics. Bataiye.
+[19:35:39] Bataiye, kya concern hai?
+[19:35:49] toothache ho raha hai, kaafi time se.
+[19:35:51] Naam kya hai aapka?
+[19:35:57] Vikram.
+[19:36:07] Mobile number bata dijiye.
+[19:36:11] Number hai 98266 25450.
+[19:36:17] We'll start with a free dental check-up and X-ray.
+[19:36:23] Rehne do, next time.
+[19:36:28] No problem, maybe next visit.
+[19:36:37] Uske baad phir doctor consultation, phir plan batayenge.
+[19:36:44] Please have a seat, we'll
+[19:36:52] Theek hai, thank you.
+[19:37:42] Good morning, welcome. How can I help you?
+[19:37:45] Excuse me, wisdom tooth pain ka problem hai, pehli baar aaya hoon.
+[19:37:51] Naam kya hai aapka?
+[19:37:54] [inaudible]
+[19:38:00] Aur aapka phone number?
+[19:38:04] Number hai 98831 67404.
+[19:38:06] Pehle ek free check-up aur X-ray kar lete hain, pandrah minute lagenge.
+[19:38:16] Rehne do, next time.
+[19:38:20] No problem, maybe next visit.
+[19:38:23] Aap baithiye, aapko bulayenge.
+[19:38:28] Theek hai, thank you.

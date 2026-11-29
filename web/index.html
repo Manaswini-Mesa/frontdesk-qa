@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Front-Desk Auto-QA</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1d1d1b;--mute:#6b6b66;--line:#e4e3de;--acc:#2f6f5e;--bad:#b4442f}
+@media (prefers-color-scheme:dark){:root{--bg:#141413;--card:#1d1d1b;--ink:#ecebe6;--mute:#9a9992;--line:#2e2d2a;--acc:#6fbfa6;--bad:#e2775f}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:32px 16px}
+h1{font-size:28px;margin:0 0 6px}p.sub{color:var(--mute);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.k{font-size:26px;font-weight:600}.l{color:var(--mute);font-size:13px}
+table{width:100%;border-collapse:collapse;margin-top:8px}td,th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+.ok{color:var(--acc)}.no{color:var(--bad)}
+</style>
+</head>
+<body><main>
+<h1>Front-Desk Conversation Auto-QA</h1>
+<p class="sub">Turns one unlabelled reception-desk transcript into audited visitor interactions and a scorecard. Synthetic data only (fictional Lumen Clinics). Full app is being built — this page updates in place.</p>
+<div id="app">Loading…</div>
+</main>
+<script>
+fetch('data/summary.json').then(r=>r.json()).then(s=>{
+  const h=s.eval.results[s.eval.headline_variant].holdout, t=s.eval.targets, g=s.generator;
+  const pct=x=>x==null?'—':(100*x).toFixed(1)+'%';
+  const row=(n,v,tg)=>`<tr><td>${n}</td><td>${pct(v)}</td><td>${pct(tg)}</td><td class="${v>=tg?'ok':'no'}">${v>=tg?'met':'missed'}</td></tr>`;
+  document.getElementById('app').innerHTML=`
+  <div class="grid">
+   <div class="card"><div class="k">${g.clinic_days}</div><div class="l">clinic-days</div></div>
+   <div class="card"><div class="k">${g.visitor_segments}</div><div class="l">visitor interactions audited</div></div>
+   <div class="card"><div class="k">${g.phone_segments}</div><div class="l">phone calls set aside</div></div>
+   <div class="card"><div class="k">${pct(h.boundary.f1)}</div><div class="l">holdout boundary F1 (variant ${s.eval.headline_variant})</div></div>
+  </div>
+  <div class="card" style="margin-top:16px"><b>Holdout (unseen physio clinic) — variant ${s.eval.headline_variant}</b>
+  <table><tr><th>Measure</th><th>Result</th><th>Target</th><th></th></tr>
+  ${row('Boundary F1',h.boundary.f1,t.boundary_f1)}
+  ${row('Phone precision',h.types.PHONE.precision,t.phone_precision)}
+  ${row('Phone recall',h.types.PHONE.recall,t.phone_recall)}
+  ${row('Speaker accuracy',h.speaker_accuracy,t.speaker_accuracy)}
+  ${row('Visitor type accuracy',h.visitor_type_accuracy,t.visitor_type_accuracy)}
+  ${row('Verdict agreement',h.verdict_agreement,t.verdict_agreement)}
+  ${row('Evidence validity',h.evidence_validity,t.evidence_validity)}
+  </table></div>`;
+});
+</script>
+</body></html>

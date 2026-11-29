@@ -1,0 +1,165 @@
+rubric_id: skin_hair
+version: "1.0.0"
+business_type: skin_hair
+display_name: Skin and hair clinic
+verdicts: [PASS, FAIL, NA, CANNOT_TELL]
+severity_weights: {critical: 3, high: 2, medium: 1}
+thresholds:
+  s1_pass_seconds: 60
+  s1_high_severity_seconds: 180
+  s6_apology_after_wait_seconds: 60
+  min_interactions_per_person: 15
+anchor_action:
+  new: "free skin and hair analysis"
+  returning: "progress photo review"
+  synonyms_hint: ["analysis", "analyse", "scalp test", "skin test", "camera se photo", "machine se check", "check-up", "checkup", "photo review", "assessment"]
+  progress_hint: ["progress", "compare", "pichli photo", "last photo", "before after", "kitna improve"]
+
+standards:
+  - id: S1
+    name: Acknowledge promptly
+    applies_to: [new, returning]
+    decided_in_code: true
+    definition: >
+      A receptionist responds in person within the threshold after the visitor's
+      first words, or greets the visitor before they speak. Talking on the phone
+      does not count as a response.
+    sub_checks: [greeted_before_visitor_spoke, responded_within_threshold]
+    pass_if:
+      - first in-person receptionist line comes within s1_pass_seconds of the visitor's first line
+      - the receptionist greets the visitor before the visitor speaks
+    fail_if:
+      - first in-person response later than s1_pass_seconds
+      - visitor leaves without any in-person response
+    evidence_required: the visitor's first line and the receptionist's first in-person line
+    evidence_roles: [VISITOR, RECEPTIONIST, COMPANION]
+    severity: high
+    examples:
+      pass:
+        - "[10:02:01] V: Hi, appointment tha. [10:02:09] R: Haan ji, ek minute, bataiye."
+        - "[11:15:00] R: Good morning ma'am, welcome! [11:15:04] V: Morning."
+      fail:
+        - "[13:20:00] V: Excuse me... [13:22:40] R: Haan bataiye. (160 s, receptionist was on the phone)"
+        - "[14:05:00] V: Hello? ... [14:06:30] V: Chalo, baad me aati hoon. (no response)"
+
+  - id: S2
+    name: New-visitor intake
+    applies_to: [new]
+    definition: >
+      For a first-time visitor the receptionist greets them, asks what brings them in,
+      and captures name and phone number. Explaining the next step is scored as a
+      sub-check but is not required to pass.
+    sub_checks: [greeted, concern_asked, name_captured, phone_captured, next_step_explained]
+    required_sub_checks: [greeted, concern_asked, name_captured, phone_captured]
+    pass_if:
+      - greeting, concern question, name and phone capture all present
+    fail_if:
+      - any of greeting, concern question, name capture or phone capture missing
+    evidence_required: receptionist lines for each present sub-check; the last two receptionist lines when failing
+    evidence_roles: [RECEPTIONIST]
+    severity: high
+    examples:
+      pass:
+        - "R: Namaste! Bataiye kya concern hai? ... R: Aapka naam? ... R: Aur phone number?"
+        - "R: Hi, welcome to Lumen. What brings you in today? ... R: Can I have your name and number?"
+      fail:
+        - "R: Haan bolo. ... R: Baithiye, doctor bulayenge. (no name or phone taken)"
+        - "R: Naam bataiye. ... R: Theek hai baithiye. (no greeting, concern never asked)"
+
+  - id: S3
+    name: Anchor action pushed
+    applies_to: [new, returning]
+    definition: >
+      Reception proactively offers the anchor action: the free skin and hair analysis
+      for new visitors, the progress photo review for returning ones. Offered and then
+      declined still passes. If only the visitor asks for it and reception merely agrees,
+      it fails. Offering a returning visitor a fresh baseline instead of a progress check fails.
+    sub_checks: [offered, offered_proactively, correct_type_for_visitor, declined]
+    pass_if:
+      - receptionist offers it, in any wording, before the visitor leaves the desk
+      - offered and the visitor declines (record decline reason)
+    fail_if:
+      - never offered
+      - only the visitor mentions it and reception merely agrees
+      - offered to a returning visitor as a new baseline instead of a progress check
+    evidence_required: one receptionist quote that contains the offer, or the last two receptionist lines when failing
+    evidence_roles: [RECEPTIONIST]
+    severity: critical
+    examples:
+      pass:
+        - "Pehle ek free skin analysis kar lete hain, das minute lagenge."
+        - "Teen mahine ho gaye, aaj progress photo le lete hain, pichli wali se compare ho jayega."
+      fail:
+        - "V: Mujhe scalp test karwana hai. R: Haan theek hai, baithiye."
+        - "(returning, month 4) R: Aapka ek naya baseline analysis kar dete hain."
+
+  - id: S4
+    name: Returning-visitor recognition
+    applies_to: [returning]
+    definition: >
+      For a returning visitor the receptionist looks up their record and acknowledges
+      where they are in their plan (session number, month, kit or product status).
+    sub_checks: [record_looked_up, plan_stage_acknowledged]
+    required_sub_checks: [record_looked_up, plan_stage_acknowledged]
+    pass_if:
+      - record looked up and plan stage acknowledged
+    fail_if:
+      - record never looked up
+      - plan stage never acknowledged
+    evidence_required: the receptionist line acknowledging plan stage
+    evidence_roles: [RECEPTIONIST]
+    severity: medium
+    examples:
+      pass:
+        - "Ek second, system me dekhti hoon... haan, aapka third month chal raha hai."
+        - "Your file is here, this is your fifth session, right?"
+      fail:
+        - "Haan baithiye, doctor bulayenge."
+        - "Record mil gaya. Baithiye. (plan stage never mentioned)"
+
+  - id: S5
+    name: Query handling
+    applies_to: [new, returning]
+    applies_when: visitor_asked_question
+    definition: >
+      Every question the visitor asks is answered or routed to the right person.
+      "I don't know" without routing fails.
+    sub_checks: [all_questions_answered_or_routed]
+    pass_if:
+      - each visitor question gets an answer or a clear routing
+    fail_if:
+      - a question is ignored
+      - an "I don't know" or "pata nahi" answer with no routing
+    evidence_required: the receptionist line answering or failing to answer each question
+    evidence_roles: [RECEPTIONIST]
+    severity: medium
+    examples:
+      pass:
+        - "V: Kitna charge hoga? R: Consultation 500 hai, analysis free hai."
+        - "V: Insurance chalega? R: Uske liye billing desk pe Ramesh ji batayenge."
+      fail:
+        - "V: Doctor kab tak aayenge? R: Pata nahi."
+        - "V: Kitna lagega? R: Baithiye."
+
+  - id: S6
+    name: Tone
+    applies_to: [new, returning]
+    definition: >
+      No curt, dismissive or sarcastic replies. After a wait over the threshold,
+      the receptionist apologises or acknowledges the wait.
+    sub_checks: [no_curt_or_dismissive_line, no_sarcasm, apology_after_long_wait]
+    pass_if:
+      - every receptionist line is courteous, and any long wait is acknowledged
+    fail_if:
+      - a curt, dismissive or sarcastic line
+      - wait over the threshold with no apology or acknowledgement
+    evidence_required: the offending receptionist line, or the first receptionist line after a long wait
+    evidence_roles: [RECEPTIONIST]
+    severity: high
+    examples:
+      pass:
+        - "Sorry aapko wait karna pada, bataiye."
+        - "Ji bilkul, main abhi check karti hoon."
+      fail:
+        - "Dikh nahi raha busy hoon? Wait karo."
+        - "Wah, bilkul time pe aaye hain aap, sirf ek ghanta late."

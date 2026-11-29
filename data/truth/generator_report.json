@@ -1,0 +1,66 @@
+{
+ "clinic_days": 9,
+ "lines": 5561,
+ "visitor_segments": 415,
+ "phone_segments": 90,
+ "staff_segments": 45,
+ "background_segments": 159,
+ "render_validation_rate": 1.0,
+ "render_valid_first_try": 1.0,
+ "dropped_cards": [],
+ "hard_case_counts": {
+  "asr_keyword": 10,
+  "back_to_back": 9,
+  "companion": 13,
+  "inaudible": 9,
+  "merged_line": 10,
+  "nested_phone": 10,
+  "no_apology": 41,
+  "offered_declined": 56,
+  "paraphrase_anchor": 9,
+  "regional": 12,
+  "sarcasm": 10,
+  "self_request": 9,
+  "staff_interrupt": 9,
+  "walk_out": 10,
+  "wrong_anchor": 10
+ },
+ "hard_cases_below_min": [],
+ "digests": {
+  "BLR1_2026-10-13": "1774b0aa17729990",
+  "BLR1_2026-10-14": "796ea275b0507adf",
+  "PUN1_2026-10-13": "5546d5558bab28ff",
+  "PUN1_2026-10-14": "173539bc292d9686",
+  "BLR1_2026-10-15": "0be04379d3be2762",
+  "PUN1_2026-10-15": "c739c866ccbb80fd",
+  "HYD1_2026-10-13": "43fd6ef608120590",
+  "HYD1_2026-10-14": "802f365a67d322fb",
+  "HYD1_2026-10-15": "b90b29716b8b877e"
+ },
+ "planted_stories": {
+  "pune_returning_S3": {
+   "n": 63,
+   "pass_rate": 0.159
+  },
+  "other_returning_S3": {
+   "n": 115,
+   "pass_rate": 0.635
+  },
+  "blr_R2_S4": {
+   "n": 23,
+   "pass_rate": 0.0
+  },
+  "blr_R1_S4": {
+   "n": 32,
+   "pass_rate": 0.562
+  },
+  "hyd_S6": {
+   "n": 135,
+   "pass_rate": 0.741
+  },
+  "hyd_S2": {
+   "n": 75,
+   "pass_rate": 0.707
+  }
+ }
+}

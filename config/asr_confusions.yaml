@@ -1,0 +1,56 @@
+# Known speech-to-text confusions.
+# `fix` is used by ingest to repair text (mangled -> correct).
+# `generator_extra` are confusions the generator injects that the fix dictionary
+# deliberately does NOT know about, so robustness is actually tested.
+fix:
+  "a sessment": assessment
+  "assesment": assessment
+  "asessment": assessment
+  "analisis": analysis
+  "and a lysis": analysis
+  "check cup": check-up
+  "chek up": check-up
+  "eks ray": x-ray
+  "x ray": x-ray
+  "pro gress": progress
+  "re call": recall
+  "mobile ity": mobility
+  "skelp": scalp
+  "a point ment": appointment
+  "consultesion": consultation
+  "re assessment": re-assessment
+
+generator:
+  assessment: ["a sessment", "assesment", "asessment"]
+  analysis: ["analisis", "and a lysis"]
+  check-up: ["check cup", "chek up"]
+  x-ray: ["eks ray", "x ray"]
+  progress: ["pro gress"]
+  recall: ["re call"]
+  mobility: ["mobile ity"]
+  scalp: ["skelp"]
+  appointment: ["a point ment"]
+  consultation: ["consultesion"]
+
+generator_extra:
+  assessment: ["asses mint"]
+  analysis: ["anal isis"]
+  check-up: ["chekap"]
+  progress: ["prow grace"]
+
+number_words:
+  zero: "0"
+  one: "1"
+  two: "2"
+  three: "3"
+  four: "4"
+  five: "5"
+  six: "6"
+  seven: "7"
+  eight: "8"
+  nine: "9"
+  ek: "1"
+  do: "2"
+  teen: "3"
+  char: "4"
+  paanch: "5"
