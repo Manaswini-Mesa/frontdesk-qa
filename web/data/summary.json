@@ -8,6 +8,14 @@
   "B": {
    "ran": 0,
    "skipped": 9
+  },
+  "C": {
+   "ran": 0,
+   "skipped": 9
+  },
+  "D": {
+   "ran": 0,
+   "skipped": 9
   }
  },
  "clinics": {
@@ -2104,7 +2112,7 @@
        "line_id": "BLR1-20261015-0012",
        "segment_id": "BLR1-2026-10-15-v002",
        "ts": "10:08:09",
-       "text": "Aapka naam bataiye? Mera naam Rohan hai.",
+       "text": "Aapka naam bataiye? Mera naam [NAME] hai.",
        "rationale": "No proactive offer found."
       },
       {
@@ -2168,7 +2176,7 @@
        "line_id": "BLR1-20261015-0012",
        "segment_id": "BLR1-2026-10-15-v002",
        "ts": "10:08:09",
-       "text": "Aapka naam bataiye? Mera naam Rohan hai.",
+       "text": "Aapka naam bataiye? Mera naam [NAME] hai.",
        "rationale": "Plan stage or record lookup missing."
       },
       {
@@ -2202,7 +2210,7 @@
        "line_id": "BLR1-20261015-0012",
        "segment_id": "BLR1-2026-10-15-v002",
        "ts": "10:08:09",
-       "text": "Aapka naam bataiye? Mera naam Rohan hai.",
+       "text": "Aapka naam bataiye? Mera naam [NAME] hai.",
        "rationale": "No proactive offer found."
       },
       {
@@ -2266,7 +2274,7 @@
        "line_id": "BLR1-20261015-0012",
        "segment_id": "BLR1-2026-10-15-v002",
        "ts": "10:08:09",
-       "text": "Aapka naam bataiye? Mera naam Rohan hai.",
+       "text": "Aapka naam bataiye? Mera naam [NAME] hai.",
        "rationale": "Plan stage or record lookup missing."
       },
       {
@@ -7622,7 +7630,7 @@
       }
      },
      "cost_inr_per_clinic_day": 0.0,
-     "runtime_seconds_per_clinic_day": 0.095
+     "runtime_seconds_per_clinic_day": 0.105
     },
     "validation": {
      "variant": "A",
@@ -7915,7 +7923,7 @@
       }
      },
      "cost_inr_per_clinic_day": 0.0,
-     "runtime_seconds_per_clinic_day": 0.06
+     "runtime_seconds_per_clinic_day": 0.065
     },
     "holdout": {
      "variant": "A",
@@ -8209,7 +8217,7 @@
       }
      },
      "cost_inr_per_clinic_day": 0.0,
-     "runtime_seconds_per_clinic_day": 0.06333333333333334
+     "runtime_seconds_per_clinic_day": 0.11666666666666665
     }
    },
    "B": {

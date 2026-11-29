@@ -1863,7 +1863,7 @@
    "n": 110,
    "t": 44656,
    "ts": "12:24:16",
-   "display_text": "Naam kya hai aapka? Mera naam Shreya hai.",
+   "display_text": "Naam kya hai aapka? Mera naam [NAME] hai.",
    "lang": "hindi_latin",
    "segment": "BLR1-2026-10-13-v010",
    "segment_type": "VISITOR",
@@ -18752,5 +18752,5 @@
   "output_tokens": {},
   "cost_inr": 0.0
  },
- "runtime_seconds": 0.15
+ "runtime_seconds": 0.16
 }

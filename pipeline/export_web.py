@@ -52,7 +52,7 @@ def main() -> None:
                                               "applies_to": s["applies_to"]} for s in r["standards"]},
                       "roster": config.roster(c)}
     gen = read_json(DATA / "truth" / "generator_report.json")
-    rubrics = {b: config.rubric(b) for b in ("skin_hair", "dental", "physio")}
+    rubrics = {c["business_type"]: config.rubric(c["business_type"]) for c in config.pipeline()["clinics"].values()}
     write_json(WEB / "summary.json", {
         "variant": variant, "run_status": {k: {"ran": len(v["ran"]), "skipped": len(v["skipped"])} for k, v in status.items()},
         "clinics": clinics, "days": [[d["clinic"], d["date"], config.split_of(d["clinic"], d["date"])] for d in days],
@@ -62,7 +62,7 @@ def main() -> None:
         "generator": {k: gen[k] for k in ("clinic_days", "lines", "visitor_segments", "phone_segments", "staff_segments",
                                            "background_segments", "render_validation_rate", "hard_case_counts")},
         "planted_stories": config.generator()["planted_stories"],
-        "severity_weights": rubrics["skin_hair"]["severity_weights"],
+        "severity_weights": next(iter(rubrics.values()))["severity_weights"],
         "rubrics": rubrics,
     })
     write_json(WEB / "labelling.json", read_json(DATA / "manual_audit" / "sample.json"))

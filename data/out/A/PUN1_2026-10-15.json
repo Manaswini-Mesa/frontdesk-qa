@@ -9547,7 +9547,7 @@
    "n": 562,
    "t": 67833,
    "ts": "18:50:33",
-   "display_text": "Can I have your name please? Mera naam Arjun hai.",
+   "display_text": "Can I have your name please? Mera naam [NAME] hai.",
    "lang": "hinglish",
    "segment": "PUN1-2026-10-15-v046",
    "segment_type": "VISITOR",
@@ -20135,5 +20135,5 @@
   "output_tokens": {},
   "cost_inr": 0.0
  },
- "runtime_seconds": 0.06
+ "runtime_seconds": 0.07
 }

@@ -537,7 +537,7 @@
    "n": 32,
    "t": 39376,
    "ts": "10:56:16",
-   "display_text": "Mera naam Varun hai Haan, aapka record khol rahi hoon.",
+   "display_text": "Mera naam [NAME] hai Haan, aapka record khol rahi hoon.",
    "lang": "hindi_latin",
    "segment": "PUN1-2026-10-14-v003",
    "segment_type": "VISITOR",
@@ -5654,7 +5654,7 @@
    "n": 333,
    "t": 59254,
    "ts": "16:27:34",
-   "display_text": "Naam kya hai aapka? Mera naam Rohan hai.",
+   "display_text": "Naam kya hai aapka? Mera naam [NAME] hai.",
    "lang": "hindi_latin",
    "segment": "PUN1-2026-10-14-v024",
    "segment_type": "VISITOR",
@@ -6504,7 +6504,7 @@
    "n": 383,
    "t": 61672,
    "ts": "17:07:52",
-   "display_text": "Mera naam Aakash hai.",
+   "display_text": "Mera naam [NAME] hai.",
    "lang": "hindi_latin",
    "segment": "PUN1-2026-10-14-v028",
    "segment_type": "VISITOR",
@@ -19595,5 +19595,5 @@
   "output_tokens": {},
   "cost_inr": 0.0
  },
- "runtime_seconds": 0.07
+ "runtime_seconds": 0.08
 }

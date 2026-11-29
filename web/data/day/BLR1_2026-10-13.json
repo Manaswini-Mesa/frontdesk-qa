@@ -1316,7 +1316,7 @@
    "line_id": "BLR1-20261013-0110",
    "ts": "12:24:16",
    "t": 44656,
-   "display_text": "Naam kya hai aapka? Mera naam Shreya hai.",
+   "display_text": "Naam kya hai aapka? Mera naam [NAME] hai.",
    "segment": "BLR1-2026-10-13-v010",
    "segment_type": "VISITOR",
    "parent_segment": null,

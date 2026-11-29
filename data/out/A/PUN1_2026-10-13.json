@@ -3818,7 +3818,7 @@
    "n": 225,
    "t": 46765,
    "ts": "12:59:25",
-   "display_text": "Can I have your name please? Mera naam Nikhil",
+   "display_text": "Can I have your name please? Mera naam [NAME]",
    "lang": "hinglish",
    "segment": "PUN1-2026-10-13-v021",
    "segment_type": "VISITOR",
@@ -5484,7 +5484,7 @@
    "n": 323,
    "t": 55255,
    "ts": "15:20:55",
-   "display_text": "Naam kya hai aapka? Mera naam Tanvi hai.",
+   "display_text": "Naam kya hai aapka? Mera naam [NAME] hai.",
    "lang": "hindi_latin",
    "segment": "PUN1-2026-10-13-v029",
    "segment_type": "VISITOR",
@@ -18668,5 +18668,5 @@
   "output_tokens": {},
   "cost_inr": 0.0
  },
- "runtime_seconds": 0.08
+ "runtime_seconds": 0.09
 }

@@ -1,0 +1,16 @@
+[project]
+name = "frontdesk-qa"
+version = "1.0.0"
+description = "Front-desk conversation auto-QA: segmentation, speaker tagging and rubric audit of unlabelled desk transcripts"
+requires-python = ">=3.11"
+dependencies = ["pyyaml>=6", "pydantic>=2", "anthropic>=0.70"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+tables = ["pandas", "pyarrow", "duckdb"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools]
+packages = []

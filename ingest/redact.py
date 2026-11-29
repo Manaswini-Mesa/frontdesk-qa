@@ -8,7 +8,7 @@ from common import config
 PHONE = re.compile(r"(?<!\d)(?:\+?91[\s-]?)?\d(?:[\s-]?\d){5,}(?!\d)")
 STOP = {"mera", "naam", "hai", "my", "name", "is", "i'm", "nanna", "hesaru", "naa", "peru", "ji", "haan",
         "okay", "hello", "hi", "sir", "ma'am", "please", "thank", "you", "lumen", "clinics"}
-NAME_AFTER = re.compile(r"(mera naam|my name is|i'm|nanna hesaru|naa peru)\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)")
+NAME_AFTER = re.compile(r"((?i:mera naam|my name is|i'm|nanna hesaru|naa peru))\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)")
 
 
 def redact_phone(text: str) -> str:

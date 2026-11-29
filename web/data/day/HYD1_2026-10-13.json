@@ -4028,7 +4028,7 @@
    "line_id": "HYD1-20261013-0336",
    "ts": "14:15:16",
    "t": 51316,
-   "display_text": "Mera naam Divya hai.",
+   "display_text": "Mera naam [NAME] hai.",
    "segment": "HYD1-2026-10-13-v026",
    "segment_type": "VISITOR",
    "parent_segment": null,

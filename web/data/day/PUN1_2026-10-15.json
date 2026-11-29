@@ -6740,7 +6740,7 @@
    "line_id": "PUN1-20261015-0562",
    "ts": "18:50:33",
    "t": 67833,
-   "display_text": "Can I have your name please? Mera naam Arjun hai.",
+   "display_text": "Can I have your name please? Mera naam [NAME] hai.",
    "segment": "PUN1-2026-10-15-v046",
    "segment_type": "VISITOR",
    "parent_segment": null,

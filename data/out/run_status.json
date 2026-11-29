@@ -89,5 +89,105 @@
     "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
    }
   ]
+ },
+ "C": {
+  "ran": [],
+  "skipped": [
+   {
+    "clinic": "BLR1",
+    "date": "2026-10-13",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "BLR1",
+    "date": "2026-10-14",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "PUN1",
+    "date": "2026-10-13",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "PUN1",
+    "date": "2026-10-14",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "BLR1",
+    "date": "2026-10-15",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "PUN1",
+    "date": "2026-10-15",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "HYD1",
+    "date": "2026-10-13",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "HYD1",
+    "date": "2026-10-14",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "HYD1",
+    "date": "2026-10-15",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   }
+  ]
+ },
+ "D": {
+  "ran": [],
+  "skipped": [
+   {
+    "clinic": "BLR1",
+    "date": "2026-10-13",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "BLR1",
+    "date": "2026-10-14",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "PUN1",
+    "date": "2026-10-13",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "PUN1",
+    "date": "2026-10-14",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "BLR1",
+    "date": "2026-10-15",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "PUN1",
+    "date": "2026-10-15",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "HYD1",
+    "date": "2026-10-13",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "HYD1",
+    "date": "2026-10-14",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   },
+   {
+    "clinic": "HYD1",
+    "date": "2026-10-15",
+    "reason": "ANTHROPIC_API_KEY is not set and the response is not cached"
+   }
+  ]
  }
 }
